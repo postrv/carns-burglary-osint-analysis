@@ -1,0 +1,5956 @@
+{
+ "rows": [
+  {
+   "county": "Dorset",
+   "town": "Poole area",
+   "start": "2026-12-22",
+   "end": "2026-12-23",
+   "time": "16:00 to 10:15 next day",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch",
+    "medal",
+    "grinder"
+   ],
+   "entry": "A window was reported smashed. Carns described an angle grinder. What it was used on is unknown.",
+   "detail": "Al Carns reported the theft of his DSO, military OBE, Military Cross, other service medals and engraved SBS Omega and Bremont watches. Police gave the incident window. The sources reviewed do not establish that a safe was involved.",
+   "ref": "DOR-20261223-0165",
+   "outcome": "Public appeal. The information reviewed did not establish a link to another record.",
+   "level": "Charity",
+   "focus": true,
+   "key": "dor0",
+   "counties": [
+    "Dorset"
+   ],
+   "kind": "Reference",
+   "date_basis": "Incident window",
+   "features": {
+    "watch": "Reported stolen",
+    "medal": "Reported stolen",
+    "grinder": "Use reported by Carns"
+   },
+   "sources": [
+    {
+     "name": "Crimestoppers",
+     "pub": "2026-12-23",
+     "url": "https://crimestoppers-uk.org/news-media/news/2026/dec/reward-of-up-to-50-000-offered-for-safe-return-of-war-veteran-al-carns%E2%80%99-stolen-medals",
+     "access": "Page reviewed"
+    },
+    {
+     "name": "The Guardian · police statement",
+     "pub": "2026-12-23",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
+     "access": "Page reviewed"
+    },
+    {
+     "name": "The Guardian · interview",
+     "pub": "2026-12-24",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals",
+     "access": "Page reviewed"
+    },
+    {
+     "name": "ITV News · direct account",
+     "pub": "2026-12-24",
+     "url": "https://www.itv.com/news/2026-12-24/al-carns-says-theft-of-his-medals-looks-like-targeted-job",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "DOR-15",
+   "grid": [
+    180,
+    60
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "medal / taken",
+    "grinder / use reported, purpose unclear",
+    "window damage"
+   ]
+  },
+  {
+   "county": "Somerset",
+   "town": "Langford Budville",
+   "start": "2026-11-26",
+   "end": "2026-11-27",
+   "time": "22:30 to 06:30",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Forced entry",
+   "detail": "Jewellery workshop safe taken and found empty nearby. Stock including gems reported stolen.",
+   "ref": "5226380673",
+   "outcome": "Police reported no link to other incidents on 2 December. Local reporting on 19 December confirmed recovery of a large amount of jewellery.",
+   "level": "Media",
+   "key": "sou9",
+   "counties": [
+    "Somerset"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "ITV West Country",
+     "pub": "2026-12-02",
+     "url": "https://www.itv.com/news/westcountry/2026-12-02/somerset-jeweller-left-to-rebuild-livelihood-after-robbery",
+     "access": "Page reviewed"
+    },
+    {
+     "name": "Around Wellington",
+     "pub": "2026-12-19",
+     "url": "https://www.aroundwellington.co.uk/delight-as-stolen-jewellery-is-recovered/",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "SOM-04",
+   "grid": [
+    90,
+    90
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "jewellery",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Uffculme",
+   "start": "2026-11-14",
+   "end": "2026-11-16",
+   "time": "14:00 to 10:30 two days later",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Owners reported losses including watches, jewellery and heirlooms. The police confirmed the burglary window. No watch model stated.",
+   "ref": "50260308157",
+   "outcome": "",
+   "level": "Media",
+   "key": "sou8",
+   "counties": [
+    "Devon"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Crediton Courier",
+     "pub": "2026-11-23",
+     "url": "https://www.creditoncourier.co.uk/news/999/mid-devon-couples-home-burgled-ps110000-stolen-974491",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "DEV-06",
+   "grid": [
+    80,
+    80
+   ],
+   "limited": false,
+   "window": 2,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Dawlish",
+   "start": "2026-11-05",
+   "end": "2026-11-05",
+   "time": "Around 23:15",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "A silver Swarovski watch was taken with a jewellery box, gold chain, diamond ring and brooch. Intruder disturbed.",
+   "ref": "50260298918",
+   "outcome": "",
+   "level": "Police",
+   "key": "sou6",
+   "counties": [
+    "Devon"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Devon & Cornwall Police",
+     "pub": "2026-11-10",
+     "url": "https://news.devon-cornwall.police.uk/news-article/18fc81a1-f6dc-f111-9da2-6045bdd24049",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "DEV-05",
+   "grid": [
+    70,
+    40
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Stalbridge",
+   "start": "2026-11-03",
+   "end": "2026-11-03",
+   "time": "Evening",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Window damage reported.",
+   "detail": "A safe and jewellery taken. No grinder mentioned. Police did not explicitly connect this to the August report.",
+   "ref": "55260172857",
+   "outcome": "",
+   "level": "Police",
+   "key": "dor14",
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "ST",
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Dorset Police",
+     "pub": null,
+     "url": "https://news.dorset.police.uk/news-article/3657f055-e1d9-f111-9da2-6045bdd24049",
+     "access": "Page reviewed"
+    },
+    {
+     "name": "Dorset Gazette",
+     "pub": "2026-11-06",
+     "url": "https://dorsetgazette.co.uk/story/369/appeal-for-information-following-burglary-in-north-dorset",
+     "access": "Page reviewed"
+    }
+   ],
+   "id": "DOR-14",
+   "grid": [
+    150,
+    80
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "jewellery",
+    "window damage"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Eastleigh",
+   "start": "2026-10-17",
+   "end": "2026-10-17",
+   "time": "About 22:20",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Window and security bars forced",
+   "detail": "A safe containing cash was reportedly stolen. No tool was identified.",
+   "ref": "44260511204",
+   "outcome": "",
+   "level": "Index",
+   "key": "ham5",
+   "counties": [
+    "Hampshire"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "pub": "2026-10-21",
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/october/appeal-for-witnesses-and-information-following-business-burglary-in-eastleigh/",
+     "access": "Index only"
+    }
+   ],
+   "cluster": "",
+   "id": "HAM-07",
+   "grid": [
+    220,
+    90
+   ],
+   "limited": true,
+   "window": 0,
+   "omit": [
+    "Limited source"
+   ],
+   "traits": [
+    "safe / taken",
+    "window damage",
+    "forced entry",
+    "cash"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "West Moors",
+   "start": "2026-10-06",
+   "end": "2026-10-06",
+   "time": "04:00–19:37 report window",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [],
+   "entry": "Unreported",
+   "detail": "Jewellery taken. Police gave a reporting window. Exact offence time unclear.",
+   "ref": "55260160703",
+   "outcome": "One of four reports in a single police appeal. Officers were investigating whether the incidents were linked.",
+   "level": "Police",
+   "cluster": "WM",
+   "key": "dor13",
+   "counties": [
+    "Dorset"
+   ],
+   "focus": false,
+   "kind": "Context",
+   "date_basis": "Report window",
+   "features": {},
+   "sources": [
+    {
+     "name": "Dorset Police",
+     "pub": null,
+     "url": "https://news.dorset.police.uk/news-article/1f48d414-ccd2-f111-9da2-6045bdd24049",
+     "access": "Page reviewed"
+    },
+    {
+     "name": "Dorset Gazette",
+     "pub": "2026-10-28",
+     "url": "https://dorsetgazette.co.uk/story/350/appeal-following-series-of-burglaries-in-the-west-moors-area",
+     "access": "Page reviewed"
+    }
+   ],
+   "id": "DOR-13",
+   "grid": [
+    180,
+    70
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Pooled or context record",
+    "Wide or uncertain date"
+   ],
+   "traits": [
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "West Moors",
+   "start": "2026-10-04",
+   "end": "2026-10-05",
+   "time": "Overnight on 4 October, end approximate",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [],
+   "entry": "Rear door entry reported.",
+   "detail": "Entry reported. Nothing was reported missing. The overnight description gives an approximate end date.",
+   "ref": "55260160703",
+   "outcome": "One of four reports in a single police appeal. Officers were investigating whether the incidents were linked.",
+   "level": "Police",
+   "cluster": "WM",
+   "key": "dor12",
+   "counties": [
+    "Dorset"
+   ],
+   "focus": false,
+   "kind": "Context",
+   "date_basis": "Overnight estimate",
+   "features": {},
+   "sources": [
+    {
+     "name": "Dorset Police",
+     "pub": null,
+     "url": "https://news.dorset.police.uk/news-article/1f48d414-ccd2-f111-9da2-6045bdd24049",
+     "access": "Page reviewed"
+    },
+    {
+     "name": "Dorset Gazette",
+     "pub": "2026-10-28",
+     "url": "https://dorsetgazette.co.uk/story/350/appeal-following-series-of-burglaries-in-the-west-moors-area",
+     "access": "Page reviewed"
+    }
+   ],
+   "id": "DOR-12",
+   "grid": [
+    180,
+    70
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [
+    "Pooled or context record"
+   ],
+   "traits": []
+  },
+  {
+   "county": "Dorset",
+   "town": "West Moors",
+   "start": "2026-10-03",
+   "end": "2026-10-10",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Jewellery, watches and cash taken. The safe mentioned in the same appeal relates to another home.",
+   "ref": "55260160703",
+   "outcome": "One of four reports in a single police appeal. Officers were investigating whether the incidents were linked.",
+   "level": "Police",
+   "cluster": "WM",
+   "key": "dor11",
+   "counties": [
+    "Dorset"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Dorset Police",
+     "pub": null,
+     "url": "https://news.dorset.police.uk/news-article/1f48d414-ccd2-f111-9da2-6045bdd24049",
+     "access": "Page reviewed"
+    },
+    {
+     "name": "Dorset Gazette",
+     "pub": "2026-10-28",
+     "url": "https://dorsetgazette.co.uk/story/350/appeal-following-series-of-burglaries-in-the-west-moors-area",
+     "access": "Page reviewed"
+    }
+   ],
+   "id": "DOR-11",
+   "grid": [
+    180,
+    70
+   ],
+   "limited": false,
+   "window": 7,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery",
+    "cash"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "West Moors",
+   "start": "2026-09-30",
+   "end": "2026-10-11",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "A safe, purse, cash and a collection of trading cards were reported stolen. The watches in the same appeal relate to a different home.",
+   "ref": "55260160703",
+   "outcome": "One of four reports in a single police appeal. Officers were investigating whether the incidents were linked.",
+   "level": "Police",
+   "cluster": "WM",
+   "key": "dor10",
+   "counties": [
+    "Dorset"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Dorset Police",
+     "pub": null,
+     "url": "https://news.dorset.police.uk/news-article/1f48d414-ccd2-f111-9da2-6045bdd24049",
+     "access": "Page reviewed"
+    },
+    {
+     "name": "Dorset Gazette",
+     "pub": "2026-10-28",
+     "url": "https://dorsetgazette.co.uk/story/350/appeal-following-series-of-burglaries-in-the-west-moors-area",
+     "access": "Page reviewed"
+    }
+   ],
+   "id": "DOR-10",
+   "grid": [
+    180,
+    70
+   ],
+   "limited": false,
+   "window": 11,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "cash"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Weymouth",
+   "start": "2026-09-23",
+   "end": "2026-09-23",
+   "time": "Around 05:00",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "A watch and mobile phone taken while an occupant was at home. Watch make unspecified.",
+   "ref": "55260148822",
+   "outcome": "",
+   "level": "Police",
+   "key": "dor9",
+   "counties": [
+    "Dorset"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Dorset Police",
+     "pub": null,
+     "url": "https://news.dorset.police.uk/news-article/db8af1e8-1eb8-f111-9da0-6045bdd24049",
+     "access": "Page reviewed"
+    },
+    {
+     "name": "KeeP 106",
+     "pub": "2026-09-25",
+     "url": "https://keep106.com/2026/09/25/burglary-in-weymouth-witness-appeal-3/",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "DOR-09",
+   "grid": [
+    140,
+    50
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Salisbury",
+   "start": "2026-09-09",
+   "end": "2026-09-09",
+   "time": "Approx. 12:25",
+   "site": "Business",
+   "event": "Reported burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "Cash in the thousands of pounds taken from a shop and post office safe. The local report calls it a burglary. The force appeal describes theft from the safe without specifying an offence classification. Year inferred from both publication dates.",
+   "ref": "54260109483",
+   "outcome": "",
+   "level": "Media",
+   "key": "wil2",
+   "counties": [
+    "Wiltshire"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Year inferred",
+   "features": {
+    "safe": "Contents taken"
+   },
+   "sources": [
+    {
+     "name": "Salisbury & Avon Gazette",
+     "pub": "2026-09-13",
+     "url": "https://salisburyandavon.co.uk/thousands-stolen-from-salisbury-post-office-safe/",
+     "access": "Page reviewed"
+    },
+    {
+     "name": "Wiltshire Police",
+     "pub": "2026-09-10",
+     "url": "https://www.wiltshire.police.uk/news/wiltshire/news/2026/september-2026/witness-appeal-after-thousands-of-pounds-stolen-from-store/",
+     "access": "Index only"
+    }
+   ],
+   "cluster": "",
+   "id": "WIL-03",
+   "grid": [
+    190,
+    100
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Different or uncertain offence"
+   ],
+   "traits": [
+    "safe / contents",
+    "cash"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Stalbridge",
+   "start": "2026-08-20",
+   "end": "2026-08-24",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "High-value jewellery and a safe containing documents taken.",
+   "ref": "55260133445",
+   "outcome": "",
+   "level": "Police",
+   "key": "dor8",
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "ST",
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Dorset Police",
+     "pub": null,
+     "url": "https://news.dorset.police.uk/news-article/3e767f35-0ea2-f111-9d9d-6045bdd24049",
+     "access": "Page reviewed"
+    }
+   ],
+   "id": "DOR-08",
+   "grid": [
+    150,
+    80
+   ],
+   "limited": false,
+   "window": 4,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Poole · Penn Hill",
+   "start": "2026-08-10",
+   "end": "2026-09-01",
+   "time": "09:00 on first date to 11:00 on last",
+   "site": "Other",
+   "event": "Burglary",
+   "tags": [
+    "grinder"
+   ],
+   "entry": "Garage entry forced. Grinder mentioned in connection with bicycle security.",
+   "detail": "Four bicycles and accessories taken. No report of a safe or jewellery. Year inferred from police reference and weekdays.",
+   "ref": "55260138318",
+   "outcome": "",
+   "level": "Index",
+   "key": "dor7",
+   "counties": [
+    "Dorset"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Year inferred",
+   "features": {
+    "grinder": "Bicycle security"
+   },
+   "sources": [
+    {
+     "name": "Dorset Alert",
+     "pub": null,
+     "url": "https://www.dorsetalert.co.uk/Alerts/A/491865/Local-Crime-Update---Penn-Hill",
+     "access": "Index only"
+    }
+   ],
+   "cluster": "",
+   "id": "DOR-07",
+   "grid": [
+    180,
+    60
+   ],
+   "limited": true,
+   "window": 22,
+   "omit": [
+    "Limited source",
+    "Wide or uncertain date"
+   ],
+   "traits": [
+    "grinder / bicycle security"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Brinkworth",
+   "start": "2026-07-26",
+   "end": "2026-07-26",
+   "time": "Approx. 22:45",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "medal"
+   ],
+   "entry": "Entry through rear door reported",
+   "detail": "Medals and a wedding ring reportedly taken during a house search. The report does not identify the medals as military. Year inferred from the appeal date and weekday.",
+   "ref": "",
+   "outcome": "Police were checking a possible link to discarded property nearby. No confirmed recovery stated.",
+   "level": "Media",
+   "key": "wil1",
+   "counties": [
+    "Wiltshire"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Year inferred",
+   "features": {
+    "medal": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Wiltshire 999s",
+     "pub": "2026-08-01",
+     "url": "https://www.wiltshire999s.co.uk/wedding-ring-stolen-brinkworth-burglary/",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "WIL-02",
+   "grid": [
+    180,
+    150
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "medal / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Poole · Canford Heath East",
+   "start": "2026-07-19",
+   "end": "2026-07-20",
+   "time": "23:45 to 03:21 next day",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Door damage with an axe reported.",
+   "detail": "Safe and contents taken from a home. The tool described was an axe. Year inferred from the police reference and weekdays.",
+   "ref": "55260110035",
+   "outcome": "",
+   "level": "Index",
+   "key": "dor6",
+   "counties": [
+    "Dorset"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Year inferred",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Dorset Alert",
+     "pub": null,
+     "url": "https://www.dorsetalert.co.uk/Alerts/A/473308/Local-Crime-Update---Canford-Heath-East",
+     "access": "Index only"
+    }
+   ],
+   "cluster": "",
+   "id": "DOR-06",
+   "grid": [
+    180,
+    60
+   ],
+   "limited": true,
+   "window": 1,
+   "omit": [
+    "Limited source"
+   ],
+   "traits": [
+    "safe / taken"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Bournemouth",
+   "start": "2026-06-25",
+   "end": "2026-06-25",
+   "time": "While occupants slept",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Entry unreported. Exit through window observed.",
+   "detail": "Apple Watch and other electronics stolen. The watch type differs from both watches in the appeal.",
+   "ref": "",
+   "outcome": "Report describes recovery of stolen property and a guilty plea. No itemised return list.",
+   "level": "Media",
+   "key": "dor5",
+   "counties": [
+    "Dorset"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Bournemouth One",
+     "pub": "2026-11-23",
+     "url": "https://live.bournemouthone.com/site/news/7880",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "DOR-05",
+   "grid": [
+    180,
+    60
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Salisbury",
+   "start": "2026-06-02",
+   "end": "2026-06-02",
+   "time": "Early hours",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "Nightclub burglary. An attempt to open a safe and theft of alcohol were reported from CCTV. No contents of the safe were reported taken. Incident year from the report published the next day.",
+   "ref": "",
+   "outcome": "Arrest at scene, guilty plea to burglary with intent to steal and community order.",
+   "level": "Media",
+   "key": "wil0",
+   "counties": [
+    "Wiltshire"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Year inferred",
+   "features": {
+    "safe": "Attempt only"
+   },
+   "sources": [
+    {
+     "name": "Salisbury & Avon Gazette",
+     "pub": "2026-06-03",
+     "url": "https://salisburyandavon.co.uk/man-sentenced-after-break-in-at-salisbury-nightclub/",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "WIL-01",
+   "grid": [
+    190,
+    100
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / attempt"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Basingstoke",
+   "start": "2026-05-28",
+   "end": "2026-05-28",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Watches, jewellery, a passport and electronics were reported stolen. No watch brand was given.",
+   "ref": "",
+   "outcome": "Police announced a burglary and theft charge. No conviction established by this report.",
+   "level": "Police",
+   "key": "ham3",
+   "counties": [
+    "Hampshire"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "pub": "2026-06-01",
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2026/june/man-46-charged-with-burglary-in-basingstoke/",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "HAM-06",
+   "grid": [
+    240,
+    120
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Plymouth",
+   "start": "2026-05-19",
+   "end": "2026-05-19",
+   "time": "",
+   "site": "Business",
+   "event": "Series",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Access to staff areas",
+   "detail": "Two businesses reported attempts to access office safes. Nothing was taken. Year from dated release and police reference.",
+   "ref": "50260128588",
+   "outcome": "Police described a single suspect for both attempts.",
+   "level": "Police",
+   "key": "sou5",
+   "counties": [
+    "Devon"
+   ],
+   "focus": false,
+   "kind": "Series",
+   "date_basis": "Year inferred",
+   "features": {
+    "safe": "Attempt only"
+   },
+   "sources": [
+    {
+     "name": "Devon & Cornwall Police",
+     "pub": "2026-06-05",
+     "url": "https://news.devon-cornwall.police.uk/news-article/1e31d373-ea60-f111-9d96-6045bdd24049",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "DEV-04",
+   "grid": null,
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Pooled or context record",
+    "Different or uncertain offence"
+   ],
+   "traits": [
+    "safe / attempt"
+   ]
+  },
+  {
+   "county": "Somerset",
+   "town": "Clevedon",
+   "start": "2026-05-16",
+   "end": "2026-05-16",
+   "time": "Around 02:00 BST",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "A bar safe containing cash and staff tips was carried away on CCTV. Date inferred from Saturday in a 19 May report. Original unavailable. Indexed reproduction only.",
+   "ref": "",
+   "outcome": "",
+   "level": "Index",
+   "key": "sou4",
+   "counties": [
+    "Somerset"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Inferred date",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "BBC News (indexed reproduction)",
+     "pub": "2026-05-19",
+     "url": "https://www.bbc.co.uk/news/articles/cx21550qdv9o",
+     "access": "Index only"
+    }
+   ],
+   "cluster": "",
+   "id": "SOM-03",
+   "grid": [
+    110,
+    140
+   ],
+   "limited": true,
+   "window": 0,
+   "omit": [
+    "Limited source"
+   ],
+   "traits": [
+    "safe / taken",
+    "cash"
+   ]
+  },
+  {
+   "county": "Somerset",
+   "town": "Walton-in-Gordano",
+   "start": "2026-05-10",
+   "end": "2026-05-25",
+   "time": "",
+   "site": "Other",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "Church safe broken into and silverware, including a fifteenth-century chalice, stolen. Dates follow the June release and reference. The release calls 25 May a Sunday. The calendar shows a Monday.",
+   "ref": "5226143633",
+   "outcome": "",
+   "level": "Police",
+   "key": "sou3",
+   "counties": [
+    "Somerset"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Weekday conflict",
+   "features": {
+    "safe": "Contents taken"
+   },
+   "sources": [
+    {
+     "name": "Avon and Somerset Police",
+     "pub": "2026-06-03",
+     "url": "https://www.avonandsomerset.police.uk/news/2026/06/appeal-after-silverware-stolen-in-north-somerset-church-burglary/",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "SOM-02",
+   "grid": [
+    120,
+    140
+   ],
+   "limited": false,
+   "window": 15,
+   "omit": [
+    "Wide or uncertain date"
+   ],
+   "traits": [
+    "safe / contents"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Exeter and Kennford",
+   "start": "2026-05-01",
+   "end": "2026-08-31",
+   "time": "",
+   "site": "Business",
+   "event": "Series",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Forced entry in at least one case",
+   "detail": "Cash taken from safes and tills among a series at retailers, charities and clubs. Bounds indicate months only. Police did not specify which premises had safes.",
+   "ref": "",
+   "outcome": "Police linked the offences. Guilty pleas and sentencing in December 2026.",
+   "level": "Police",
+   "key": "sou2",
+   "counties": [
+    "Devon"
+   ],
+   "focus": false,
+   "kind": "Series",
+   "date_basis": "Month range",
+   "features": {
+    "safe": "Contents taken across series"
+   },
+   "sources": [
+    {
+     "name": "Devon & Cornwall Police",
+     "pub": "2026-12-23",
+     "url": "https://news.devon-cornwall.police.uk/news-article/00a89146-e2fe-f111-9da7-6045bdd24049",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "DEV-03",
+   "grid": null,
+   "limited": false,
+   "window": 122,
+   "omit": [
+    "Pooled or context record",
+    "Different or uncertain offence",
+    "Wide or uncertain date"
+   ],
+   "traits": [
+    "safe / contents taken across series",
+    "forced entry",
+    "cash"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Poole",
+   "start": "2026-04-06",
+   "end": "2026-04-06",
+   "time": "Evening",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "A watch, cash and bank cards taken. The watch was not identified by brand.",
+   "ref": "",
+   "outcome": "A court convicted one person of all three Poole burglaries in this group.",
+   "level": "Media",
+   "cluster": "PL",
+   "key": "dor4",
+   "counties": [
+    "Dorset"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Dorset Gazette",
+     "pub": "2026-11-13",
+     "url": "https://dorsetgazette.co.uk/story/383/burglar-jailed-following-investigation-by-forces-neighbourhood-crime-team",
+     "access": "Page reviewed"
+    },
+    {
+     "name": "Bournemouth One",
+     "pub": "2026-11-13",
+     "url": "https://bournemouthone.com/news/5129",
+     "access": "Page reviewed"
+    }
+   ],
+   "id": "DOR-04",
+   "grid": [
+    180,
+    60
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "cash"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Poole",
+   "start": "2026-03-03",
+   "end": "2026-03-03",
+   "time": "Evening",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [],
+   "entry": "Unreported",
+   "detail": "Jewellery reportedly worth approximately £10,000 taken. Included to document the series.",
+   "ref": "",
+   "outcome": "A court convicted one person of all three Poole burglaries in this group.",
+   "level": "Media",
+   "cluster": "PL",
+   "key": "dor3",
+   "counties": [
+    "Dorset"
+   ],
+   "focus": false,
+   "kind": "Context",
+   "date_basis": "Incident window",
+   "features": {},
+   "sources": [
+    {
+     "name": "Dorset Gazette",
+     "pub": "2026-11-13",
+     "url": "https://dorsetgazette.co.uk/story/383/burglar-jailed-following-investigation-by-forces-neighbourhood-crime-team",
+     "access": "Page reviewed"
+    },
+    {
+     "name": "Bournemouth One",
+     "pub": "2026-11-13",
+     "url": "https://bournemouthone.com/news/5129",
+     "access": "Page reviewed"
+    }
+   ],
+   "id": "DOR-03",
+   "grid": [
+    180,
+    60
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Pooled or context record"
+   ],
+   "traits": [
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Thornford",
+   "start": "2026-02-15",
+   "end": "2026-02-26",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "Jewellery and a safe taken from a home. Year follows the report date and reference.",
+   "ref": "55260028332",
+   "outcome": "",
+   "level": "Media",
+   "key": "dor1",
+   "counties": [
+    "Dorset"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Year inferred",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "The New Blackmore Vale Magazine",
+     "pub": "2026-02-27",
+     "url": "https://blackmorevale.net/jewellery-and-safe-taken-in-thornford-burglary/",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "DOR-02",
+   "grid": [
+    140,
+    80
+   ],
+   "limited": false,
+   "window": 11,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Plymouth",
+   "start": "2026-02-03",
+   "end": "2026-02-03",
+   "time": "Around 22:00",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Watches and jewellery reportedly taken from an auction house. Secondary, AI-assisted account of 5 February press coverage. Original article unverified.",
+   "ref": "50260029265",
+   "outcome": "Some suspected stolen property reportedly recovered. No item-level confirmation.",
+   "level": "Secondary",
+   "key": "sou7",
+   "counties": [
+    "Devon"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Burglaries.uk (secondary)",
+     "pub": "2026-06-30",
+     "url": "https://burglaries.uk/2026/06/30/burglary-at-an-auction-house-in-plymouth/",
+     "access": "Secondary only"
+    }
+   ],
+   "cluster": "",
+   "id": "DEV-02",
+   "grid": [
+    30,
+    20
+   ],
+   "limited": true,
+   "window": 0,
+   "omit": [
+    "Limited source"
+   ],
+   "traits": [
+    "watch / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Somerset",
+   "town": "Bridgwater, Yeovil, Somerton and Glastonbury",
+   "start": "2026-02-01",
+   "end": "2026-02-05",
+   "time": "",
+   "site": "Unclear",
+   "event": "Series",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Forced entry",
+   "detail": "Police reported high-value gold, cash and safe thefts across a wider region. Dates bound the early February Somerset reports only. Exact incident dates and which premises lost safes were not stated.",
+   "ref": "5225345842",
+   "outcome": "Grouped in a police warning. No attribution to a common offender assumed.",
+   "level": "Police",
+   "key": "sou1",
+   "counties": [
+    "Somerset"
+   ],
+   "focus": false,
+   "kind": "Series",
+   "date_basis": "Report window",
+   "features": {
+    "safe": "Regional report"
+   },
+   "sources": [
+    {
+     "name": "Avon and Somerset Police",
+     "pub": "2026-02-05",
+     "url": "https://www.avonandsomerset.police.uk/news/2026/02/warning-issued-following-high-value-gold-thefts/",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "SOM-01",
+   "grid": null,
+   "limited": false,
+   "window": 4,
+   "omit": [
+    "Pooled or context record",
+    "Different or uncertain offence",
+    "Wide or uncertain date"
+   ],
+   "traits": [
+    "safe / regional report",
+    "forced entry",
+    "cash"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Poole",
+   "start": "2026-01-30",
+   "end": "2026-01-30",
+   "time": "Afternoon",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [],
+   "entry": "Unreported",
+   "detail": "Jewellery reportedly worth approximately £3,000 taken. Included to document the series.",
+   "ref": "",
+   "outcome": "A court convicted one person of all three Poole burglaries in this group.",
+   "level": "Media",
+   "cluster": "PL",
+   "key": "dor2",
+   "counties": [
+    "Dorset"
+   ],
+   "focus": false,
+   "kind": "Context",
+   "date_basis": "Incident window",
+   "features": {},
+   "sources": [
+    {
+     "name": "Dorset Gazette",
+     "pub": "2026-11-13",
+     "url": "https://dorsetgazette.co.uk/story/383/burglar-jailed-following-investigation-by-forces-neighbourhood-crime-team",
+     "access": "Page reviewed"
+    },
+    {
+     "name": "Bournemouth One",
+     "pub": "2026-11-13",
+     "url": "https://bournemouthone.com/news/5129",
+     "access": "Page reviewed"
+    }
+   ],
+   "id": "DOR-01",
+   "grid": [
+    180,
+    60
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Pooled or context record"
+   ],
+   "traits": [
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Waterlooville",
+   "start": "2026-01-27",
+   "end": "2026-01-28",
+   "time": "18:30–08:00",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Window smashed",
+   "detail": "A veterinary practice reported a missing safe and £200, plus damage to items inside.",
+   "ref": "44260047361",
+   "outcome": "",
+   "level": "Media",
+   "key": "ham2",
+   "counties": [
+    "Hampshire"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "The News (Portsmouth)",
+     "pub": "2026-02-02",
+     "url": "https://www.portsmouth.co.uk/news/crime/waterlooville-vets-window-smashed-and-ps200-stolen-5500100",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "HAM-05",
+   "grid": [
+    240,
+    80
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "window damage"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Torquay",
+   "start": "2026-01-14",
+   "end": "2026-01-14",
+   "time": "Around 01:00",
+   "site": "Home",
+   "event": "Home intrusion",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Demand for watches seen online during a home intrusion. No watches obtained here. The occupant was kidnapped.",
+   "ref": "",
+   "outcome": "Police linked some participants to a Southampton burglary on 11 January. Sentences imposed on 14 July 2026.",
+   "level": "Police",
+   "key": "sou0",
+   "counties": [
+    "Devon"
+   ],
+   "cluster": "TS",
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "watch": "Demanded, none obtained"
+   },
+   "sources": [
+    {
+     "name": "Devon & Cornwall Police",
+     "pub": null,
+     "url": "https://news.devon-cornwall.police.uk/news-article/65ffe397-3980-f111-9d99-6045bdd24049",
+     "access": "Page reviewed"
+    }
+   ],
+   "id": "DEV-01",
+   "grid": [
+    70,
+    30
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Different or uncertain offence"
+   ],
+   "traits": [
+    "watch / demanded, none obtained"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Southampton",
+   "start": "2026-01-11",
+   "end": "2026-01-11",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [],
+   "entry": "Unreported",
+   "detail": "Residential burglary included as context for the Torquay watch demand. The police account does not specify any property taken here.",
+   "ref": "",
+   "outcome": "Police explicitly linked some participants to both the 11 January and 14 January incidents. Year from sequence in the police report.",
+   "level": "Police",
+   "cluster": "TS",
+   "key": "dor15",
+   "counties": [
+    "Hampshire"
+   ],
+   "focus": false,
+   "kind": "Context",
+   "date_basis": "Year inferred",
+   "features": {},
+   "sources": [
+    {
+     "name": "Devon & Cornwall Police",
+     "pub": null,
+     "url": "https://news.devon-cornwall.police.uk/news-article/65ffe397-3980-f111-9d99-6045bdd24049",
+     "access": "Page reviewed"
+    }
+   ],
+   "id": "HAM-04",
+   "grid": [
+    220,
+    80
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Pooled or context record"
+   ],
+   "traits": []
+  },
+  {
+   "county": "Hampshire",
+   "town": "Horton Heath",
+   "start": "2026-01-08",
+   "end": "2026-01-08",
+   "time": "22:40–22:55",
+   "site": "Other",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Office window forced",
+   "detail": "A safe with jewellery, cash and personal documents was reportedly taken from a nursing home office.",
+   "ref": "44260011828",
+   "outcome": "",
+   "level": "Police",
+   "key": "ham1",
+   "counties": [
+    "Hampshire"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "sources": [
+    {
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "pub": "2026-01-13",
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/january/appeal-for-witnesses-and-cctv-following-horton-heath-burglary/",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "HAM-03",
+   "grid": [
+    220,
+    80
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "jewellery",
+    "window damage",
+    "forced entry",
+    "cash"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Eastleigh",
+   "start": "2026-01-03",
+   "end": "2026-01-03",
+   "time": "17:24–19:50",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "grinder"
+   ],
+   "entry": "Perimeter fencing forced, angle grinder suspected",
+   "detail": "Police reported the theft of six micro excavators from a business. They described use of a grinder as a possibility.",
+   "ref": "44260005324",
+   "outcome": "",
+   "level": "Police",
+   "key": "ham0",
+   "counties": [
+    "Hampshire"
+   ],
+   "focus": false,
+   "kind": "Individual",
+   "date_basis": "Incident window",
+   "features": {
+    "grinder": "Suspected use"
+   },
+   "sources": [
+    {
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "pub": "2026-01-08",
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/january/appeal-for-witnesses-and-information-following-business-burglary-in-eastleigh/",
+     "access": "Page reviewed"
+    }
+   ],
+   "cluster": "",
+   "id": "HAM-02",
+   "grid": [
+    220,
+    90
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Uncertain feature"
+   ],
+   "traits": [
+    "grinder / suspected use",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Southampton and Exeter (Devon)",
+   "start": "2026-01-01",
+   "end": "2026-06-30",
+   "time": "January–June, exact dates unreported",
+   "site": "Home",
+   "event": "Series",
+   "tags": [
+    "medal",
+    "watch"
+   ],
+   "entry": "Windows broken at several homes",
+   "detail": "Military medals and watches feature in a combined inventory across homes in Southampton and one in Exeter. The report does not assign these items to a particular property or say they were taken together. Month bounds only.",
+   "ref": "",
+   "outcome": "Police reported guilty pleas and a custodial sentence for the series. Two further burglaries were taken into consideration.",
+   "level": "Index",
+   "key": "ham4",
+   "counties": [
+    "Hampshire",
+    "Devon"
+   ],
+   "focus": false,
+   "kind": "Series",
+   "date_basis": "Month range",
+   "features": {
+    "medal": "Combined inventory",
+    "watch": "Combined inventory"
+   },
+   "sources": [
+    {
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "pub": "2026-08-21",
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2026/august/man-jailed-for-over-four-years-for-burglary-series/",
+     "access": "Index only"
+    }
+   ],
+   "cluster": "",
+   "id": "HAM-01",
+   "grid": null,
+   "limited": true,
+   "window": 180,
+   "omit": [
+    "Pooled or context record",
+    "Different or uncertain offence",
+    "Limited source",
+    "Wide or uncertain date"
+   ],
+   "traits": [
+    "medal / combined inventory",
+    "watch / combined inventory",
+    "window damage"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Stalbridge",
+   "start": "2025-12-11",
+   "end": "2025-12-14",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch",
+    "medal"
+   ],
+   "entry": "Unreported",
+   "detail": "Three gold harp-shaped medals and several watches, including an unspecified Omega, were taken with jewellery and silverware. No military award or SBS marking is described.",
+   "ref": "55250184158",
+   "outcome": "",
+   "level": "Police",
+   "id": "DOR-H18",
+   "key": "historical_dor18",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen",
+    "medal": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://news.dorset.police.uk/news-article/55b640fe-47ea-f011-9d8a-6045bdd24049",
+     "pub": null,
+     "name": "Dorset Police",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    150,
+    80
+   ],
+   "limited": false,
+   "window": 3,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "medal / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Kingskerswell",
+   "start": "2025-11-22",
+   "end": "2025-11-22",
+   "time": "Around 20:30",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "A safe was removed from a pub. Its contents were not specified.",
+   "ref": "Log 661 of 22/11/25",
+   "outcome": "",
+   "level": "Media",
+   "id": "DEV-H10",
+   "key": "historical_sw15",
+   "focus": false,
+   "counties": [
+    "Devon"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.middevonadvertiser.co.uk/news/safe-stolen-from-pub-as-police-seek-witnesses-854353",
+     "pub": "2025-11-24",
+     "name": "Mid-Devon Advertiser",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    60,
+    30
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / taken"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Plymouth",
+   "start": "2025-11-10",
+   "end": "2025-11-11",
+   "time": "",
+   "site": "Home",
+   "event": "Series",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Police attributed recovered jewellery and watches to two burglaries together. The second was reported the next day. No individual watch breakdown was given.",
+   "ref": "",
+   "outcome": "Police recovered the items. A prison sentence followed in the wider series.",
+   "level": "Police",
+   "id": "DEV-H09",
+   "key": "historical_sw14",
+   "focus": false,
+   "counties": [
+    "Devon"
+   ],
+   "cluster": "PY",
+   "kind": "Series",
+   "features": {
+    "watch": "Combined inventory"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://news.devon-cornwall.police.uk/news-article/19c531e7-864f-f111-9d96-6045bdd24049",
+     "pub": null,
+     "name": "Devon & Cornwall Police",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": null,
+   "limited": false,
+   "window": 1,
+   "omit": [
+    "Pooled or context record",
+    "Different or uncertain offence"
+   ],
+   "traits": [
+    "watch / combined inventory",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Plymouth",
+   "start": "2025-11-04",
+   "end": "2025-11-04",
+   "time": "11:00–14:00",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "medal",
+    "watch"
+   ],
+   "entry": "Forced entry reported",
+   "detail": "The inventory included a naval long service medal, football medals and a gold Omega with a black strap. A Rolex strap was listed separately.",
+   "ref": "",
+   "outcome": "",
+   "level": "Media",
+   "id": "DEV-H08",
+   "key": "historical_sw13",
+   "focus": false,
+   "counties": [
+    "Devon"
+   ],
+   "cluster": "PY",
+   "kind": "Individual",
+   "features": {
+    "medal": "Reported stolen",
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hellorayo.co.uk/greatest-hits/plymouth/news/police-appeal-after-high-value-burglary-in-plymouth",
+     "pub": "2025-11-05",
+     "name": "Greatest Hits Radio Plymouth",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    30,
+    20
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "medal / taken",
+    "watch / taken",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Farnborough",
+   "start": "2025-10-28",
+   "end": "2025-10-28",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "A watch, jewellery, perfume, a handbag and electronics were taken. The Bordon Herald confirms the year.",
+   "ref": "",
+   "outcome": "Police reported guilty pleas covering both the 22 and 28 October Farnborough watch burglaries.",
+   "level": "Police",
+   "id": "HAM-H33",
+   "key": "historical_ham31",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "FA",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2026/june/burglar-63-jailed-for-stealing-jewellery-watches-and-cash-from-homes-in-farnborough/",
+     "pub": "2026-06-05",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    },
+    {
+     "url": "https://www.bordonherald.com/news/courts/burglar-jailed-after-stealing-jewellery-watches-and-cash-914553",
+     "pub": "2026-06-05",
+     "name": "Bordon Herald",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    260,
+    120
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery",
+    "bags"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Farnborough",
+   "start": "2025-10-22",
+   "end": "2025-10-22",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "A watch, wallet, cash and jewellery were taken. The Bordon Herald confirms the year.",
+   "ref": "",
+   "outcome": "Police reported guilty pleas covering both the 22 and 28 October Farnborough watch burglaries.",
+   "level": "Police",
+   "id": "HAM-H32",
+   "key": "historical_ham30",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "FA",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2026/june/burglar-63-jailed-for-stealing-jewellery-watches-and-cash-from-homes-in-farnborough/",
+     "pub": "2026-06-05",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    },
+    {
+     "url": "https://www.bordonherald.com/news/courts/burglar-jailed-after-stealing-jewellery-watches-and-cash-914553",
+     "pub": "2026-06-05",
+     "name": "Bordon Herald",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    260,
+    120
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery",
+    "cash"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Horndean",
+   "start": "2025-09-26",
+   "end": "2025-10-11",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Police reported a combined loss of about £15,000 in watches and jewellery.",
+   "ref": "44250460980",
+   "outcome": "One incident in a joint Horndean and Waterlooville appeal. Reference covers the appeal.",
+   "level": "Police",
+   "id": "HAM-H31",
+   "key": "historical_ham29",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2025/november/appeal-following-series-of-burglaries-in-horndean-and-waterlooville/",
+     "pub": "2025-11-24",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    240,
+    80
+   ],
+   "limited": false,
+   "window": 15,
+   "omit": [
+    "Wide or uncertain date"
+   ],
+   "traits": [
+    "watch / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Southampton",
+   "start": "2025-09-19",
+   "end": "2025-09-22",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "A watch and a jewellery box were reported missing.",
+   "ref": "",
+   "outcome": "Police located the suspected stolen property and reported a charge.",
+   "level": "Police",
+   "id": "HAM-H30",
+   "key": "historical_ham28",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2025/october-2025/man-charged-and-stolen-property-recovered-following-burglary-in-southampton/",
+     "pub": "2025-10-08",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    220,
+    80
+   ],
+   "limited": false,
+   "window": 3,
+   "omit": [],
+   "traits": [
+    "watch / taken"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Exeter",
+   "start": "2025-09-10",
+   "end": "2025-09-10",
+   "time": "Reported around 05:00",
+   "site": "Other",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Suspected forced entry",
+   "detail": "A museum reported 17 antique pocket watches missing, including early chronometers. An antique firearm was also taken.",
+   "ref": "Log 64 of 10/09/25",
+   "outcome": "",
+   "level": "Police",
+   "id": "DEV-H07",
+   "key": "historical_sw12",
+   "focus": false,
+   "counties": [
+    "Devon"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://news.devon-cornwall.police.uk/news-article/145518ec-c48f-f011-9d82-6045bdd24049",
+     "pub": null,
+     "name": "Devon & Cornwall Police",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    70,
+    60
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Somerset",
+   "town": "North Petherton",
+   "start": "2025-08-14",
+   "end": "2025-08-15",
+   "time": "19:30–19:45 next day",
+   "site": "Unclear",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Forced entry",
+   "detail": "A sentimental pocket watch, two gold chains and tools were stolen.",
+   "ref": "5225231169",
+   "outcome": "",
+   "level": "Media",
+   "id": "SOM-H06",
+   "key": "historical_sw11",
+   "focus": false,
+   "counties": [
+    "Somerset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hellorayo.co.uk/hits-radio/bristol/news/pocket-watch-stolen-north-petherton",
+     "pub": "2025-08-17",
+     "name": "Hits Radio",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    100,
+    100
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Salisbury",
+   "start": "2025-08-07",
+   "end": "2025-08-07",
+   "time": "Early hours",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "A safe was found outside the home. Police believed its contents had been targeted. No loss of contents was confirmed.",
+   "ref": "",
+   "outcome": "Guilty plea to aggravated burglary and custodial sentence.",
+   "level": "Media",
+   "id": "WIL-H12",
+   "key": "historical_wil11",
+   "focus": false,
+   "counties": [
+    "Wiltshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Found outside"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.salisburyradio.co.uk/news/local-news/burglar-who-broke-into-house-and-attacked-victim-whilst-he-slept-is-jailed/",
+     "pub": "2026-03-06",
+     "name": "Salisbury Radio",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    190,
+    100
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Uncertain feature"
+   ],
+   "traits": [
+    "safe / found outside"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Blandford Forum",
+   "start": "2025-05-12",
+   "end": "2025-05-14",
+   "time": "13:00 to 12:00 two days later",
+   "site": "Other",
+   "event": "Burglary",
+   "tags": [
+    "medal"
+   ],
+   "entry": "Unreported",
+   "detail": "A Royal British Legion building lost three First World War medals and donations. The medals predate the reference awards.",
+   "ref": "",
+   "outcome": "",
+   "level": "Media",
+   "date_basis": "Year inferred",
+   "id": "DOR-H17",
+   "key": "historical_dor17",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "medal": "Reported stolen"
+   },
+   "sources": [
+    {
+     "url": "https://blackmorevale.net/more-than-1000-raised-after-blandford-rbl-branch-broken-into/",
+     "pub": "2025-05-27",
+     "name": "New Blackmore Vale",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    160,
+    70
+   ],
+   "limited": false,
+   "window": 2,
+   "omit": [],
+   "traits": [
+    "medal / taken"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Bournemouth",
+   "start": "2025-05-11",
+   "end": "2025-05-12",
+   "time": "20:00 to 12:00 next day",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Entry forced",
+   "detail": "A watch, jewellery, fishing and camping equipment, a tablet and trainers were reported stolen from a flat.",
+   "ref": "",
+   "outcome": "Police reported an arrest and release under investigation.",
+   "level": "Police",
+   "id": "DOR-H16",
+   "key": "historical_dor16",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://news.dorset.police.uk/news-article/6aba2d42-4a41-f011-9d7b-6045bdd24049",
+     "pub": null,
+     "name": "Dorset Police",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    180,
+    60
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Coombe Bissett",
+   "start": "2025-05-02",
+   "end": "2025-05-02",
+   "time": "About 16:00",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "medal"
+   ],
+   "entry": "Unreported",
+   "detail": "Several medals were reported stolen, including sporting medals. No military award was specified. Year from the appeal and police reference.",
+   "ref": "54250053257",
+   "outcome": "",
+   "level": "Media",
+   "id": "WIL-H11",
+   "key": "historical_wil10",
+   "focus": false,
+   "counties": [
+    "Wiltshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "medal": "Reported stolen"
+   },
+   "date_basis": "Year inferred",
+   "sources": [
+    {
+     "url": "https://www.hellorayo.co.uk/greatest-hits/salisbury/news/sporting-medals-stolen-coombe-bissett-burglary",
+     "pub": "2025-05-08",
+     "name": "Greatest Hits Radio Salisbury",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    190,
+    90
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "medal / taken"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Nettleton",
+   "start": "2025-04-30",
+   "end": "2025-04-30",
+   "time": "15:15–16:30",
+   "site": "Unclear",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Jewellery and watches worth a combined £40,000 were reported stolen. Year from the following day’s report.",
+   "ref": "",
+   "outcome": "Police were considering possible links between burglaries in Nettleton, Corsham and Swindon.",
+   "level": "Media",
+   "id": "WIL-H10",
+   "key": "historical_wil9",
+   "focus": false,
+   "counties": [
+    "Wiltshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Year inferred",
+   "sources": [
+    {
+     "url": "https://www.calnenews.com/local-news/police-appeal-for-witnesses-after-high-value-burglaries-in-chippenham-and-corsham",
+     "pub": "2025-05-01",
+     "name": "Calne News",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    160,
+    140
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Sherston",
+   "start": "2025-04-19",
+   "end": "2025-04-20",
+   "time": "Evening to around 07:00 next day",
+   "site": "Unclear",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Two watches were thought to have been stolen. No models were given. Year from the appeal and police reference.",
+   "ref": "54250047917",
+   "outcome": "",
+   "level": "Media",
+   "id": "WIL-H09",
+   "key": "historical_wil8",
+   "focus": false,
+   "counties": [
+    "Wiltshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Possibly stolen"
+   },
+   "date_basis": "Year inferred",
+   "sources": [
+    {
+     "url": "https://www.hellorayo.co.uk/greatest-hits/salisbury/news/police-appeal-after-burglary-in-sherston",
+     "pub": "2025-04-23",
+     "name": "Greatest Hits Radio Salisbury",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    160,
+    150
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [
+    "Uncertain feature"
+   ],
+   "traits": [
+    "watch / possibly stolen"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Weymouth",
+   "start": "2025-03-22",
+   "end": "2025-03-23",
+   "time": "21:30 to 22:25 next day",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Wedding rings and watches taken. The Omega was identified as a black-faced Speedmaster, a different model from the missing Seamaster.",
+   "ref": "55250041196",
+   "outcome": "",
+   "level": "Media",
+   "id": "DOR-H15",
+   "key": "historical_dor15",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/police-appeal-residential-burglary-weymouth",
+     "pub": "2025-03-26",
+     "name": "Hits Radio · Rayo",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    140,
+    50
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Plymouth",
+   "start": "2025-02-13",
+   "end": "2025-02-13",
+   "time": "17:30–19:00 and around 22:00",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Entry via adjoining premises",
+   "detail": "A jeweller lost watches and jewellery in two visits on the same evening. Year inferred from the weekday and police reference.",
+   "ref": "50250038839",
+   "outcome": "",
+   "level": "Police",
+   "date_basis": "Year inferred",
+   "id": "DEV-H06",
+   "key": "historical_sw10",
+   "focus": false,
+   "counties": [
+    "Devon"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "sources": [
+    {
+     "url": "https://news.devon-cornwall.police.uk/news-article/687f61a2-91ef-ef11-9d75-6045bdd24049",
+     "pub": null,
+     "name": "Devon & Cornwall Police",
+     "access": "Page reviewed"
+    },
+    {
+     "url": "https://www.plymouthchronicle.co.uk/police-seize-burglary-items-and-look-for-the-owners/",
+     "pub": "2025-02-26",
+     "name": "Plymouth Chronicle",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    30,
+    20
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Somerset",
+   "town": "Shepton Mallet",
+   "start": "2025-02-01",
+   "end": "2025-02-28",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Two vintage watches were among the reported losses from a cottage. The sentencing report places the burglary in February 2025. Earlier coverage gave 19 December or 2 February as alternatives.",
+   "ref": "",
+   "outcome": "Guilty plea and a suspended sentence.",
+   "level": "Media",
+   "date_basis": "Month range",
+   "id": "SOM-H05",
+   "key": "historical_sw9",
+   "focus": false,
+   "counties": [
+    "Somerset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "sources": [
+    {
+     "url": "https://www.mnrjournal.co.uk/news/shaun-sheldon-frome-burglar-crown-court-suspended-prison-sentence-stole-stuffed-barn-own-african-carved-statue-shepton-mallet-bizarre-list-items-theft-sentenced-964777",
+     "pub": "2026-10-19",
+     "name": "The Midsomer Norton & Radstock Journal",
+     "access": "Page reviewed"
+    },
+    {
+     "url": "https://www.mnrjournal.co.uk/news/frome-shepton-mallet-burglary-cottage-theft-stole-stealing-stuffed-bar-own-african-carve-statue-man-three-feet-tall-taunton-crown-court-guilty-shaun-sheldon-remand-custody-955832",
+     "pub": "2026-09-16",
+     "name": "The Midsomer Norton & Radstock Journal",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    140,
+    110
+   ],
+   "limited": false,
+   "window": 27,
+   "omit": [
+    "Wide or uncertain date"
+   ],
+   "traits": [
+    "watch / taken"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Southampton",
+   "start": "2025-01-06",
+   "end": "2025-01-06",
+   "time": "About 01:00",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Forced entry",
+   "detail": "Electrical items were stolen from a restaurant. Police described an apparent attempt to remove a safe.",
+   "ref": "44250006261",
+   "outcome": "",
+   "level": "Police",
+   "id": "HAM-H29",
+   "key": "historical_ham27",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Apparent attempted theft"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2025/january/police-appeal-after-southampton-restaurant-broken-into/",
+     "pub": "2025-01-26",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    220,
+    80
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Uncertain feature"
+   ],
+   "traits": [
+    "safe / attempt",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Somerset",
+   "town": "Bath",
+   "start": "2024-11-19",
+   "end": "2024-11-19",
+   "time": "Evening",
+   "site": "Home",
+   "event": "Series",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Window entry",
+   "detail": "The combined inventory for two homes included 12 watches from brands including Rolex, Omega and Cartier. The individual losses were not separated. Year inferred from the reference and weekday.",
+   "ref": "5224308799",
+   "outcome": "Police investigated the two burglaries as linked.",
+   "level": "Media",
+   "date_basis": "Year inferred",
+   "id": "SOM-H04",
+   "key": "historical_sw8",
+   "focus": false,
+   "counties": [
+    "Somerset"
+   ],
+   "cluster": "",
+   "kind": "Series",
+   "features": {
+    "watch": "Combined inventory"
+   },
+   "sources": [
+    {
+     "url": "https://www.mnrjournal.co.uk/news/cctv-released-after-12-watches-including-rolex-and-omega-were-stolen-in-burglary-760052",
+     "pub": "2025-01-28",
+     "name": "The Midsomer Norton & Radstock Journal",
+     "access": "Page reviewed"
+    },
+    {
+     "url": "https://www.itv.com/news/westcountry/2025-01-28/cctv-shows-moment-burglar-creeps-into-home",
+     "pub": "2025-01-28",
+     "name": "ITV News West Country",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": null,
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Pooled or context record",
+    "Different or uncertain offence"
+   ],
+   "traits": [
+    "watch / combined inventory"
+   ]
+  },
+  {
+   "county": "Somerset",
+   "town": "Taunton",
+   "start": "2024-11-09",
+   "end": "2024-11-09",
+   "time": "Around 20:30",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "CCTV recorded the removal of a safe containing cash from a business.",
+   "ref": "5224296022",
+   "outcome": "",
+   "level": "Media",
+   "id": "SOM-H03",
+   "key": "historical_sw7",
+   "focus": false,
+   "counties": [
+    "Somerset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.itv.com/news/westcountry/2024-12-30/moment-two-masked-men-steal-safe-from-taunton-business",
+     "pub": "2024-12-30",
+     "name": "ITV News West Country",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    100,
+    90
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "cash"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Lee-on-the-Solent",
+   "start": "2024-11-07",
+   "end": "2024-11-08",
+   "time": "20:00–07:00",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "medal"
+   ],
+   "entry": "Unreported",
+   "detail": "Two war medals were taken with jewellery. Police described a Russian Convoy medal in a white box and a silver-plated medal in a navy box.",
+   "ref": "44240488694",
+   "outcome": "",
+   "level": "Police",
+   "id": "HAM-H28",
+   "key": "historical_ham26",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "medal": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/november/appeal-after-war-medals-and-jewellery-stolen-in-lee-on-the-solent-burglary/",
+     "pub": "2024-11-26",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    230,
+    70
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "medal / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Fleet",
+   "start": "2024-10-26",
+   "end": "2024-10-26",
+   "time": "18:15–21:50",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Door entry",
+   "detail": "Watches and jewellery were taken.",
+   "ref": "44240467131",
+   "outcome": "",
+   "level": "Police",
+   "id": "HAM-H27",
+   "key": "historical_ham25",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2024/november/hart-and-rushmoor-residents-urged-to-be-on-their-guard-following-recent-burglary-reports/",
+     "pub": "2024-11-01",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    260,
+    120
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Southsea",
+   "start": "2024-10-09",
+   "end": "2024-10-09",
+   "time": "09:45–10:00",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Forced entry",
+   "detail": "An intruder confronted the resident and took several watches and jewellery from boxes.",
+   "ref": "44240438501",
+   "outcome": "",
+   "level": "Police",
+   "id": "HAM-H26",
+   "key": "historical_ham24",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/october-2024/appeal-after-man-forces-into-southsea-home-and-steals-jewellery-and-watches/",
+     "pub": "2024-10-13",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    240,
+    60
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Combe Martin",
+   "start": "2024-09-05",
+   "end": "2024-09-06",
+   "time": "Overnight",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "safe",
+    "grinder"
+   ],
+   "entry": "Forced entry reported",
+   "detail": "A wildlife park reported angle grinder use on the office safe. Takings and charity cash were stolen.",
+   "ref": "",
+   "outcome": "",
+   "level": "Media",
+   "id": "DEV-H05",
+   "key": "historical_sw6",
+   "focus": false,
+   "counties": [
+    "Devon"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Contents taken",
+    "grinder": "Reported use on safe"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.itv.com/news/westcountry/2024-09-07/wildlife-park-launches-appeal-after-thieves-steal-thousands-in-overnight-raid",
+     "pub": "2024-09-07",
+     "name": "ITV News West Country",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    30,
+    110
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "safe / contents",
+    "grinder / reported use on safe",
+    "forced entry",
+    "cash"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Petersfield",
+   "start": "2024-07-14",
+   "end": "2024-07-14",
+   "time": "16:00–18:00",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Door entry",
+   "detail": "A silver Cartier watch valued around £2,500, a gemstone ring and a purse were taken from an occupied home.",
+   "ref": "44240298502",
+   "outcome": "Police described two burglaries together. The watch was taken from one address.",
+   "level": "Police",
+   "id": "HAM-H25",
+   "key": "historical_ham23",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/july/appeal-following-petersfield-burglaries/",
+     "pub": "2024-07-17",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    250,
+    90
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Puddington",
+   "start": "2024-07-12",
+   "end": "2024-07-13",
+   "time": "Overnight",
+   "site": "Other",
+   "event": "Burglary",
+   "tags": [
+    "grinder"
+   ],
+   "entry": "Forced entry",
+   "detail": "The family reported angle grinder use during a yard and shed break-in. A quad bike and trailer were taken.",
+   "ref": "",
+   "outcome": "",
+   "level": "Media",
+   "id": "DEV-H04",
+   "key": "historical_sw5",
+   "focus": false,
+   "counties": [
+    "Devon"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "grinder": "Reported use during entry"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.creditoncourier.co.uk/news/999/rural-thefts-continue-in-mid-devon-707524",
+     "pub": "2024-07-26",
+     "name": "Crediton Courier",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    60,
+    80
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "grinder / reported use during entry",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Portsmouth",
+   "start": "2024-05-23",
+   "end": "2024-05-23",
+   "time": "00:30–06:30",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Suspected door entry",
+   "detail": "A watch, sunglasses, a wallet and a car key were taken.",
+   "ref": "44240215997",
+   "outcome": "",
+   "level": "Police",
+   "id": "HAM-H24",
+   "key": "historical_ham22",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/june/doorbell-camera-footage-released-after-burglary-in-portsmouth/",
+     "pub": "2024-06-04",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    240,
+    70
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Bishop’s Waltham",
+   "start": "2024-05-17",
+   "end": "2024-05-17",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Jewellery and watches were taken.",
+   "ref": "",
+   "outcome": "One court outcome covers these selected incidents and others in the same series.",
+   "level": "Police",
+   "cluster": "BH",
+   "date_basis": "Year inferred",
+   "id": "HAM-H01",
+   "key": "historical_dor14",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2024/august/burglar-41-jailed-for-five-years-after-he-stole-jewellery-in-hampshire-and-dorset2/",
+     "pub": "2024-08-08",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    230,
+    80
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Colehill",
+   "start": "2024-05-08",
+   "end": "2024-05-08",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [],
+   "entry": "Unreported",
+   "detail": "Jewellery reported stolen.",
+   "ref": "",
+   "outcome": "One court outcome covers these selected incidents and others in the same series.",
+   "level": "Police",
+   "cluster": "BH",
+   "date_basis": "Year inferred",
+   "id": "DOR-H14",
+   "key": "historical_dor13",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "kind": "Context",
+   "features": {},
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2024/august/burglar-41-jailed-for-five-years-after-he-stole-jewellery-in-hampshire-and-dorset2/",
+     "pub": "2024-08-08",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    180,
+    70
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Pooled or context record"
+   ],
+   "traits": [
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Bournemouth",
+   "start": "2024-04-24",
+   "end": "2024-04-24",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [],
+   "entry": "Unreported",
+   "detail": "Jewellery, cameras, computer equipment and coins reported stolen.",
+   "ref": "",
+   "outcome": "One court outcome covers these selected incidents and others in the same series.",
+   "level": "Police",
+   "cluster": "BH",
+   "date_basis": "Year inferred",
+   "id": "DOR-H13",
+   "key": "historical_dor12",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "kind": "Context",
+   "features": {},
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2024/august/burglar-41-jailed-for-five-years-after-he-stole-jewellery-in-hampshire-and-dorset2/",
+     "pub": "2024-08-08",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    180,
+    60
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Pooled or context record"
+   ],
+   "traits": [
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Poole",
+   "start": "2024-04-23",
+   "end": "2024-04-23",
+   "time": "11:00–21:30",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Two watches, earrings, a brooch and other jewellery were taken.",
+   "ref": "55240060300",
+   "outcome": "",
+   "level": "Media",
+   "id": "DOR-H12",
+   "key": "historical_dor11",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/jewellery-stolen-poole-burglary-2",
+     "pub": "2024-04-27",
+     "name": "Hits Radio · Rayo",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    180,
+    60
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Blackwater",
+   "start": "2024-02-23",
+   "end": "2024-02-23",
+   "time": "08:00–16:30",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Watches, money and a car key were taken.",
+   "ref": "44240080056",
+   "outcome": "",
+   "level": "Police",
+   "id": "HAM-H23",
+   "key": "historical_ham21",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/february/hart-and-rushmoor-residents-warned-to-be-on-their-guard-following-recent-burglary-reports/",
+     "pub": "2024-02-26",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    260,
+    130
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Oakley",
+   "start": "2024-02-07",
+   "end": "2024-02-07",
+   "time": "01:15–01:30",
+   "site": "Unclear",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "A safe, riding boots and clothes were taken from a building.",
+   "ref": "44240055255",
+   "outcome": "",
+   "level": "Police",
+   "id": "HAM-H22",
+   "key": "historical_ham20",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/february/witness-appeal-after-equine-equipment-stolen-in-oakley-burglary/",
+     "pub": "2024-02-07",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    230,
+    120
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / taken"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Farnborough",
+   "start": "2024-01-24",
+   "end": "2024-01-24",
+   "time": "08:00–18:45",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "A watch was among the items taken.",
+   "ref": "44240034591",
+   "outcome": "Joint appeal for two homes on one street. The watch relates only to the 24 January report.",
+   "level": "Police",
+   "id": "HAM-H21",
+   "key": "historical_ham19",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/january/witness-appeal-and-crime-prevention-advice-given-following-two-burglaries-on-same-farnborough-street/",
+     "pub": "2024-01-26",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    260,
+    120
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Salisbury",
+   "start": "2023-11-18",
+   "end": "2023-11-19",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch",
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "A stolen safe contained a TAG watch reportedly worth thousands of pounds, cash, jewellery and personal items. Year from the appeal and police reference.",
+   "ref": "54230122578",
+   "outcome": "",
+   "level": "Media",
+   "id": "WIL-H08",
+   "key": "historical_wil7",
+   "focus": false,
+   "counties": [
+    "Wiltshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen",
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Year inferred",
+   "sources": [
+    {
+     "url": "https://www.hellorayo.co.uk/greatest-hits/salisbury/news/safe-stolen-salisbury-burglary-2",
+     "pub": "2023-11-27",
+     "name": "Greatest Hits Radio Salisbury",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    190,
+    100
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "safe / taken",
+    "jewellery",
+    "cash"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Exeter",
+   "start": "2023-11-07",
+   "end": "2023-11-07",
+   "time": "Early hours",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unlocked door reported",
+   "detail": "An Apple Watch and a car were missing after a break-in. Year supported by the police reference and contemporary November report.",
+   "ref": "50230287051",
+   "outcome": "Police linked four incidents between 30 October and 7 November. Only this home had a watch reported missing.",
+   "level": "Police",
+   "date_basis": "Year inferred",
+   "id": "DEV-H03",
+   "key": "historical_sw4",
+   "focus": false,
+   "counties": [
+    "Devon"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "sources": [
+    {
+     "url": "https://news.devon-cornwall.police.uk/news-article/9a7b9879-c37f-ee11-9d5c-6045bdd24049",
+     "pub": null,
+     "name": "Devon & Cornwall Police",
+     "access": "Page reviewed"
+    },
+    {
+     "url": "https://eastdevonnews.co.uk/2023/11/14/crime-news-exeter-burglary/",
+     "pub": "2023-11-14",
+     "name": "East Devon News",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    70,
+    60
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Basingstoke",
+   "start": "2023-10-29",
+   "end": "2023-11-06",
+   "time": "17:00 to midnight on 6 November",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "A safe, jewellery and Premium Bond certificates were taken. Police gave a broad date range.",
+   "ref": "44230454603",
+   "outcome": "Police were checking for links among 13 reported burglaries.",
+   "level": "Police",
+   "id": "HAM-H20",
+   "key": "historical_ham18",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/november/residents-urged-to-be-on-their-guard-following-recent-burglary-reports-in-basingstoke/",
+     "pub": "2023-11-09",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    240,
+    120
+   ],
+   "limited": false,
+   "window": 8,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Lymington",
+   "start": "2023-10-09",
+   "end": "2023-10-10",
+   "time": "23:00–07:30",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "A safe was taken from a hospitality business and damage was reported.",
+   "ref": "44230414316",
+   "outcome": "One of several overnight business burglaries in a New Forest appeal.",
+   "level": "Police",
+   "id": "HAM-H19",
+   "key": "historical_ham17",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/october/appeal-for-information-following-business-burglaries-in-new-forest/",
+     "pub": "2023-10-12",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    210,
+    60
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "safe / taken"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Stratton St Margaret (Swindon)",
+   "start": "2023-09-11",
+   "end": "2023-09-11",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Forced entry",
+   "detail": "Watches, bracelets, rings and coins were stolen. Year inferred from the January 2024 court report and a contemporaneous local report of a gold jewellery burglary on the same date in this area.",
+   "ref": "",
+   "outcome": "Two jailed. Some property recovered, individual items unspecified.",
+   "level": "Media",
+   "id": "WIL-H07",
+   "key": "historical_wil6",
+   "focus": false,
+   "counties": [
+    "Wiltshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Year inferred",
+   "sources": [
+    {
+     "url": "https://swindonlink.com/news/steele-stratford/",
+     "pub": "2024-01-23",
+     "name": "Swindon Link",
+     "access": "Page reviewed"
+    },
+    {
+     "url": "https://swindonlink.com/news/burglary-arrests/",
+     "pub": null,
+     "name": "Swindon Link",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    190,
+    150
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Whitchurch",
+   "start": "2023-08-30",
+   "end": "2023-08-30",
+   "time": "About 18:30",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Watches, jewellery and cash were taken.",
+   "ref": "44230351759",
+   "outcome": "",
+   "level": "Police",
+   "id": "HAM-H17",
+   "key": "historical_ham15",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/october/image-released-as-officers-investigate-whitchurch-burglary/",
+     "pub": "2023-10-03",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    220,
+    110
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery",
+    "cash"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Four Marks",
+   "start": "2023-08-30",
+   "end": "2023-08-30",
+   "time": "19:00–23:20",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "A safe and several pieces of jewellery were taken.",
+   "ref": "44230351967",
+   "outcome": "One of six residential burglaries in a joint Alton and Four Marks appeal. Reference covers the appeal.",
+   "level": "Police",
+   "id": "HAM-H18",
+   "key": "historical_ham16",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/september-2023/appeal-for-information-following-burglaries-in-alton-and-four-marks/",
+     "pub": "2023-09-13",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    240,
+    100
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Winterborne Houghton",
+   "start": "2023-08-11",
+   "end": "2023-08-19",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "A Breitling SAS 138 Seawolf watch and other jewellery were reported stolen. The reported brand and unit differ from the reference watches.",
+   "ref": "55230131198",
+   "outcome": "",
+   "level": "Media",
+   "date_basis": "Year inferred",
+   "id": "DOR-H11",
+   "key": "historical_dor10",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "sources": [
+    {
+     "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/rare-watch-stolen-blandford",
+     "pub": "2023-08-30",
+     "name": "Hits Radio · Rayo",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    160,
+    70
+   ],
+   "limited": false,
+   "window": 8,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Boscombe (near Amesbury)",
+   "start": "2023-07-21",
+   "end": "2023-07-22",
+   "time": "22:30–12:00 next day",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "A safe, jukebox and door locks were damaged at a social club. No theft of the safe or its contents was confirmed. Year from the report and police reference.",
+   "ref": "54230077189",
+   "outcome": "",
+   "level": "Media",
+   "id": "WIL-H06",
+   "key": "historical_wil5",
+   "focus": false,
+   "counties": [
+    "Wiltshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Damaged"
+   },
+   "date_basis": "Year inferred",
+   "sources": [
+    {
+     "url": "https://www.hellorayo.co.uk/greatest-hits/salisbury/news/boscombe-working-mens-club-burglary",
+     "pub": "2023-07-31",
+     "name": "Greatest Hits Radio Salisbury",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    200,
+    110
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "safe / damaged"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Bournemouth",
+   "start": "2023-07-11",
+   "end": "2023-07-11",
+   "time": "Around noon",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Forced entry following an approach about home repairs.",
+   "detail": "Police believed a safe with cash, keys and documents was taken from an occupied home.",
+   "ref": "55230107890",
+   "outcome": "",
+   "level": "Media",
+   "date_basis": "Year inferred",
+   "id": "DOR-H10",
+   "key": "historical_dor9",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Believed stolen"
+   },
+   "sources": [
+    {
+     "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/elderly-woman-burgled-bournemouth",
+     "pub": "2023-08-02",
+     "name": "Hits Radio · Rayo",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    180,
+    60
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Uncertain feature"
+   ],
+   "traits": [
+    "safe / believed stolen",
+    "forced entry",
+    "cash"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Paignton area",
+   "start": "2023-07-04",
+   "end": "2023-07-04",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "safe",
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Watches, firearms and a locked safe containing ammunition were taken from a flat.",
+   "ref": "",
+   "outcome": "Two burglary convictions. Police recovered watches. The safe remained missing at the time of the report.",
+   "level": "Media",
+   "id": "DEV-H02",
+   "key": "historical_sw3",
+   "focus": false,
+   "counties": [
+    "Devon"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen",
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.middevonadvertiser.co.uk/news/gang-members-jailed-for-masked-raid-which-stole-shotgun-and-rifles-643029",
+     "pub": "2023-10-09",
+     "name": "Mid-Devon Advertiser",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    70,
+    30
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "watch / taken"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Christchurch",
+   "start": "2023-06-28",
+   "end": "2023-06-29",
+   "time": "",
+   "site": "Unclear",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Entry forced",
+   "detail": "Watches, earrings and a necklace taken. Police released images of two watches.",
+   "ref": "55230100954",
+   "outcome": "",
+   "level": "Police",
+   "id": "DOR-H09",
+   "key": "historical_dor8",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://news.dorset.police.uk/news-article/f80c4804-e831-ee11-9d59-6045bdd24049",
+     "pub": null,
+     "name": "Dorset Police",
+     "access": "Page reviewed"
+    },
+    {
+     "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/jewellery-stolen-chirstchurch-burglary",
+     "pub": "2023-08-04",
+     "name": "Hits Radio · Rayo",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    190,
+    60
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Southampton",
+   "start": "2023-05-15",
+   "end": "2023-05-15",
+   "time": "09:30–16:30",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "The loss included watches, jewellery, handbags and clothing worth over £65,000 in total.",
+   "ref": "",
+   "outcome": "Two charges reported. The release gives no trial outcome.",
+   "level": "Police",
+   "id": "HAM-H16",
+   "key": "historical_ham14",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2023/november/second-man-charged-in-connection-with-house-burglary-in-southampton/",
+     "pub": "2023-11-15",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    },
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2023/november/man-charged-in-connection-with-southampton-house-burglary/",
+     "pub": "2023-11-03",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    220,
+    80
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery",
+    "bags"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Trowbridge",
+   "start": "2023-03-20",
+   "end": "2023-03-20",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Window entry",
+   "detail": "Watches and silver bangles were taken. The police report distinguishes this theft from a January burglary involving family jewellery.",
+   "ref": "",
+   "outcome": "Guilty pleas to two burglaries.",
+   "level": "Police",
+   "id": "WIL-H05",
+   "key": "historical_wil4",
+   "focus": false,
+   "counties": [
+    "Wiltshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.wiltshire.police.uk/news/wiltshire/news/2024/january-2024/man-pleads-guilty-to-trowbridge-burglaries/",
+     "pub": "2024-01-19",
+     "name": "Wiltshire Police",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    160,
+    120
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Poole",
+   "start": "2023-02-21",
+   "end": "2023-02-21",
+   "time": "Around 12:50, reported at 13:43",
+   "site": "Home",
+   "event": "Aggravated burglary",
+   "tags": [
+    "watch",
+    "safe"
+   ],
+   "entry": "Forced entry. Occupants threatened.",
+   "detail": "Police reported watches and jewellery stolen in an occupied home. Court coverage describes a demand to open a safe. No safe theft established.",
+   "ref": "55230027852",
+   "outcome": "Sentences reported November 2024.",
+   "level": "Police",
+   "id": "DOR-H08",
+   "key": "historical_dor7",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen",
+    "safe": "Access demanded"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://news.dorset.police.uk/news-article/b8fcb5df-17b4-ed11-9d53-6045bdd24049",
+     "pub": null,
+     "name": "Dorset Police",
+     "access": "Page reviewed"
+    },
+    {
+     "url": "https://dorsetview.co.uk/sandbanks-robbers-who-used-a-fake-gun-face-lengthy-jail-time/",
+     "pub": "2024-11-07",
+     "name": "Dorset View",
+     "access": "Page reviewed"
+    },
+    {
+     "url": "https://www.lbc.co.uk/article/daughter-refused-open-safe-armed-criminals-posed-police-dorset-5HjctRs_2/",
+     "pub": "2024-11-08",
+     "name": "LBC",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    180,
+    60
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "safe / attempt",
+    "jewellery",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Aldershot",
+   "start": "2023-02-01",
+   "end": "2023-02-01",
+   "time": "Alarm response shortly before 02:00",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Wall damage reported",
+   "detail": "Several thousand pounds were taken from a trade supplier’s safe. Copper tubing was also taken.",
+   "ref": "44230042598",
+   "outcome": "",
+   "level": "Police",
+   "id": "HAM-H15",
+   "key": "historical_ham13",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Contents taken"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/february/witness-appeal-following-aldershot-burglary/",
+     "pub": "2023-02-01",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    260,
+    120
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / contents"
+   ]
+  },
+  {
+   "county": "Somerset",
+   "town": "Cheddar",
+   "start": "2023-01-23",
+   "end": "2023-01-23",
+   "time": "Around 20:45",
+   "site": "Unclear",
+   "event": "Property theft",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "Theft of a safe from a property. The source does not specify whether entry to a building occurred or confirm the offence classification.",
+   "ref": "5223017990",
+   "outcome": "",
+   "level": "Media",
+   "id": "SOM-H02",
+   "key": "historical_sw2",
+   "focus": false,
+   "counties": [
+    "Somerset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.burnham-on-sea.com/news/police-issue-appeal-for-information-after-a-safe-is-stolen-from-a-property/",
+     "pub": "2023-02-04",
+     "name": "Burnham-On-Sea.com",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    120,
+    120
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Different or uncertain offence"
+   ],
+   "traits": [
+    "safe / taken"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Poole",
+   "start": "2023-01-16",
+   "end": "2023-01-16",
+   "time": "07:45–18:00",
+   "site": "Unclear",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "Safe holding jewellery and cash taken. The article body gives Monday 16 January, consistent with the weekday. The introduction gives 6 January.",
+   "ref": "55230008271",
+   "outcome": "",
+   "level": "Index",
+   "date_basis": "Conflicting date",
+   "id": "DOR-H07",
+   "key": "historical_dor6",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "sources": [
+    {
+     "url": "https://dorsetview.co.uk/safe-stolen-from-property-in-poole/",
+     "pub": "2023-01-20",
+     "name": "Dorset View",
+     "access": "Index only"
+    }
+   ],
+   "grid": [
+    180,
+    60
+   ],
+   "limited": true,
+   "window": 0,
+   "omit": [
+    "Limited source",
+    "Wide or uncertain date"
+   ],
+   "traits": [
+    "safe / taken",
+    "jewellery",
+    "cash"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Totton",
+   "start": "2023-01-16",
+   "end": "2023-01-16",
+   "time": "Afternoon, police called around 13:30",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "A green safe containing commemorative coins and jewellery was taken.",
+   "ref": "44230020390",
+   "outcome": "",
+   "level": "Police",
+   "id": "HAM-H14",
+   "key": "historical_ham12",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/january/witness-appeal-after-burglary-in-totton/",
+     "pub": "2023-01-19",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    210,
+    80
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Wimborne",
+   "start": "2023-01-10",
+   "end": "2023-01-10",
+   "time": "18:00–18:10",
+   "site": "Business",
+   "event": "Aggravated burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "Police reported cash stolen from a post office safe. A firearm was reported.",
+   "ref": "55230005000",
+   "outcome": "Police reported two arrests.",
+   "level": "Police",
+   "id": "DOR-H06",
+   "key": "historical_dor5",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Contents taken"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://news.dorset.police.uk/news-article/d5c450fd-8d92-ed11-9d52-6045bdd24049",
+     "pub": null,
+     "name": "Dorset Police",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    180,
+    70
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / contents",
+    "cash"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Aldershot",
+   "start": "2022-12-31",
+   "end": "2023-01-01",
+   "time": "17:30–08:00",
+   "site": "Home",
+   "event": "Series",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Rear entry",
+   "detail": "Two homes were burgled overnight. Police reported watches and jewellery missing without assigning them to a particular home.",
+   "ref": "44230000581",
+   "outcome": "Joint police appeal covering both homes.",
+   "level": "Police",
+   "id": "HAM-H13",
+   "key": "historical_ham11",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Series",
+   "features": {
+    "watch": "Combined inventory"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/december/witness-appeal-following-two-residential-burglaries-in-aldershot/",
+     "pub": "2023-01-03",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": null,
+   "limited": false,
+   "window": 1,
+   "omit": [
+    "Pooled or context record",
+    "Different or uncertain offence"
+   ],
+   "traits": [
+    "watch / combined inventory",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Hill Head",
+   "start": "2022-12-16",
+   "end": "2022-12-16",
+   "time": "19:10–19:20",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Door entry",
+   "detail": "The occupants interrupted the burglary after watches, jewellery and handbags had been taken.",
+   "ref": "44220506952",
+   "outcome": "",
+   "level": "Police",
+   "id": "HAM-H12",
+   "key": "historical_ham10",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/december/appeal-for-information-following-burglary-in-hill-head/",
+     "pub": "2022-12-21",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    230,
+    70
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery",
+    "bags"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Poole",
+   "start": "2022-12-01",
+   "end": "2022-12-01",
+   "time": "19:05–19:25",
+   "site": "Unclear",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "High-value jewellery was stolen from a safe. Removal of the container itself is unclear.",
+   "ref": "55220194794",
+   "outcome": "",
+   "level": "Media",
+   "date_basis": "Year inferred",
+   "id": "DOR-H05",
+   "key": "historical_dor4",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Contents taken"
+   },
+   "sources": [
+    {
+     "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/expensive-jewellery-stolen-poole",
+     "pub": "2022-12-12",
+     "name": "Hits Radio · Rayo",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    180,
+    60
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / contents",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Southampton",
+   "start": "2022-12-01",
+   "end": "2022-12-01",
+   "time": "About 04:10",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Stolen house keys",
+   "detail": "Several high-value watches, a tablet and cash were taken. The key box mentioned in the report held house keys.",
+   "ref": "",
+   "outcome": "Guilty plea and custodial sentence.",
+   "level": "Police",
+   "id": "HAM-H11",
+   "key": "historical_ham9",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2023/may/man-jailed-for-more-than-three-years-after-southampton-burglary/",
+     "pub": "2023-05-25",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    220,
+    80
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "cash"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Poole",
+   "start": "2022-11-29",
+   "end": "2022-11-30",
+   "time": "16:00 to 14:00 the next day",
+   "site": "Unclear",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Door forced",
+   "detail": "Jewellery and watches were taken. The account identifies the premises as a property.",
+   "ref": "55220194050",
+   "outcome": "",
+   "level": "Media",
+   "id": "DOR-H04",
+   "key": "historical_dor3",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://purbeckgazette.co.uk/news/watch-and-jewellery-among-items-stolen-in-poole-burglary/",
+     "pub": "2022-12-05",
+     "name": "Purbeck Gazette",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    180,
+    60
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Warsash",
+   "start": "2022-11-24",
+   "end": "2022-11-24",
+   "time": "17:30–18:00",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Watches, jewellery, cash, designer bags and belts were taken.",
+   "ref": "44220477752",
+   "outcome": "",
+   "level": "Police",
+   "id": "HAM-H10",
+   "key": "historical_ham8",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/november/cctv-released-following-burglary-in-warsash/",
+     "pub": "2022-11-30",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    220,
+    70
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "bags",
+    "jewellery",
+    "cash"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Basingstoke",
+   "start": "2022-11-21",
+   "end": "2022-11-21",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Patio door damaged",
+   "detail": "A watch was missing when the resident returned.",
+   "ref": "",
+   "outcome": "Police reported a conviction covering this and a second burglary that day.",
+   "level": "Police",
+   "id": "HAM-H09",
+   "key": "historical_ham7",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2023/march/man-jailed-for-over-two-years-for-basingstoke-burglaries/",
+     "pub": "2023-03-21",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    240,
+    120
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Swindon",
+   "start": "2022-11-20",
+   "end": "2022-11-20",
+   "time": "Police called shortly after 17:45",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Glass heard breaking",
+   "detail": "Police confirmed jewellery was stolen. Watches were found alongside cash and jewellery in a vehicle later stopped in London. The source does not confirm the watches came from this house. Date from the next day’s appeal.",
+   "ref": "54220122618",
+   "outcome": "Two arrests and property seized.",
+   "level": "Police",
+   "id": "WIL-H04",
+   "key": "historical_wil3",
+   "focus": false,
+   "counties": [
+    "Wiltshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Seized, origin unconfirmed"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.wiltshire.police.uk/news/wiltshire/news/2022/november-2022/two-arrested-following-high-value-burglary-in-swindon/",
+     "pub": "2022-11-21",
+     "name": "Wiltshire Police",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    190,
+    150
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Uncertain feature"
+   ],
+   "traits": [
+    "watch / seized, origin unconfirmed",
+    "jewellery",
+    "cash"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Durley",
+   "start": "2022-11-08",
+   "end": "2022-11-08",
+   "time": "21:00–22:00",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Watches, jewellery and high-value handbags were taken.",
+   "ref": "44220455041",
+   "outcome": "",
+   "level": "Police",
+   "id": "HAM-H08",
+   "key": "historical_ham6",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/november/witness-appeal-following-report-of-a-burglary-in-durley/",
+     "pub": "2022-11-13",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    230,
+    80
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery",
+    "bags"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Havant",
+   "start": "2022-11-04",
+   "end": "2022-11-04",
+   "time": "About 02:15",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Window broken",
+   "detail": "A safe and about £2,000 in cash were taken from a pub.",
+   "ref": "44220450112",
+   "outcome": "Same premises as the 8 June safe theft. No link between the offences was stated in the police reports.",
+   "level": "Police",
+   "id": "HAM-H07",
+   "key": "historical_ham5",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "HA",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/october/appeal-for-information-after-safe-stolen-from-pub/",
+     "pub": "2022-11-07",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    },
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2022/november/man-jailed-for-business-burglaries-in-horndean-havant-and-rowlands-castle/",
+     "pub": "2022-11-07",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    250,
+    70
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "window damage",
+    "cash"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Bournemouth",
+   "start": "2022-10-08",
+   "end": "2022-10-15",
+   "time": "",
+   "site": "Home",
+   "event": "Series",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Two home burglaries on 8 and 15 October. The account mentions a DKNY watch and jewellery without clearly allocating every loss to an address.",
+   "ref": "",
+   "outcome": "A guilty plea covered both incidents. Forensic evidence linked the two scenes.",
+   "level": "Media",
+   "date_basis": "Two incident dates",
+   "id": "DOR-H03",
+   "key": "historical_dor2",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Series",
+   "features": {
+    "watch": "Combined inventory"
+   },
+   "sources": [
+    {
+     "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/bournemouth-man-jailed-for-burglary",
+     "pub": "2023-01-26",
+     "name": "Hits Radio · Rayo",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": null,
+   "limited": false,
+   "window": 7,
+   "omit": [
+    "Pooled or context record",
+    "Different or uncertain offence"
+   ],
+   "traits": [
+    "watch / combined inventory",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Northam",
+   "start": "2022-10-05",
+   "end": "2022-10-05",
+   "time": "Around 03:00",
+   "site": "Home",
+   "event": "Home intrusion",
+   "tags": [
+    "grinder"
+   ],
+   "entry": "Forced door entry",
+   "detail": "An angle grinder was used to threaten an occupant during a caravan intrusion. A phone, cash and a bank card were taken. Year inferred from the June 2023 account.",
+   "ref": "",
+   "outcome": "Two prison sentences for offences including theft and wounding. No burglary conviction specified.",
+   "level": "Media",
+   "date_basis": "Year inferred",
+   "id": "DEV-H01",
+   "key": "historical_sw1",
+   "focus": false,
+   "counties": [
+    "Devon"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "grinder": "Used as a weapon"
+   },
+   "sources": [
+    {
+     "url": "https://www.creditoncourier.co.uk/news/intruders-jailed-for-angle-grinder-horror-attack-619437",
+     "pub": "2023-06-08",
+     "name": "Crediton Courier",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    20,
+    90
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Different or uncertain offence"
+   ],
+   "traits": [
+    "grinder / used as a weapon",
+    "forced entry",
+    "cash"
+   ]
+  },
+  {
+   "county": "Devon",
+   "town": "Sidbury",
+   "start": "2022-09-12",
+   "end": "2022-09-15",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "A silver pocket watch, gemstone jewellery and a Royal Navy cap badge were taken. The badge is not counted as a medal.",
+   "ref": "50001526704",
+   "outcome": "",
+   "level": "Media",
+   "id": "DEV-H11",
+   "key": "historical_sw16",
+   "focus": false,
+   "counties": [
+    "Devon"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://eastdevonnews.co.uk/2023/01/10/sidmouth-photos-stolen-jewellery-sidbury/",
+     "pub": "2023-01-10",
+     "name": "East Devon News",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    90,
+    60
+   ],
+   "limited": false,
+   "window": 3,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Poole",
+   "start": "2022-08-30",
+   "end": "2022-08-30",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Jewellery and watches valued collectively at over £20,000 were reported stolen.",
+   "ref": "",
+   "outcome": "Sentencing reported in March 2023.",
+   "level": "Media",
+   "id": "DOR-H02",
+   "key": "historical_dor1",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/burglar-jailed-jewellery-stolen-poole",
+     "pub": "2023-03-10",
+     "name": "Hits Radio · Rayo",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    180,
+    60
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Purton",
+   "start": "2022-07-29",
+   "end": "2022-07-29",
+   "time": "Around midday",
+   "site": "Unclear",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "A safe containing jewellery valued at £15,000–£20,000 was stolen. Year from the appeal date and police reference.",
+   "ref": "54220079797",
+   "outcome": "",
+   "level": "Media",
+   "id": "WIL-H03",
+   "key": "historical_wil2",
+   "focus": false,
+   "counties": [
+    "Wiltshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Year inferred",
+   "sources": [
+    {
+     "url": "https://swindonlink.com/news/purton-burglary/",
+     "pub": "2022-08-30",
+     "name": "Swindon Link",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    180,
+    150
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "jewellery"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Havant",
+   "start": "2022-06-08",
+   "end": "2022-06-08",
+   "time": "About 02:00",
+   "site": "Business",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "A safe was removed from a pub.",
+   "ref": "",
+   "outcome": "Guilty plea covering four business burglaries. The same pub reported a separate safe theft on 4 November. Police did not connect those two incidents in these reports.",
+   "level": "Police",
+   "id": "HAM-H06",
+   "key": "historical_ham4",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "HA",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2022/november/man-jailed-for-business-burglaries-in-horndean-havant-and-rowlands-castle/",
+     "pub": "2022-11-07",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    },
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/october/appeal-for-information-after-safe-stolen-from-pub/",
+     "pub": "2022-11-07",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    250,
+    70
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / taken"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Titchfield",
+   "start": "2022-06-07",
+   "end": "2022-06-07",
+   "time": "06:30–13:30",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "Police suspected that watches, beauty products and electrical goods were missing.",
+   "ref": "44220225011",
+   "outcome": "Part of a four-property Fareham area appeal. The reference covers the appeal.",
+   "level": "Police",
+   "id": "HAM-H05",
+   "key": "historical_ham3",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Suspected stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/june/appeal-for-information-following-fareham-residential-burglaries/",
+     "pub": "2022-06-08",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    230,
+    70
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [
+    "Uncertain feature"
+   ],
+   "traits": [
+    "watch / suspected stolen"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Chippenham",
+   "start": "2022-05-25",
+   "end": "2022-05-25",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch",
+    "safe"
+   ],
+   "entry": "Forced door",
+   "detail": "A stolen safe held watches of financial and sentimental value. Police put the overall loss above £100,000. Date from the police account of the previous year.",
+   "ref": "54220054860",
+   "outcome": "Two people jailed. Stolen items still missing at publication.",
+   "level": "Police",
+   "id": "WIL-H02",
+   "key": "historical_wil1",
+   "focus": false,
+   "counties": [
+    "Wiltshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen",
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.wiltshire.police.uk/news/wiltshire/news/2023/may-2023/two-men-jailed-and-a-third-wanted-following-chippenham-burglary/",
+     "pub": "2023-05-25",
+     "name": "Wiltshire Police",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    170,
+    140
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "safe / taken",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Dorset",
+   "town": "Gillingham",
+   "start": "2022-04-08",
+   "end": "2022-04-09",
+   "time": "14:30 to 19:30 the next day",
+   "site": "Unclear",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Unreported",
+   "detail": "A jewellery box containing watches, necklaces and rings was taken. The appeal did not identify a watch model.",
+   "ref": "55220056167",
+   "outcome": "",
+   "level": "Media",
+   "id": "DOR-H01",
+   "key": "historical_dor0",
+   "focus": false,
+   "counties": [
+    "Dorset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://dorseteye.com/burglary-in-gillingham/",
+     "pub": "2022-04-14",
+     "name": "Dorset Eye",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    160,
+    90
+   ],
+   "limited": false,
+   "window": 1,
+   "omit": [],
+   "traits": [
+    "watch / taken"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Portsmouth",
+   "start": "2022-03-03",
+   "end": "2022-03-03",
+   "time": "07:00–11:15",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Door forced",
+   "detail": "A safe holding valuable jewellery was taken, along with cash and a car.",
+   "ref": "44220086261",
+   "outcome": "Police recovered the car. The appeal gives no recovery status for the safe.",
+   "level": "Police",
+   "id": "HAM-H04",
+   "key": "historical_ham2",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/march/appeal-for-witnesses-following-house-burglary-on-hartley-road-portsmouth/",
+     "pub": "2022-03-04",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    240,
+    70
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "jewellery",
+    "forced entry",
+    "cash"
+   ]
+  },
+  {
+   "county": "Somerset",
+   "town": "Nailsea",
+   "start": "2022-03-01",
+   "end": "2022-03-01",
+   "time": "18:13–18:26",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Forced window entry",
+   "detail": "A watch and two rings were taken. Year inferred from the police reference and March alert.",
+   "ref": "5222050199",
+   "outcome": "",
+   "level": "Media",
+   "date_basis": "Year inferred",
+   "id": "SOM-H01",
+   "key": "historical_sw0",
+   "focus": false,
+   "counties": [
+    "Somerset"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "sources": [
+    {
+     "url": "https://www.nailseanhw.org.uk/index/policealerts.html",
+     "pub": "2022-03-02",
+     "name": "Nailsea Neighbourhood Watch",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    120,
+    140
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "forced entry"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Ringwood",
+   "start": "2022-02-14",
+   "end": "2022-02-14",
+   "time": "",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "watch"
+   ],
+   "entry": "Forced entry to an annexe",
+   "detail": "Several watches, cash and cigarettes were taken.",
+   "ref": "",
+   "outcome": "Police reported a second prison sentence in this case.",
+   "level": "Police",
+   "id": "HAM-H03",
+   "key": "historical_ham1",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "watch": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2023/april/second-man-jailed-for-ringwood-burglary/",
+     "pub": "2023-04-04",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    190,
+    70
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "watch / taken",
+    "forced entry",
+    "cash"
+   ]
+  },
+  {
+   "county": "Hampshire",
+   "town": "Fareham",
+   "start": "2022-02-11",
+   "end": "2022-02-11",
+   "time": "09:45–11:45",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Unreported",
+   "detail": "The stolen safe held books, playing cards, a pearl and coins.",
+   "ref": "44220058667",
+   "outcome": "",
+   "level": "Police",
+   "id": "HAM-H02",
+   "key": "historical_ham0",
+   "focus": false,
+   "counties": [
+    "Hampshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/february/appeal-for-witnesses-following-burglary-at-an-address-in-fareham/",
+     "pub": "2022-02-15",
+     "name": "Hampshire and Isle of Wight Constabulary",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    230,
+    70
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / taken"
+   ]
+  },
+  {
+   "county": "Wiltshire",
+   "town": "Calne",
+   "start": "2022-02-09",
+   "end": "2022-02-09",
+   "time": "About 14:15",
+   "site": "Home",
+   "event": "Burglary",
+   "tags": [
+    "safe"
+   ],
+   "entry": "Distraction burglary",
+   "detail": "A safe containing a large amount of cash was taken. Date from the next day’s police appeal.",
+   "ref": "54220014367",
+   "outcome": "Two arrests reported by police on 1 April 2022.",
+   "level": "Police",
+   "id": "WIL-H01",
+   "key": "historical_wil0",
+   "focus": false,
+   "counties": [
+    "Wiltshire"
+   ],
+   "cluster": "",
+   "kind": "Individual",
+   "features": {
+    "safe": "Reported stolen"
+   },
+   "date_basis": "Incident window",
+   "sources": [
+    {
+     "url": "https://www.wiltshire.police.uk/news/wiltshire/news/2022/february-2022/distraction-burglary-in-calne---appeal-for-witnesses/",
+     "pub": "2022-02-10",
+     "name": "Wiltshire Police",
+     "access": "Page reviewed"
+    },
+    {
+     "url": "https://www.wiltshire.police.uk/news/wiltshire/news/2022/march-2022/two-arrested-following-distraction-burglary-in-calne/",
+     "pub": null,
+     "name": "Wiltshire Police",
+     "access": "Page reviewed"
+    }
+   ],
+   "grid": [
+    180,
+    140
+   ],
+   "limited": false,
+   "window": 0,
+   "omit": [],
+   "traits": [
+    "safe / taken",
+    "cash"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "TS",
+   "name": "Southampton and Torquay",
+   "status": "Police link",
+   "note": "Devon & Cornwall Police reported that some of the same people were involved in both January incidents. Watches were demanded in Torquay. No watch theft was attributed to Southampton in this account.",
+   "ids": [
+    "HAM-04",
+    "DEV-01"
+   ]
+  },
+  {
+   "id": "PL",
+   "name": "Poole, January to April",
+   "status": "Court outcome",
+   "note": "One conviction covered three burglaries. The April account identified a watch. The January and March accounts mentioned jewellery. The outcome was reported in November.",
+   "ids": [
+    "DOR-01",
+    "DOR-03",
+    "DOR-04"
+   ]
+  },
+  {
+   "id": "WM",
+   "name": "West Moors, September to October",
+   "status": "Open question",
+   "note": "Four homes appear in one Dorset Police appeal. The safe and the watches came from different homes. Officers were investigating whether any of the incidents were linked.",
+   "ids": [
+    "DOR-10",
+    "DOR-11",
+    "DOR-12",
+    "DOR-13"
+   ]
+  },
+  {
+   "id": "ST",
+   "name": "Stalbridge, August and November",
+   "status": "Similarity only",
+   "note": "Two separate police references mention both a safe and jewellery. The November report also mentions window damage. The appeals do not establish a link.",
+   "ids": [
+    "DOR-08",
+    "DOR-14"
+   ]
+  },
+  {
+   "id": "FA",
+   "name": "Farnborough · October 2025",
+   "status": "Court outcome",
+   "note": "The police account reports guilty pleas covering two watch burglaries six days apart. This is a check on what the grouping method can detect.",
+   "ids": [
+    "HAM-H32",
+    "HAM-H33"
+   ]
+  },
+  {
+   "id": "HA",
+   "name": "Havant · June and November 2022",
+   "status": "Same premises",
+   "note": "Two reports concern the same public house, a safe and early morning entry. One theft was included in a conviction. The reports do not establish common involvement. A short time window misses this repeat.",
+   "ids": [
+    "HAM-H06",
+    "HAM-H07"
+   ]
+  },
+  {
+   "id": "BH",
+   "name": "Dorset and Hampshire · April and May 2024",
+   "status": "Court outcome",
+   "note": "One court account connects these three selected incidents. Only the Hampshire home was specifically reported to have lost watches. A watch-only search misses the wider series.",
+   "ids": [
+    "DOR-H13",
+    "DOR-H14",
+    "HAM-H01"
+   ]
+  },
+  {
+   "id": "PY",
+   "name": "Plymouth · November 2025",
+   "status": "Possible overlap",
+   "note": "A November police case summary links three burglaries. A dated appeal is consistent with the first location and month. No shared reference proves that the medal report is that first incident. The recovery inventory combines two other homes. This is a source check only.",
+   "ids": [
+    "DEV-H08",
+    "DEV-H09"
+   ]
+  }
+ ],
+ "exclusions": [
+  [
+   "Kingsclere · Oct 2026",
+   "The angle grinders were stolen tools. The report did not establish their use during the break-in.",
+   "https://basingstokepost.co.uk/news/north-hampshire-rural-burglaries"
+  ],
+  [
+   "Bournemouth · Jul 2026",
+   "A watch was taken in a street robbery. No burglary was described.",
+   "https://news.dorset.police.uk/news-article/11c885dc-b37e-f111-9d98-6045bdd24049"
+  ],
+  [
+   "Callington and St Ann’s Chapel · Sep 2026",
+   "The report mentions war medals. Both locations are in Cornwall, outside the study area.",
+   "https://www.okehampton-today.co.uk/news/999/jewellery-cash-and-even-war-medals-stolen-in-swathe-of-burglaries-961893"
+  ],
+  [
+   "Chandler’s Ford · 2022 appeal",
+   "A Taku Forts medal and a watch were reported taken. The appeal gives Thursday 30 September. In 2022 that date fell on a Friday, and the prior year would be outside the window. No event date was assigned.",
+   "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/november/appeal-after-medal-stolen-in-burglary/"
+  ]
+ ],
+ "forces": [
+  {
+   "name": "Hampshire and Isle of Wight",
+   "url": "https://whereyourmoneygoes.co.uk/police/hampshire-and-isle-of-wight/",
+   "rates": [
+    4.1,
+    4.1,
+    3.5,
+    3,
+    2.8
+   ],
+   "englandWales": [
+    4.5,
+    4.6,
+    4.3,
+    4,
+    3.6
+   ],
+   "monthsToJune26": 5663,
+   "urlJune": "https://crime.compare/crime/burglary/"
+  },
+  {
+   "name": "Devon and Cornwall",
+   "url": "https://whereyourmoneygoes.co.uk/police/devon-and-cornwall/",
+   "rates": [
+    1.8,
+    1.9,
+    2,
+    2.1,
+    2
+   ],
+   "englandWales": [
+    4.5,
+    4.6,
+    4.3,
+    4,
+    3.6
+   ],
+   "monthsToJune26": 3547,
+   "urlJune": "https://crime.compare/crime/burglary/"
+  },
+  {
+   "name": "Wiltshire",
+   "url": "https://whereyourmoneygoes.co.uk/police/wiltshire/",
+   "rates": [
+    2.3,
+    2.7,
+    2.3,
+    2.1,
+    2.1
+   ],
+   "englandWales": [
+    4.5,
+    4.6,
+    4.3,
+    4,
+    3.6
+   ],
+   "monthsToJune26": 1693,
+   "urlJune": "https://crime.compare/crime/burglary/"
+  },
+  {
+   "name": "Avon and Somerset",
+   "url": "https://whereyourmoneygoes.co.uk/police/avon-and-somerset/",
+   "rates": [
+    3.8,
+    3.7,
+    3.6,
+    4,
+    4.1
+   ],
+   "englandWales": [
+    4.5,
+    4.6,
+    4.3,
+    4,
+    3.6
+   ],
+   "monthsToJune26": 7672,
+   "urlJune": "https://crime.compare/crime/burglary/"
+  },
+  {
+   "name": "Dorset",
+   "url": "https://whereyourmoneygoes.co.uk/police/dorset/",
+   "rates": [
+    3.6,
+    3.6,
+    3.6,
+    3.4,
+    3
+   ],
+   "englandWales": [
+    4.5,
+    4.6,
+    4.3,
+    4,
+    3.6
+   ],
+   "monthsToJune26": 2333,
+   "urlJune": "https://crime.compare/crime/burglary/"
+  }
+ ]
+}

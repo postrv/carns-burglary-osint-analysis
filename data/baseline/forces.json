@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Hampshire and Isle of Wight",
+    "url": "https://whereyourmoneygoes.co.uk/police/hampshire-and-isle-of-wight/",
+    "rates": [
+      4.1,
+      4.1,
+      3.5,
+      3,
+      2.8
+    ],
+    "englandWales": [
+      4.5,
+      4.6,
+      4.3,
+      4,
+      3.6
+    ],
+    "monthsToJune26": 5663,
+    "urlJune": "https://crime.compare/crime/burglary/"
+  },
+  {
+    "name": "Devon and Cornwall",
+    "url": "https://whereyourmoneygoes.co.uk/police/devon-and-cornwall/",
+    "rates": [
+      1.8,
+      1.9,
+      2,
+      2.1,
+      2
+    ],
+    "englandWales": [
+      4.5,
+      4.6,
+      4.3,
+      4,
+      3.6
+    ],
+    "monthsToJune26": 3547,
+    "urlJune": "https://crime.compare/crime/burglary/"
+  },
+  {
+    "name": "Wiltshire",
+    "url": "https://whereyourmoneygoes.co.uk/police/wiltshire/",
+    "rates": [
+      2.3,
+      2.7,
+      2.3,
+      2.1,
+      2.1
+    ],
+    "englandWales": [
+      4.5,
+      4.6,
+      4.3,
+      4,
+      3.6
+    ],
+    "monthsToJune26": 1693,
+    "urlJune": "https://crime.compare/crime/burglary/"
+  },
+  {
+    "name": "Avon and Somerset",
+    "url": "https://whereyourmoneygoes.co.uk/police/avon-and-somerset/",
+    "rates": [
+      3.8,
+      3.7,
+      3.6,
+      4,
+      4.1
+    ],
+    "englandWales": [
+      4.5,
+      4.6,
+      4.3,
+      4,
+      3.6
+    ],
+    "monthsToJune26": 7672,
+    "urlJune": "https://crime.compare/crime/burglary/"
+  },
+  {
+    "name": "Dorset",
+    "url": "https://whereyourmoneygoes.co.uk/police/dorset/",
+    "rates": [
+      3.6,
+      3.6,
+      3.6,
+      3.4,
+      3
+    ],
+    "englandWales": [
+      4.5,
+      4.6,
+      4.3,
+      4,
+      3.6
+    ],
+    "monthsToJune26": 2333,
+    "urlJune": "https://crime.compare/crime/burglary/"
+  }
+]

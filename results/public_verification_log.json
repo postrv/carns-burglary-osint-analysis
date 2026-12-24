@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0-public-release-gate",
+  "generated_utc": "2026-12-24T18:07:15Z",
+  "overall_status": "PASS",
+  "summary": {
+    "total_checks": 7,
+    "passed": 7,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "check_id": "GATE_OPSEC_ZERO_LEAKS",
+      "tier": "opsec_privacy",
+      "status": "PASS",
+      "summary": "Scanned 48 repository files: 0 OPSEC/PII/listing/local-path files flagged, 0 non-corporate emails, 0 residential streets.",
+      "details": {
+        "files_scanned": 48,
+        "leaks": {},
+        "non_corporate_emails": {},
+        "residential_streets": {}
+      }
+    },
+    {
+      "check_id": "GATE_ALL_JSON_VALID",
+      "tier": "asset_integrity",
+      "status": "PASS",
+      "summary": "Validated syntax of all 23 JSON files in public_release (0 parse errors).",
+      "details": {
+        "json_count": 23,
+        "errors": {}
+      }
+    },
+    {
+      "check_id": "GATE_FIGURES_8_PNG_300DPI",
+      "tier": "asset_integrity",
+      "status": "PASS",
+      "summary": "Validated all 8/8 standalone-regenerated 300-DPI PNG figures in figures/.",
+      "details": {
+        "fig_bayesian_ach_search_allocation.png": {
+          "width_px": 4757,
+          "height_px": 3277,
+          "size_bytes": 859486,
+          "ok": true
+        },
+        "fig_circadian_twilight.png": {
+          "width_px": 4950,
+          "height_px": 1920,
+          "size_bytes": 899347,
+          "ok": true
+        },
+        "fig_cla_roc_validation.png": {
+          "width_px": 4631,
+          "height_px": 3218,
+          "size_bytes": 965241,
+          "ok": true
+        },
+        "fig_dor15_profile_sensitivity.png": {
+          "width_px": 5057,
+          "height_px": 3158,
+          "size_bytes": 929854,
+          "ok": true
+        },
+        "fig_knox_spacetime_heatmap.png": {
+          "width_px": 4860,
+          "height_px": 3240,
+          "size_bytes": 1463725,
+          "ok": true
+        },
+        "fig_seasonality_hawkes.png": {
+          "width_px": 4860,
+          "height_px": 3180,
+          "size_bytes": 1153130,
+          "ok": true
+        },
+        "fig_spatial_corridors.png": {
+          "width_px": 4950,
+          "height_px": 2460,
+          "size_bytes": 1249859,
+          "ok": true
+        },
+        "fig_trait_network_archetypes.png": {
+          "width_px": 4241,
+          "height_px": 2834,
+          "size_bytes": 876177,
+          "ok": true
+        }
+      }
+    },
+    {
+      "check_id": "GATE_MARKDOWN_RELATIVE_LINKS",
+      "tier": "asset_integrity",
+      "status": "PASS",
+      "summary": "Verified 100 local relative links/images across 10 Markdown files: 0 broken links.",
+      "details": {
+        "md_files_checked": 10,
+        "local_links_checked": 100,
+        "broken_links": {}
+      }
+    },
+    {
+      "check_id": "TIER3_STRICT_HAVERSINE_SCREEN",
+      "tier": "statistical_replication",
+      "status": "PASS",
+      "summary": "Replicated strict 30 km / 90 d screen from raw data/baseline/observations.json: Primary 15->16, Broad 17->18.",
+      "details": {
+        "primary": [
+          15,
+          16
+        ],
+        "broad": [
+          17,
+          18
+        ]
+      }
+    },
+    {
+      "check_id": "TIER3_TIME_AUCS_AND_ZERO_LEAKAGE_CV",
+      "tier": "statistical_replication",
+      "status": "PASS",
+      "summary": "Replicated all 6 Time-Only AUCs (Bench={'all': 0.9727, 'le_180d': 0.8447, 'le_90d': 0.69898}, Ext={'all': 0.97403, 'le_180d': 0.86015, 'le_90d': 0.7319}) and confirmed 0.0% zero-leakage CV parity in results/case_linkage_results.json.",
+      "details": {
+        "benchmark_time_aucs": {
+          "all": 0.9727,
+          "le_180d": 0.8447,
+          "le_90d": 0.69898
+        },
+        "extended_time_aucs": {
+          "all": 0.97403,
+          "le_180d": 0.86015,
+          "le_90d": 0.7319
+        }
+      }
+    },
+    {
+      "check_id": "TIER3_POLICE_UK_AND_NB2_REFITS",
+      "tier": "statistical_replication",
+      "status": "PASS",
+      "summary": "Replicated Police.uk totals (6,753 Dorset / 1,402 Poole / Stalbridge 3 vs 6), Jun-Oct Poole ([249, 151, 209]), and 5 analytic NB2 refits (shared p=0.04028, area-specific p=0.11651, LODO p=[0.06536, 0.12731, 0.06516]).",
+      "details": {
+        "totals": [
+          6753,
+          1402,
+          3,
+          6
+        ],
+        "jun_oct_poole": [
+          249,
+          151,
+          209
+        ],
+        "nb2_shared": {
+          "irr": 0.6536,
+          "p": 0.04028
+        },
+        "nb2_area": {
+          "irr": 0.6972,
+          "p": 0.11651
+        },
+        "nb2_lodo": {
+          "2023-12": {
+            "irr": 0.6475,
+            "p": 0.06536
+          },
+          "2024-12": {
+            "irr": 0.6755,
+            "p": 0.12731
+          },
+          "2025-12": {
+            "irr": 0.6403,
+            "p": 0.06516
+          }
+        }
+      }
+    }
+  ]
+}

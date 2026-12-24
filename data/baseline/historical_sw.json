@@ -1,0 +1,379 @@
+[
+  {
+    "county": "Somerset",
+    "town": "Nailsea",
+    "start": "2022-03-01",
+    "end": "2022-03-01",
+    "time": "18:13–18:26",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Forced window entry",
+    "detail": "A watch and two rings were taken. Year inferred from the police reference and March alert.",
+    "ref": "5222050199",
+    "outcome": "",
+    "source": "Nailsea Neighbourhood Watch",
+    "pub": "2022-03-02",
+    "url": "https://www.nailseanhw.org.uk/index/policealerts.html",
+    "level": "Media",
+    "date_basis": "Year inferred"
+  },
+  {
+    "county": "Devon",
+    "town": "Northam",
+    "start": "2022-10-05",
+    "end": "2022-10-05",
+    "time": "Around 03:00",
+    "site": "Home",
+    "event": "Home intrusion",
+    "tags": [
+      "grinder"
+    ],
+    "entry": "Forced door entry",
+    "detail": "An angle grinder was used to threaten an occupant during a caravan intrusion. A phone, cash and a bank card were taken. Year inferred from the June 2023 account.",
+    "ref": "",
+    "outcome": "Two prison sentences for offences including theft and wounding. No burglary conviction specified.",
+    "source": "Crediton Courier",
+    "pub": "2023-06-08",
+    "url": "https://www.creditoncourier.co.uk/news/intruders-jailed-for-angle-grinder-horror-attack-619437",
+    "level": "Media",
+    "roles": {
+      "grinder": "Used as a weapon"
+    },
+    "date_basis": "Year inferred"
+  },
+  {
+    "county": "Somerset",
+    "town": "Cheddar",
+    "start": "2023-01-23",
+    "end": "2023-01-23",
+    "time": "Around 20:45",
+    "site": "Unclear",
+    "event": "Property theft",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Unreported",
+    "detail": "Theft of a safe from a property. The source does not specify whether entry to a building occurred or confirm the offence classification.",
+    "ref": "5223017990",
+    "outcome": "",
+    "source": "Burnham-On-Sea.com",
+    "pub": "2023-02-04",
+    "url": "https://www.burnham-on-sea.com/news/police-issue-appeal-for-information-after-a-safe-is-stolen-from-a-property/",
+    "level": "Media"
+  },
+  {
+    "county": "Devon",
+    "town": "Paignton area",
+    "start": "2023-07-04",
+    "end": "2023-07-04",
+    "time": "",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "safe",
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "Watches, firearms and a locked safe containing ammunition were taken from a flat.",
+    "ref": "",
+    "outcome": "Two burglary convictions. Police recovered watches. The safe remained missing at the time of the report.",
+    "source": "Mid-Devon Advertiser",
+    "pub": "2023-10-09",
+    "url": "https://www.middevonadvertiser.co.uk/news/gang-members-jailed-for-masked-raid-which-stole-shotgun-and-rifles-643029",
+    "level": "Media"
+  },
+  {
+    "county": "Devon",
+    "town": "Exeter",
+    "start": "2023-11-07",
+    "end": "2023-11-07",
+    "time": "Early hours",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unlocked door reported",
+    "detail": "An Apple Watch and a car were missing after a break-in. Year supported by the police reference and contemporary November report.",
+    "ref": "50230287051",
+    "outcome": "Police linked four incidents between 30 October and 7 November. Only this home had a watch reported missing.",
+    "source": "Devon & Cornwall Police",
+    "pub": "",
+    "url": "https://news.devon-cornwall.police.uk/news-article/9a7b9879-c37f-ee11-9d5c-6045bdd24049",
+    "level": "Police",
+    "date_basis": "Year inferred",
+    "url2": "https://eastdevonnews.co.uk/2023/11/14/crime-news-exeter-burglary/",
+    "source2": "East Devon News",
+    "pub2": "2023-11-14"
+  },
+  {
+    "county": "Devon",
+    "town": "Puddington",
+    "start": "2024-07-12",
+    "end": "2024-07-13",
+    "time": "Overnight",
+    "site": "Other",
+    "event": "Burglary",
+    "tags": [
+      "grinder"
+    ],
+    "entry": "Forced entry",
+    "detail": "The family reported angle grinder use during a yard and shed break-in. A quad bike and trailer were taken.",
+    "ref": "",
+    "outcome": "",
+    "source": "Crediton Courier",
+    "pub": "2024-07-26",
+    "url": "https://www.creditoncourier.co.uk/news/999/rural-thefts-continue-in-mid-devon-707524",
+    "level": "Media",
+    "roles": {
+      "grinder": "Reported use during entry"
+    }
+  },
+  {
+    "county": "Devon",
+    "town": "Combe Martin",
+    "start": "2024-09-05",
+    "end": "2024-09-06",
+    "time": "Overnight",
+    "site": "Business",
+    "event": "Burglary",
+    "tags": [
+      "safe",
+      "grinder"
+    ],
+    "entry": "Forced entry reported",
+    "detail": "A wildlife park reported angle grinder use on the office safe. Takings and charity cash were stolen.",
+    "ref": "",
+    "outcome": "",
+    "source": "ITV News West Country",
+    "pub": "2024-09-07",
+    "url": "https://www.itv.com/news/westcountry/2024-09-07/wildlife-park-launches-appeal-after-thieves-steal-thousands-in-overnight-raid",
+    "level": "Media",
+    "roles": {
+      "safe": "Contents taken",
+      "grinder": "Reported use on safe"
+    }
+  },
+  {
+    "county": "Somerset",
+    "town": "Taunton",
+    "start": "2024-11-09",
+    "end": "2024-11-09",
+    "time": "Around 20:30",
+    "site": "Business",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Unreported",
+    "detail": "CCTV recorded the removal of a safe containing cash from a business.",
+    "ref": "5224296022",
+    "outcome": "",
+    "source": "ITV News West Country",
+    "pub": "2024-12-30",
+    "url": "https://www.itv.com/news/westcountry/2024-12-30/moment-two-masked-men-steal-safe-from-taunton-business",
+    "level": "Media"
+  },
+  {
+    "county": "Somerset",
+    "town": "Bath",
+    "start": "2024-11-19",
+    "end": "2024-11-19",
+    "time": "Evening",
+    "site": "Home",
+    "event": "Series",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Window entry",
+    "detail": "The combined inventory for two homes included 12 watches from brands including Rolex, Omega and Cartier. The individual losses were not separated. Year inferred from the reference and weekday.",
+    "ref": "5224308799",
+    "outcome": "Police investigated the two burglaries as linked.",
+    "source": "The Midsomer Norton & Radstock Journal",
+    "pub": "2025-01-28",
+    "url": "https://www.mnrjournal.co.uk/news/cctv-released-after-12-watches-including-rolex-and-omega-were-stolen-in-burglary-760052",
+    "level": "Media",
+    "roles": {
+      "watch": "Combined inventory"
+    },
+    "date_basis": "Year inferred",
+    "url2": "https://www.itv.com/news/westcountry/2025-01-28/cctv-shows-moment-burglar-creeps-into-home",
+    "source2": "ITV News West Country",
+    "pub2": "2025-01-28"
+  },
+  {
+    "county": "Somerset",
+    "town": "Shepton Mallet",
+    "start": "2025-02-01",
+    "end": "2025-02-28",
+    "time": "",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "Two vintage watches were among the reported losses from a cottage. The sentencing report places the burglary in February 2025. Earlier coverage gave 19 December or 2 February as alternatives.",
+    "ref": "",
+    "outcome": "Guilty plea and a suspended sentence.",
+    "source": "The Midsomer Norton & Radstock Journal",
+    "pub": "2026-10-19",
+    "url": "https://www.mnrjournal.co.uk/news/shaun-sheldon-frome-burglar-crown-court-suspended-prison-sentence-stole-stuffed-barn-own-african-carved-statue-shepton-mallet-bizarre-list-items-theft-sentenced-964777",
+    "level": "Media",
+    "url2": "https://www.mnrjournal.co.uk/news/frome-shepton-mallet-burglary-cottage-theft-stole-stealing-stuffed-bar-own-african-carve-statue-man-three-feet-tall-taunton-crown-court-guilty-shaun-sheldon-remand-custody-955832",
+    "source2": "The Midsomer Norton & Radstock Journal",
+    "pub2": "2026-09-16",
+    "date_basis": "Month range"
+  },
+  {
+    "county": "Devon",
+    "town": "Plymouth",
+    "start": "2025-02-13",
+    "end": "2025-02-13",
+    "time": "17:30–19:00 and around 22:00",
+    "site": "Business",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Entry via adjoining premises",
+    "detail": "A jeweller lost watches and jewellery in two visits on the same evening. Year inferred from the weekday and police reference.",
+    "ref": "50250038839",
+    "outcome": "",
+    "source": "Devon & Cornwall Police",
+    "pub": "",
+    "url": "https://news.devon-cornwall.police.uk/news-article/687f61a2-91ef-ef11-9d75-6045bdd24049",
+    "level": "Police",
+    "date_basis": "Year inferred",
+    "url2": "https://www.plymouthchronicle.co.uk/police-seize-burglary-items-and-look-for-the-owners/",
+    "source2": "Plymouth Chronicle",
+    "pub2": "2025-02-26"
+  },
+  {
+    "county": "Somerset",
+    "town": "North Petherton",
+    "start": "2025-08-14",
+    "end": "2025-08-15",
+    "time": "19:30–19:45 next day",
+    "site": "Unclear",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Forced entry",
+    "detail": "A sentimental pocket watch, two gold chains and tools were stolen.",
+    "ref": "5225231169",
+    "outcome": "",
+    "source": "Hits Radio",
+    "pub": "2025-08-17",
+    "url": "https://www.hellorayo.co.uk/hits-radio/bristol/news/pocket-watch-stolen-north-petherton",
+    "level": "Media"
+  },
+  {
+    "county": "Devon",
+    "town": "Exeter",
+    "start": "2025-09-10",
+    "end": "2025-09-10",
+    "time": "Reported around 05:00",
+    "site": "Other",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Suspected forced entry",
+    "detail": "A museum reported 17 antique pocket watches missing, including early chronometers. An antique firearm was also taken.",
+    "ref": "Log 64 of 10/09/25",
+    "outcome": "",
+    "source": "Devon & Cornwall Police",
+    "pub": "",
+    "url": "https://news.devon-cornwall.police.uk/news-article/145518ec-c48f-f011-9d82-6045bdd24049",
+    "level": "Police"
+  },
+  {
+    "county": "Devon",
+    "town": "Plymouth",
+    "start": "2025-11-04",
+    "end": "2025-11-04",
+    "time": "11:00–14:00",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "medal",
+      "watch"
+    ],
+    "entry": "Forced entry reported",
+    "detail": "The inventory included a naval long service medal, football medals and a gold Omega with a black strap. A Rolex strap was listed separately.",
+    "ref": "",
+    "outcome": "",
+    "source": "Greatest Hits Radio Plymouth",
+    "pub": "2025-11-05",
+    "url": "https://www.hellorayo.co.uk/greatest-hits/plymouth/news/police-appeal-after-high-value-burglary-in-plymouth",
+    "level": "Media"
+  },
+  {
+    "county": "Devon",
+    "town": "Plymouth",
+    "start": "2025-11-10",
+    "end": "2025-11-11",
+    "time": "",
+    "site": "Home",
+    "event": "Series",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "Police attributed recovered jewellery and watches to two burglaries together. The second was reported the next day. No individual watch breakdown was given.",
+    "ref": "",
+    "outcome": "Police recovered the items. A prison sentence followed in the wider series.",
+    "source": "Devon & Cornwall Police",
+    "pub": "",
+    "url": "https://news.devon-cornwall.police.uk/news-article/19c531e7-864f-f111-9d96-6045bdd24049",
+    "level": "Police",
+    "roles": {
+      "watch": "Combined inventory"
+    }
+  },
+  {
+    "county": "Devon",
+    "town": "Kingskerswell",
+    "start": "2025-11-22",
+    "end": "2025-11-22",
+    "time": "Around 20:30",
+    "site": "Business",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Unreported",
+    "detail": "A safe was removed from a pub. Its contents were not specified.",
+    "ref": "Log 661 of 22/11/25",
+    "outcome": "",
+    "source": "Mid-Devon Advertiser",
+    "pub": "2025-11-24",
+    "url": "https://www.middevonadvertiser.co.uk/news/safe-stolen-from-pub-as-police-seek-witnesses-854353",
+    "level": "Media"
+  },
+  {
+    "county": "Devon",
+    "town": "Sidbury",
+    "start": "2022-09-12",
+    "end": "2022-09-15",
+    "time": "",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "A silver pocket watch, gemstone jewellery and a Royal Navy cap badge were taken. The badge is not counted as a medal.",
+    "ref": "50001526704",
+    "outcome": "",
+    "source": "East Devon News",
+    "pub": "2023-01-10",
+    "url": "https://eastdevonnews.co.uk/2023/01/10/sidmouth-photos-stolen-jewellery-sidbury/",
+    "level": "Media"
+  }
+]

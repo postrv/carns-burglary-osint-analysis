@@ -1,0 +1,1905 @@
+[
+  {
+    "id": "DOR-15",
+    "start": "2026-12-22",
+    "end": "2026-12-23",
+    "time": "16:00 to 10:15 next day",
+    "entry": "A window was reported smashed. Carns described an angle grinder. What it was used on is unknown.",
+    "site": "Home",
+    "town": "Poole area",
+    "traits": [
+      "watch / taken",
+      "medal / taken",
+      "grinder / use reported, purpose unclear",
+      "window damage"
+    ],
+    "kind": "Reference",
+    "scope": "Reference",
+    "urls": [
+      "https://crimestoppers-uk.org/news-media/news/2026/dec/reward-of-up-to-50-000-offered-for-safe-return-of-war-veteran-al-carns%E2%80%99-stolen-medals",
+      "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
+      "https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals",
+      "https://www.itv.com/news/2026-12-24/al-carns-says-theft-of-his-medals-looks-like-targeted-job"
+    ]
+  },
+  {
+    "id": "SOM-04",
+    "start": "2026-11-26",
+    "end": "2026-11-27",
+    "time": "22:30 to 06:30",
+    "entry": "Forced entry",
+    "site": "Business",
+    "town": "Langford Budville",
+    "traits": [
+      "safe / taken",
+      "jewellery",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.itv.com/news/westcountry/2026-12-02/somerset-jeweller-left-to-rebuild-livelihood-after-robbery",
+      "https://www.aroundwellington.co.uk/delight-as-stolen-jewellery-is-recovered/"
+    ]
+  },
+  {
+    "id": "DEV-06",
+    "start": "2026-11-14",
+    "end": "2026-11-16",
+    "time": "14:00 to 10:30 two days later",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Uffculme",
+    "traits": [
+      "watch / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.creditoncourier.co.uk/news/999/mid-devon-couples-home-burgled-ps110000-stolen-974491"
+    ]
+  },
+  {
+    "id": "DEV-05",
+    "start": "2026-11-05",
+    "end": "2026-11-05",
+    "time": "Around 23:15",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Dawlish",
+    "traits": [
+      "watch / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://news.devon-cornwall.police.uk/news-article/18fc81a1-f6dc-f111-9da2-6045bdd24049"
+    ]
+  },
+  {
+    "id": "DOR-14",
+    "start": "2026-11-03",
+    "end": "2026-11-03",
+    "time": "Evening",
+    "entry": "Window damage reported.",
+    "site": "Home",
+    "town": "Stalbridge",
+    "traits": [
+      "safe / taken",
+      "jewellery",
+      "window damage"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://news.dorset.police.uk/news-article/3657f055-e1d9-f111-9da2-6045bdd24049",
+      "https://dorsetgazette.co.uk/story/369/appeal-for-information-following-burglary-in-north-dorset"
+    ]
+  },
+  {
+    "id": "HAM-07",
+    "start": "2026-10-17",
+    "end": "2026-10-17",
+    "time": "About 22:20",
+    "entry": "Window and security bars forced",
+    "site": "Business",
+    "town": "Eastleigh",
+    "traits": [
+      "safe / taken",
+      "window damage",
+      "forced entry",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/october/appeal-for-witnesses-and-information-following-business-burglary-in-eastleigh/"
+    ]
+  },
+  {
+    "id": "DOR-11",
+    "start": "2026-10-03",
+    "end": "2026-10-10",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "West Moors",
+    "traits": [
+      "watch / taken",
+      "jewellery",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://news.dorset.police.uk/news-article/1f48d414-ccd2-f111-9da2-6045bdd24049",
+      "https://dorsetgazette.co.uk/story/350/appeal-following-series-of-burglaries-in-the-west-moors-area"
+    ]
+  },
+  {
+    "id": "DOR-10",
+    "start": "2026-09-30",
+    "end": "2026-10-11",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "West Moors",
+    "traits": [
+      "safe / taken",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://news.dorset.police.uk/news-article/1f48d414-ccd2-f111-9da2-6045bdd24049",
+      "https://dorsetgazette.co.uk/story/350/appeal-following-series-of-burglaries-in-the-west-moors-area"
+    ]
+  },
+  {
+    "id": "DOR-09",
+    "start": "2026-09-23",
+    "end": "2026-09-23",
+    "time": "Around 05:00",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Weymouth",
+    "traits": [
+      "watch / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://news.dorset.police.uk/news-article/db8af1e8-1eb8-f111-9da0-6045bdd24049",
+      "https://keep106.com/2026/09/25/burglary-in-weymouth-witness-appeal-3/"
+    ]
+  },
+  {
+    "id": "WIL-03",
+    "start": "2026-09-09",
+    "end": "2026-09-09",
+    "time": "Approx. 12:25",
+    "entry": "Unreported",
+    "site": "Business",
+    "town": "Salisbury",
+    "traits": [
+      "safe / contents",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://salisburyandavon.co.uk/thousands-stolen-from-salisbury-post-office-safe/",
+      "https://www.wiltshire.police.uk/news/wiltshire/news/2026/september-2026/witness-appeal-after-thousands-of-pounds-stolen-from-store/"
+    ]
+  },
+  {
+    "id": "DOR-08",
+    "start": "2026-08-20",
+    "end": "2026-08-24",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Stalbridge",
+    "traits": [
+      "safe / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://news.dorset.police.uk/news-article/3e767f35-0ea2-f111-9d9d-6045bdd24049"
+    ]
+  },
+  {
+    "id": "DOR-07",
+    "start": "2026-08-10",
+    "end": "2026-09-01",
+    "time": "09:00 on first date to 11:00 on last",
+    "entry": "Garage entry forced. Grinder mentioned in connection with bicycle security.",
+    "site": "Other",
+    "town": "Poole",
+    "traits": [
+      "grinder / bicycle security"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.dorsetalert.co.uk/Alerts/A/491865/Local-Crime-Update---Penn-Hill"
+    ]
+  },
+  {
+    "id": "WIL-02",
+    "start": "2026-07-26",
+    "end": "2026-07-26",
+    "time": "Approx. 22:45",
+    "entry": "Entry through rear door reported",
+    "site": "Home",
+    "town": "Brinkworth",
+    "traits": [
+      "medal / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.wiltshire999s.co.uk/wedding-ring-stolen-brinkworth-burglary/"
+    ]
+  },
+  {
+    "id": "DOR-06",
+    "start": "2026-07-19",
+    "end": "2026-07-20",
+    "time": "23:45 to 03:21 next day",
+    "entry": "Door damage with an axe reported.",
+    "site": "Home",
+    "town": "Poole",
+    "traits": [
+      "safe / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.dorsetalert.co.uk/Alerts/A/473308/Local-Crime-Update---Canford-Heath-East"
+    ]
+  },
+  {
+    "id": "DOR-05",
+    "start": "2026-06-25",
+    "end": "2026-06-25",
+    "time": "While occupants slept",
+    "entry": "Entry unreported. Exit through window observed.",
+    "site": "Home",
+    "town": "Bournemouth",
+    "traits": [
+      "watch / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://live.bournemouthone.com/site/news/7880"
+    ]
+  },
+  {
+    "id": "WIL-01",
+    "start": "2026-06-02",
+    "end": "2026-06-02",
+    "time": "Early hours",
+    "entry": "Unreported",
+    "site": "Business",
+    "town": "Salisbury",
+    "traits": [
+      "safe / attempt"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://salisburyandavon.co.uk/man-sentenced-after-break-in-at-salisbury-nightclub/"
+    ]
+  },
+  {
+    "id": "HAM-06",
+    "start": "2026-05-28",
+    "end": "2026-05-28",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Basingstoke",
+    "traits": [
+      "watch / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2026/june/man-46-charged-with-burglary-in-basingstoke/"
+    ]
+  },
+  {
+    "id": "SOM-03",
+    "start": "2026-05-16",
+    "end": "2026-05-16",
+    "time": "Around 02:00 BST",
+    "entry": "Unreported",
+    "site": "Business",
+    "town": "Clevedon",
+    "traits": [
+      "safe / taken",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.bbc.co.uk/news/articles/cx21550qdv9o"
+    ]
+  },
+  {
+    "id": "SOM-02",
+    "start": "2026-05-10",
+    "end": "2026-05-25",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Other",
+    "town": "Walton-in-Gordano",
+    "traits": [
+      "safe / contents"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.avonandsomerset.police.uk/news/2026/06/appeal-after-silverware-stolen-in-north-somerset-church-burglary/"
+    ]
+  },
+  {
+    "id": "DOR-04",
+    "start": "2026-04-06",
+    "end": "2026-04-06",
+    "time": "Evening",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Poole",
+    "traits": [
+      "watch / taken",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://dorsetgazette.co.uk/story/383/burglar-jailed-following-investigation-by-forces-neighbourhood-crime-team",
+      "https://bournemouthone.com/news/5129"
+    ]
+  },
+  {
+    "id": "DOR-03",
+    "start": "2026-03-03",
+    "end": "2026-03-03",
+    "time": "Evening",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Poole",
+    "traits": [
+      "jewellery"
+    ],
+    "kind": "Context",
+    "scope": "Context",
+    "urls": [
+      "https://dorsetgazette.co.uk/story/383/burglar-jailed-following-investigation-by-forces-neighbourhood-crime-team",
+      "https://bournemouthone.com/news/5129"
+    ]
+  },
+  {
+    "id": "DOR-02",
+    "start": "2026-02-15",
+    "end": "2026-02-26",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Thornford",
+    "traits": [
+      "safe / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://blackmorevale.net/jewellery-and-safe-taken-in-thornford-burglary/"
+    ]
+  },
+  {
+    "id": "DEV-02",
+    "start": "2026-02-03",
+    "end": "2026-02-03",
+    "time": "Around 22:00",
+    "entry": "Unreported",
+    "site": "Business",
+    "town": "Plymouth",
+    "traits": [
+      "watch / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://burglaries.uk/2026/06/30/burglary-at-an-auction-house-in-plymouth/"
+    ]
+  },
+  {
+    "id": "DOR-01",
+    "start": "2026-01-30",
+    "end": "2026-01-30",
+    "time": "Afternoon",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Poole",
+    "traits": [
+      "jewellery"
+    ],
+    "kind": "Context",
+    "scope": "Context",
+    "urls": [
+      "https://dorsetgazette.co.uk/story/383/burglar-jailed-following-investigation-by-forces-neighbourhood-crime-team",
+      "https://bournemouthone.com/news/5129"
+    ]
+  },
+  {
+    "id": "HAM-05",
+    "start": "2026-01-27",
+    "end": "2026-01-28",
+    "time": "18:30–08:00",
+    "entry": "Window smashed",
+    "site": "Business",
+    "town": "Waterlooville",
+    "traits": [
+      "safe / taken",
+      "window damage"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.portsmouth.co.uk/news/crime/waterlooville-vets-window-smashed-and-ps200-stolen-5500100"
+    ]
+  },
+  {
+    "id": "DEV-01",
+    "start": "2026-01-14",
+    "end": "2026-01-14",
+    "time": "Around 01:00",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Torquay",
+    "traits": [
+      "watch / demanded, none obtained"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://news.devon-cornwall.police.uk/news-article/65ffe397-3980-f111-9d99-6045bdd24049"
+    ]
+  },
+  {
+    "id": "HAM-03",
+    "start": "2026-01-08",
+    "end": "2026-01-08",
+    "time": "22:40–22:55",
+    "entry": "Office window forced",
+    "site": "Other",
+    "town": "Horton Heath",
+    "traits": [
+      "safe / taken",
+      "jewellery",
+      "window damage",
+      "forced entry",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/january/appeal-for-witnesses-and-cctv-following-horton-heath-burglary/"
+    ]
+  },
+  {
+    "id": "HAM-02",
+    "start": "2026-01-03",
+    "end": "2026-01-03",
+    "time": "17:24–19:50",
+    "entry": "Perimeter fencing forced, angle grinder suspected",
+    "site": "Business",
+    "town": "Eastleigh",
+    "traits": [
+      "grinder / suspected use",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/january/appeal-for-witnesses-and-information-following-business-burglary-in-eastleigh/"
+    ]
+  },
+  {
+    "id": "DOR-H18",
+    "start": "2025-12-11",
+    "end": "2025-12-14",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Stalbridge",
+    "traits": [
+      "watch / taken",
+      "medal / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://news.dorset.police.uk/news-article/55b640fe-47ea-f011-9d8a-6045bdd24049"
+    ]
+  },
+  {
+    "id": "DEV-H10",
+    "start": "2025-11-22",
+    "end": "2025-11-22",
+    "time": "Around 20:30",
+    "entry": "Unreported",
+    "site": "Business",
+    "town": "Kingskerswell",
+    "traits": [
+      "safe / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.middevonadvertiser.co.uk/news/safe-stolen-from-pub-as-police-seek-witnesses-854353"
+    ]
+  },
+  {
+    "id": "DEV-H08",
+    "start": "2025-11-04",
+    "end": "2025-11-04",
+    "time": "11:00–14:00",
+    "entry": "Forced entry reported",
+    "site": "Home",
+    "town": "Plymouth",
+    "traits": [
+      "medal / taken",
+      "watch / taken",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hellorayo.co.uk/greatest-hits/plymouth/news/police-appeal-after-high-value-burglary-in-plymouth"
+    ]
+  },
+  {
+    "id": "HAM-H33",
+    "start": "2025-10-28",
+    "end": "2025-10-28",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Farnborough",
+    "traits": [
+      "watch / taken",
+      "jewellery",
+      "bags"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2026/june/burglar-63-jailed-for-stealing-jewellery-watches-and-cash-from-homes-in-farnborough/",
+      "https://www.bordonherald.com/news/courts/burglar-jailed-after-stealing-jewellery-watches-and-cash-914553"
+    ]
+  },
+  {
+    "id": "HAM-H32",
+    "start": "2025-10-22",
+    "end": "2025-10-22",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Farnborough",
+    "traits": [
+      "watch / taken",
+      "jewellery",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2026/june/burglar-63-jailed-for-stealing-jewellery-watches-and-cash-from-homes-in-farnborough/",
+      "https://www.bordonherald.com/news/courts/burglar-jailed-after-stealing-jewellery-watches-and-cash-914553"
+    ]
+  },
+  {
+    "id": "HAM-H31",
+    "start": "2025-09-26",
+    "end": "2025-10-11",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Horndean",
+    "traits": [
+      "watch / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2025/november/appeal-following-series-of-burglaries-in-horndean-and-waterlooville/"
+    ]
+  },
+  {
+    "id": "HAM-H30",
+    "start": "2025-09-19",
+    "end": "2025-09-22",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Southampton",
+    "traits": [
+      "watch / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2025/october-2025/man-charged-and-stolen-property-recovered-following-burglary-in-southampton/"
+    ]
+  },
+  {
+    "id": "DEV-H07",
+    "start": "2025-09-10",
+    "end": "2025-09-10",
+    "time": "Reported around 05:00",
+    "entry": "Suspected forced entry",
+    "site": "Other",
+    "town": "Exeter",
+    "traits": [
+      "watch / taken",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://news.devon-cornwall.police.uk/news-article/145518ec-c48f-f011-9d82-6045bdd24049"
+    ]
+  },
+  {
+    "id": "SOM-H06",
+    "start": "2025-08-14",
+    "end": "2025-08-15",
+    "time": "19:30–19:45 next day",
+    "entry": "Forced entry",
+    "site": "Unclear",
+    "town": "North Petherton",
+    "traits": [
+      "watch / taken",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hellorayo.co.uk/hits-radio/bristol/news/pocket-watch-stolen-north-petherton"
+    ]
+  },
+  {
+    "id": "WIL-H12",
+    "start": "2025-08-07",
+    "end": "2025-08-07",
+    "time": "Early hours",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Salisbury",
+    "traits": [
+      "safe / found outside"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.salisburyradio.co.uk/news/local-news/burglar-who-broke-into-house-and-attacked-victim-whilst-he-slept-is-jailed/"
+    ]
+  },
+  {
+    "id": "DOR-H17",
+    "start": "2025-05-12",
+    "end": "2025-05-14",
+    "time": "13:00 to 12:00 two days later",
+    "entry": "Unreported",
+    "site": "Other",
+    "town": "Blandford Forum",
+    "traits": [
+      "medal / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://blackmorevale.net/more-than-1000-raised-after-blandford-rbl-branch-broken-into/"
+    ]
+  },
+  {
+    "id": "DOR-H16",
+    "start": "2025-05-11",
+    "end": "2025-05-12",
+    "time": "20:00 to 12:00 next day",
+    "entry": "Entry forced",
+    "site": "Home",
+    "town": "Bournemouth",
+    "traits": [
+      "watch / taken",
+      "jewellery",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://news.dorset.police.uk/news-article/6aba2d42-4a41-f011-9d7b-6045bdd24049"
+    ]
+  },
+  {
+    "id": "WIL-H11",
+    "start": "2025-05-02",
+    "end": "2025-05-02",
+    "time": "About 16:00",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Coombe Bissett",
+    "traits": [
+      "medal / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hellorayo.co.uk/greatest-hits/salisbury/news/sporting-medals-stolen-coombe-bissett-burglary"
+    ]
+  },
+  {
+    "id": "WIL-H10",
+    "start": "2025-04-30",
+    "end": "2025-04-30",
+    "time": "15:15–16:30",
+    "entry": "Unreported",
+    "site": "Unclear",
+    "town": "Nettleton",
+    "traits": [
+      "watch / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.calnenews.com/local-news/police-appeal-for-witnesses-after-high-value-burglaries-in-chippenham-and-corsham"
+    ]
+  },
+  {
+    "id": "WIL-H09",
+    "start": "2025-04-19",
+    "end": "2025-04-20",
+    "time": "Evening to around 07:00 next day",
+    "entry": "Unreported",
+    "site": "Unclear",
+    "town": "Sherston",
+    "traits": [
+      "watch / possibly stolen"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.hellorayo.co.uk/greatest-hits/salisbury/news/police-appeal-after-burglary-in-sherston"
+    ]
+  },
+  {
+    "id": "DOR-H15",
+    "start": "2025-03-22",
+    "end": "2025-03-23",
+    "time": "21:30 to 22:25 next day",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Weymouth",
+    "traits": [
+      "watch / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/police-appeal-residential-burglary-weymouth"
+    ]
+  },
+  {
+    "id": "DEV-H06",
+    "start": "2025-02-13",
+    "end": "2025-02-13",
+    "time": "17:30–19:00 and around 22:00",
+    "entry": "Entry via adjoining premises",
+    "site": "Business",
+    "town": "Plymouth",
+    "traits": [
+      "watch / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://news.devon-cornwall.police.uk/news-article/687f61a2-91ef-ef11-9d75-6045bdd24049",
+      "https://www.plymouthchronicle.co.uk/police-seize-burglary-items-and-look-for-the-owners/"
+    ]
+  },
+  {
+    "id": "SOM-H05",
+    "start": "2025-02-01",
+    "end": "2025-02-28",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Shepton Mallet",
+    "traits": [
+      "watch / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.mnrjournal.co.uk/news/shaun-sheldon-frome-burglar-crown-court-suspended-prison-sentence-stole-stuffed-barn-own-african-carved-statue-shepton-mallet-bizarre-list-items-theft-sentenced-964777",
+      "https://www.mnrjournal.co.uk/news/frome-shepton-mallet-burglary-cottage-theft-stole-stealing-stuffed-bar-own-african-carve-statue-man-three-feet-tall-taunton-crown-court-guilty-shaun-sheldon-remand-custody-955832"
+    ]
+  },
+  {
+    "id": "HAM-H29",
+    "start": "2025-01-06",
+    "end": "2025-01-06",
+    "time": "About 01:00",
+    "entry": "Forced entry",
+    "site": "Business",
+    "town": "Southampton",
+    "traits": [
+      "safe / attempt",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2025/january/police-appeal-after-southampton-restaurant-broken-into/"
+    ]
+  },
+  {
+    "id": "SOM-H03",
+    "start": "2024-11-09",
+    "end": "2024-11-09",
+    "time": "Around 20:30",
+    "entry": "Unreported",
+    "site": "Business",
+    "town": "Taunton",
+    "traits": [
+      "safe / taken",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.itv.com/news/westcountry/2024-12-30/moment-two-masked-men-steal-safe-from-taunton-business"
+    ]
+  },
+  {
+    "id": "HAM-H28",
+    "start": "2024-11-07",
+    "end": "2024-11-08",
+    "time": "20:00–07:00",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Lee-on-the-Solent",
+    "traits": [
+      "medal / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/november/appeal-after-war-medals-and-jewellery-stolen-in-lee-on-the-solent-burglary/"
+    ]
+  },
+  {
+    "id": "HAM-H27",
+    "start": "2024-10-26",
+    "end": "2024-10-26",
+    "time": "18:15–21:50",
+    "entry": "Door entry",
+    "site": "Home",
+    "town": "Fleet",
+    "traits": [
+      "watch / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2024/november/hart-and-rushmoor-residents-urged-to-be-on-their-guard-following-recent-burglary-reports/"
+    ]
+  },
+  {
+    "id": "HAM-H26",
+    "start": "2024-10-09",
+    "end": "2024-10-09",
+    "time": "09:45–10:00",
+    "entry": "Forced entry",
+    "site": "Home",
+    "town": "Southsea",
+    "traits": [
+      "watch / taken",
+      "jewellery",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/october-2024/appeal-after-man-forces-into-southsea-home-and-steals-jewellery-and-watches/"
+    ]
+  },
+  {
+    "id": "DEV-H05",
+    "start": "2024-09-05",
+    "end": "2024-09-06",
+    "time": "Overnight",
+    "entry": "Forced entry reported",
+    "site": "Business",
+    "town": "Combe Martin",
+    "traits": [
+      "safe / contents",
+      "grinder / reported use on safe",
+      "forced entry",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.itv.com/news/westcountry/2024-09-07/wildlife-park-launches-appeal-after-thieves-steal-thousands-in-overnight-raid"
+    ]
+  },
+  {
+    "id": "HAM-H25",
+    "start": "2024-07-14",
+    "end": "2024-07-14",
+    "time": "16:00–18:00",
+    "entry": "Door entry",
+    "site": "Home",
+    "town": "Petersfield",
+    "traits": [
+      "watch / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/july/appeal-following-petersfield-burglaries/"
+    ]
+  },
+  {
+    "id": "DEV-H04",
+    "start": "2024-07-12",
+    "end": "2024-07-13",
+    "time": "Overnight",
+    "entry": "Forced entry",
+    "site": "Other",
+    "town": "Puddington",
+    "traits": [
+      "grinder / reported use during entry",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.creditoncourier.co.uk/news/999/rural-thefts-continue-in-mid-devon-707524"
+    ]
+  },
+  {
+    "id": "HAM-H24",
+    "start": "2024-05-23",
+    "end": "2024-05-23",
+    "time": "00:30–06:30",
+    "entry": "Suspected door entry",
+    "site": "Home",
+    "town": "Portsmouth",
+    "traits": [
+      "watch / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/june/doorbell-camera-footage-released-after-burglary-in-portsmouth/"
+    ]
+  },
+  {
+    "id": "HAM-H01",
+    "start": "2024-05-17",
+    "end": "2024-05-17",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Bishop’s Waltham",
+    "traits": [
+      "watch / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2024/august/burglar-41-jailed-for-five-years-after-he-stole-jewellery-in-hampshire-and-dorset2/"
+    ]
+  },
+  {
+    "id": "DOR-H14",
+    "start": "2024-05-08",
+    "end": "2024-05-08",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Colehill",
+    "traits": [
+      "jewellery"
+    ],
+    "kind": "Context",
+    "scope": "Context",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2024/august/burglar-41-jailed-for-five-years-after-he-stole-jewellery-in-hampshire-and-dorset2/"
+    ]
+  },
+  {
+    "id": "DOR-H13",
+    "start": "2024-04-24",
+    "end": "2024-04-24",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Bournemouth",
+    "traits": [
+      "jewellery"
+    ],
+    "kind": "Context",
+    "scope": "Context",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2024/august/burglar-41-jailed-for-five-years-after-he-stole-jewellery-in-hampshire-and-dorset2/"
+    ]
+  },
+  {
+    "id": "DOR-H12",
+    "start": "2024-04-23",
+    "end": "2024-04-23",
+    "time": "11:00–21:30",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Poole",
+    "traits": [
+      "watch / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/jewellery-stolen-poole-burglary-2"
+    ]
+  },
+  {
+    "id": "HAM-H23",
+    "start": "2024-02-23",
+    "end": "2024-02-23",
+    "time": "08:00–16:30",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Blackwater",
+    "traits": [
+      "watch / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/february/hart-and-rushmoor-residents-warned-to-be-on-their-guard-following-recent-burglary-reports/"
+    ]
+  },
+  {
+    "id": "HAM-H22",
+    "start": "2024-02-07",
+    "end": "2024-02-07",
+    "time": "01:15–01:30",
+    "entry": "Unreported",
+    "site": "Unclear",
+    "town": "Oakley",
+    "traits": [
+      "safe / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/february/witness-appeal-after-equine-equipment-stolen-in-oakley-burglary/"
+    ]
+  },
+  {
+    "id": "HAM-H21",
+    "start": "2024-01-24",
+    "end": "2024-01-24",
+    "time": "08:00–18:45",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Farnborough",
+    "traits": [
+      "watch / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/january/witness-appeal-and-crime-prevention-advice-given-following-two-burglaries-on-same-farnborough-street/"
+    ]
+  },
+  {
+    "id": "WIL-H08",
+    "start": "2023-11-18",
+    "end": "2023-11-19",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Salisbury",
+    "traits": [
+      "watch / taken",
+      "safe / taken",
+      "jewellery",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hellorayo.co.uk/greatest-hits/salisbury/news/safe-stolen-salisbury-burglary-2"
+    ]
+  },
+  {
+    "id": "DEV-H03",
+    "start": "2023-11-07",
+    "end": "2023-11-07",
+    "time": "Early hours",
+    "entry": "Unlocked door reported",
+    "site": "Home",
+    "town": "Exeter",
+    "traits": [
+      "watch / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://news.devon-cornwall.police.uk/news-article/9a7b9879-c37f-ee11-9d5c-6045bdd24049",
+      "https://eastdevonnews.co.uk/2023/11/14/crime-news-exeter-burglary/"
+    ]
+  },
+  {
+    "id": "HAM-H20",
+    "start": "2023-10-29",
+    "end": "2023-11-06",
+    "time": "17:00 to midnight on 6 November",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Basingstoke",
+    "traits": [
+      "safe / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/november/residents-urged-to-be-on-their-guard-following-recent-burglary-reports-in-basingstoke/"
+    ]
+  },
+  {
+    "id": "HAM-H19",
+    "start": "2023-10-09",
+    "end": "2023-10-10",
+    "time": "23:00–07:30",
+    "entry": "Unreported",
+    "site": "Business",
+    "town": "Lymington",
+    "traits": [
+      "safe / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/october/appeal-for-information-following-business-burglaries-in-new-forest/"
+    ]
+  },
+  {
+    "id": "WIL-H07",
+    "start": "2023-09-11",
+    "end": "2023-09-11",
+    "time": "",
+    "entry": "Forced entry",
+    "site": "Home",
+    "town": "Stratton St Margaret (Swindon)",
+    "traits": [
+      "watch / taken",
+      "jewellery",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://swindonlink.com/news/steele-stratford/",
+      "https://swindonlink.com/news/burglary-arrests/"
+    ]
+  },
+  {
+    "id": "HAM-H17",
+    "start": "2023-08-30",
+    "end": "2023-08-30",
+    "time": "About 18:30",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Whitchurch",
+    "traits": [
+      "watch / taken",
+      "jewellery",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/october/image-released-as-officers-investigate-whitchurch-burglary/"
+    ]
+  },
+  {
+    "id": "HAM-H18",
+    "start": "2023-08-30",
+    "end": "2023-08-30",
+    "time": "19:00–23:20",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Four Marks",
+    "traits": [
+      "safe / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/september-2023/appeal-for-information-following-burglaries-in-alton-and-four-marks/"
+    ]
+  },
+  {
+    "id": "DOR-H11",
+    "start": "2023-08-11",
+    "end": "2023-08-19",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Winterborne Houghton",
+    "traits": [
+      "watch / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/rare-watch-stolen-blandford"
+    ]
+  },
+  {
+    "id": "WIL-H06",
+    "start": "2023-07-21",
+    "end": "2023-07-22",
+    "time": "22:30–12:00 next day",
+    "entry": "Unreported",
+    "site": "Business",
+    "town": "Boscombe (near Amesbury)",
+    "traits": [
+      "safe / damaged"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hellorayo.co.uk/greatest-hits/salisbury/news/boscombe-working-mens-club-burglary"
+    ]
+  },
+  {
+    "id": "DOR-H10",
+    "start": "2023-07-11",
+    "end": "2023-07-11",
+    "time": "Around noon",
+    "entry": "Forced entry following an approach about home repairs.",
+    "site": "Home",
+    "town": "Bournemouth",
+    "traits": [
+      "safe / believed stolen",
+      "forced entry",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/elderly-woman-burgled-bournemouth"
+    ]
+  },
+  {
+    "id": "DEV-H02",
+    "start": "2023-07-04",
+    "end": "2023-07-04",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Paignton area",
+    "traits": [
+      "safe / taken",
+      "watch / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.middevonadvertiser.co.uk/news/gang-members-jailed-for-masked-raid-which-stole-shotgun-and-rifles-643029"
+    ]
+  },
+  {
+    "id": "DOR-H09",
+    "start": "2023-06-28",
+    "end": "2023-06-29",
+    "time": "",
+    "entry": "Entry forced",
+    "site": "Unclear",
+    "town": "Christchurch",
+    "traits": [
+      "watch / taken",
+      "jewellery",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://news.dorset.police.uk/news-article/f80c4804-e831-ee11-9d59-6045bdd24049",
+      "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/jewellery-stolen-chirstchurch-burglary"
+    ]
+  },
+  {
+    "id": "HAM-H16",
+    "start": "2023-05-15",
+    "end": "2023-05-15",
+    "time": "09:30–16:30",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Southampton",
+    "traits": [
+      "watch / taken",
+      "jewellery",
+      "bags"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2023/november/second-man-charged-in-connection-with-house-burglary-in-southampton/",
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2023/november/man-charged-in-connection-with-southampton-house-burglary/"
+    ]
+  },
+  {
+    "id": "WIL-H05",
+    "start": "2023-03-20",
+    "end": "2023-03-20",
+    "time": "",
+    "entry": "Window entry",
+    "site": "Home",
+    "town": "Trowbridge",
+    "traits": [
+      "watch / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.wiltshire.police.uk/news/wiltshire/news/2024/january-2024/man-pleads-guilty-to-trowbridge-burglaries/"
+    ]
+  },
+  {
+    "id": "DOR-H08",
+    "start": "2023-02-21",
+    "end": "2023-02-21",
+    "time": "Around 12:50, reported at 13:43",
+    "entry": "Forced entry. Occupants threatened.",
+    "site": "Home",
+    "town": "Poole",
+    "traits": [
+      "watch / taken",
+      "safe / attempt",
+      "jewellery",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://news.dorset.police.uk/news-article/b8fcb5df-17b4-ed11-9d53-6045bdd24049",
+      "https://dorsetview.co.uk/sandbanks-robbers-who-used-a-fake-gun-face-lengthy-jail-time/",
+      "https://www.lbc.co.uk/article/daughter-refused-open-safe-armed-criminals-posed-police-dorset-5HjctRs_2/"
+    ]
+  },
+  {
+    "id": "HAM-H15",
+    "start": "2023-02-01",
+    "end": "2023-02-01",
+    "time": "Alarm response shortly before 02:00",
+    "entry": "Wall damage reported",
+    "site": "Business",
+    "town": "Aldershot",
+    "traits": [
+      "safe / contents"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/february/witness-appeal-following-aldershot-burglary/"
+    ]
+  },
+  {
+    "id": "SOM-H02",
+    "start": "2023-01-23",
+    "end": "2023-01-23",
+    "time": "Around 20:45",
+    "entry": "Unreported",
+    "site": "Unclear",
+    "town": "Cheddar",
+    "traits": [
+      "safe / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.burnham-on-sea.com/news/police-issue-appeal-for-information-after-a-safe-is-stolen-from-a-property/"
+    ]
+  },
+  {
+    "id": "DOR-H07",
+    "start": "2023-01-16",
+    "end": "2023-01-16",
+    "time": "07:45–18:00",
+    "entry": "Unreported",
+    "site": "Unclear",
+    "town": "Poole",
+    "traits": [
+      "safe / taken",
+      "jewellery",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://dorsetview.co.uk/safe-stolen-from-property-in-poole/"
+    ]
+  },
+  {
+    "id": "HAM-H14",
+    "start": "2023-01-16",
+    "end": "2023-01-16",
+    "time": "Afternoon, police called around 13:30",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Totton",
+    "traits": [
+      "safe / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/january/witness-appeal-after-burglary-in-totton/"
+    ]
+  },
+  {
+    "id": "DOR-H06",
+    "start": "2023-01-10",
+    "end": "2023-01-10",
+    "time": "18:00–18:10",
+    "entry": "Unreported",
+    "site": "Business",
+    "town": "Wimborne",
+    "traits": [
+      "safe / contents",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://news.dorset.police.uk/news-article/d5c450fd-8d92-ed11-9d52-6045bdd24049"
+    ]
+  },
+  {
+    "id": "HAM-H12",
+    "start": "2022-12-16",
+    "end": "2022-12-16",
+    "time": "19:10–19:20",
+    "entry": "Door entry",
+    "site": "Home",
+    "town": "Hill Head",
+    "traits": [
+      "watch / taken",
+      "jewellery",
+      "bags"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/december/appeal-for-information-following-burglary-in-hill-head/"
+    ]
+  },
+  {
+    "id": "DOR-H05",
+    "start": "2022-12-01",
+    "end": "2022-12-01",
+    "time": "19:05–19:25",
+    "entry": "Unreported",
+    "site": "Unclear",
+    "town": "Poole",
+    "traits": [
+      "safe / contents",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/expensive-jewellery-stolen-poole"
+    ]
+  },
+  {
+    "id": "HAM-H11",
+    "start": "2022-12-01",
+    "end": "2022-12-01",
+    "time": "About 04:10",
+    "entry": "Stolen house keys",
+    "site": "Home",
+    "town": "Southampton",
+    "traits": [
+      "watch / taken",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2023/may/man-jailed-for-more-than-three-years-after-southampton-burglary/"
+    ]
+  },
+  {
+    "id": "DOR-H04",
+    "start": "2022-11-29",
+    "end": "2022-11-30",
+    "time": "16:00 to 14:00 the next day",
+    "entry": "Door forced",
+    "site": "Unclear",
+    "town": "Poole",
+    "traits": [
+      "watch / taken",
+      "jewellery",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://purbeckgazette.co.uk/news/watch-and-jewellery-among-items-stolen-in-poole-burglary/"
+    ]
+  },
+  {
+    "id": "HAM-H10",
+    "start": "2022-11-24",
+    "end": "2022-11-24",
+    "time": "17:30–18:00",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Warsash",
+    "traits": [
+      "watch / taken",
+      "bags",
+      "jewellery",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/november/cctv-released-following-burglary-in-warsash/"
+    ]
+  },
+  {
+    "id": "HAM-H09",
+    "start": "2022-11-21",
+    "end": "2022-11-21",
+    "time": "",
+    "entry": "Patio door damaged",
+    "site": "Home",
+    "town": "Basingstoke",
+    "traits": [
+      "watch / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2023/march/man-jailed-for-over-two-years-for-basingstoke-burglaries/"
+    ]
+  },
+  {
+    "id": "WIL-H04",
+    "start": "2022-11-20",
+    "end": "2022-11-20",
+    "time": "Police called shortly after 17:45",
+    "entry": "Glass heard breaking",
+    "site": "Home",
+    "town": "Swindon",
+    "traits": [
+      "watch / seized, origin unconfirmed",
+      "jewellery",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.wiltshire.police.uk/news/wiltshire/news/2022/november-2022/two-arrested-following-high-value-burglary-in-swindon/"
+    ]
+  },
+  {
+    "id": "HAM-H08",
+    "start": "2022-11-08",
+    "end": "2022-11-08",
+    "time": "21:00–22:00",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Durley",
+    "traits": [
+      "watch / taken",
+      "jewellery",
+      "bags"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/november/witness-appeal-following-report-of-a-burglary-in-durley/"
+    ]
+  },
+  {
+    "id": "HAM-H07",
+    "start": "2022-11-04",
+    "end": "2022-11-04",
+    "time": "About 02:15",
+    "entry": "Window broken",
+    "site": "Business",
+    "town": "Havant",
+    "traits": [
+      "safe / taken",
+      "window damage",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/october/appeal-for-information-after-safe-stolen-from-pub/",
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2022/november/man-jailed-for-business-burglaries-in-horndean-havant-and-rowlands-castle/"
+    ]
+  },
+  {
+    "id": "DEV-H01",
+    "start": "2022-10-05",
+    "end": "2022-10-05",
+    "time": "Around 03:00",
+    "entry": "Forced door entry",
+    "site": "Home",
+    "town": "Northam",
+    "traits": [
+      "grinder / used as a weapon",
+      "forced entry",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.creditoncourier.co.uk/news/intruders-jailed-for-angle-grinder-horror-attack-619437"
+    ]
+  },
+  {
+    "id": "DEV-H11",
+    "start": "2022-09-12",
+    "end": "2022-09-15",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Sidbury",
+    "traits": [
+      "watch / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://eastdevonnews.co.uk/2023/01/10/sidmouth-photos-stolen-jewellery-sidbury/"
+    ]
+  },
+  {
+    "id": "DOR-H02",
+    "start": "2022-08-30",
+    "end": "2022-08-30",
+    "time": "",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Poole",
+    "traits": [
+      "watch / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/burglar-jailed-jewellery-stolen-poole"
+    ]
+  },
+  {
+    "id": "WIL-H03",
+    "start": "2022-07-29",
+    "end": "2022-07-29",
+    "time": "Around midday",
+    "entry": "Unreported",
+    "site": "Unclear",
+    "town": "Purton",
+    "traits": [
+      "safe / taken",
+      "jewellery"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://swindonlink.com/news/purton-burglary/"
+    ]
+  },
+  {
+    "id": "HAM-H06",
+    "start": "2022-06-08",
+    "end": "2022-06-08",
+    "time": "About 02:00",
+    "entry": "Unreported",
+    "site": "Business",
+    "town": "Havant",
+    "traits": [
+      "safe / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2022/november/man-jailed-for-business-burglaries-in-horndean-havant-and-rowlands-castle/",
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/october/appeal-for-information-after-safe-stolen-from-pub/"
+    ]
+  },
+  {
+    "id": "HAM-H05",
+    "start": "2022-06-07",
+    "end": "2022-06-07",
+    "time": "06:30–13:30",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Titchfield",
+    "traits": [
+      "watch / suspected stolen"
+    ],
+    "kind": "Individual",
+    "scope": "Broad only",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/june/appeal-for-information-following-fareham-residential-burglaries/"
+    ]
+  },
+  {
+    "id": "WIL-H02",
+    "start": "2022-05-25",
+    "end": "2022-05-25",
+    "time": "",
+    "entry": "Forced door",
+    "site": "Home",
+    "town": "Chippenham",
+    "traits": [
+      "watch / taken",
+      "safe / taken",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.wiltshire.police.uk/news/wiltshire/news/2023/may-2023/two-men-jailed-and-a-third-wanted-following-chippenham-burglary/"
+    ]
+  },
+  {
+    "id": "DOR-H01",
+    "start": "2022-04-08",
+    "end": "2022-04-09",
+    "time": "14:30 to 19:30 the next day",
+    "entry": "Unreported",
+    "site": "Unclear",
+    "town": "Gillingham",
+    "traits": [
+      "watch / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://dorseteye.com/burglary-in-gillingham/"
+    ]
+  },
+  {
+    "id": "HAM-H04",
+    "start": "2022-03-03",
+    "end": "2022-03-03",
+    "time": "07:00–11:15",
+    "entry": "Door forced",
+    "site": "Home",
+    "town": "Portsmouth",
+    "traits": [
+      "safe / taken",
+      "jewellery",
+      "forced entry",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/march/appeal-for-witnesses-following-house-burglary-on-hartley-road-portsmouth/"
+    ]
+  },
+  {
+    "id": "SOM-H01",
+    "start": "2022-03-01",
+    "end": "2022-03-01",
+    "time": "18:13–18:26",
+    "entry": "Forced window entry",
+    "site": "Home",
+    "town": "Nailsea",
+    "traits": [
+      "watch / taken",
+      "forced entry"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.nailseanhw.org.uk/index/policealerts.html"
+    ]
+  },
+  {
+    "id": "HAM-H03",
+    "start": "2022-02-14",
+    "end": "2022-02-14",
+    "time": "",
+    "entry": "Forced entry to an annexe",
+    "site": "Home",
+    "town": "Ringwood",
+    "traits": [
+      "watch / taken",
+      "forced entry",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/news/2023/april/second-man-jailed-for-ringwood-burglary/"
+    ]
+  },
+  {
+    "id": "HAM-H02",
+    "start": "2022-02-11",
+    "end": "2022-02-11",
+    "time": "09:45–11:45",
+    "entry": "Unreported",
+    "site": "Home",
+    "town": "Fareham",
+    "traits": [
+      "safe / taken"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/february/appeal-for-witnesses-following-burglary-at-an-address-in-fareham/"
+    ]
+  },
+  {
+    "id": "WIL-H01",
+    "start": "2022-02-09",
+    "end": "2022-02-09",
+    "time": "About 14:15",
+    "entry": "Distraction burglary",
+    "site": "Home",
+    "town": "Calne",
+    "traits": [
+      "safe / taken",
+      "cash"
+    ],
+    "kind": "Individual",
+    "scope": "Primary",
+    "urls": [
+      "https://www.wiltshire.police.uk/news/wiltshire/news/2022/february-2022/distraction-burglary-in-calne---appeal-for-witnesses/",
+      "https://www.wiltshire.police.uk/news/wiltshire/news/2022/march-2022/two-arrested-following-distraction-burglary-in-calne/"
+    ]
+  }
+]

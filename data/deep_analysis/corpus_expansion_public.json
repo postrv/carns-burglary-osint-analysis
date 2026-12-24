@@ -1,0 +1,1666 @@
+{
+  "metadata": {
+    "schema_version": "1.1-public-sanitized",
+    "generated_utc": "2026-12-24",
+    "revision_note": "Phase 2 peer-review revision: replaced categorical custody-elimination labels with documented_pre_dec2026_custodial_sentence + explicit PNC whereabouts caveat; moved individual convicted offender names exclusively to structured court_conviction_citation fields; aligned all road distances programmatically to exact OSRM values in geocoded_towns.json; added explicit prepare.py lines 73-75 coding audit distinguishing DOR-07 vs HAM-H30.",
+    "strict_separation_notice": "This file is STRICTLY SEPARATE from the frozen 115-record baseline in observations.json (SHA256SUMS-protected, unmodified). Statistical pipelines must run baseline analyses on observations.json alone and treat corpus_expansion.json strictly as an explicit sensitivity/expansion layer.",
+    "privacy_and_legal_guardrail": "Lawful public OSINT only. Zero residential street addresses, zero private victim names, and zero names of suspects who have not been convicted in court (sub judice defendants remain anonymized). Convicted offender names appear solely in formal court_conviction_citation references.",
+    "frozen_baseline_reference": {
+      "total_rows": 115,
+      "primary_scope_rows": 79,
+      "broad_individual_rows": 99,
+      "exclusions_count": 4
+    },
+    "expansion_counts": {
+      "audit_updates_on_frozen_records_and_exclusions": 12,
+      "new_records_total": 20,
+      "tier_1a_five_county_core_recovered_or_missing": 4,
+      "tier_1b_five_county_context_2025_2026": 12,
+      "tier_2_bordering_county_expansion": 4,
+      "eligible_five_county_primary_sensitivity_records": 2,
+      "ocg_convictions_benchmark_cases": 10
+    },
+    "public_sanitization_note": "Sanitized public-release copy of corpus_expansion.json: all individual defendant names stripped from court_conviction_citation entries (retained strictly as anonymized court name, sentencing date, sentence term, and official police/press URL) and all local filesystem paths converted to portable repository-relative paths."
+  },
+  "audit_updates_on_frozen_records": [
+    {
+      "frozen_id": "HAM-01",
+      "county": "Hampshire",
+      "town": "Southampton and Exeter (Devon)",
+      "frozen_status": "Series, access='Index only', limited=True, omitted from primary cohort; no entry method or court sentencing details in frozen record.",
+      "audit_status": "DOCUMENTED PRE-DEC 2026 CUSTODIAL SENTENCE (PUBLIC COURT REPORT)",
+      "documented_pre_dec2026_custodial_sentence": true,
+      "documented_sentencing_summary": "Southampton Crown Court, August 2026: one adult defendant (aged 42) sentenced to 4 years 2 months imprisonment after pleading guilty to 4 counts of dwelling burglary with intent to steal (+ 2 burglaries and 2 fraud offences TIC) across Southampton and Exeter (Jan–Jun 2026).",
+      "whereabouts_caveat": "Public sentencing press releases document the court conviction, sentencing date, and sentence term imposed only; they do NOT establish an individual's exact whereabouts or custodial status on 22–23 December 2026 (appeals, remand credit, early release, licence conditions, or uncharged co-offenders remain strictly for Dorset Police PNC verification).",
+      "verified_findings": "Court reporting (Daily Echo, 21 Aug 2026; CourtSentences) confirms a 4y 2m custodial sentence for a Jan–Jun 2026 residential burglary series spanning Southampton and Exeter. Modus operandi: targeted homes while residents were away, frequently smashing windows to gain entry; stolen property included military medals, watches, heirloom jewellery, handbags, credit cards, electronics, a bicycle, and a life-sized Dobby statue (>£24,000 at one address). Individual convicted defendant details are retained in the formal court citation annex only.",
+      "court_conviction_citation": {
+        "court": "Southampton Crown Court",
+        "sentencing_reported": "2026-08-21",
+        "sentence_imposed": "4 years 2 months imprisonment",
+        "counts": "4 counts dwelling burglary with intent to steal (+ 2 burglaries and 2 fraud offences TIC)",
+        "official_court_report_ref": "Daily Echo (21 Aug 2026) / Hampshire Constabulary Aug 2026 release (defendant details anonymized for open release; see primary court report URL)"
+      },
+      "schema_upgrade_notes": "Upgrades HAM-01 access from 'Index only' to verified court coverage and adds confirmed entry trait ('window damage' / absent-resident targeting). Remains a pooled Series record (items not allocated to individual homes).",
+      "sources": [
+        {
+          "name": "Daily Echo",
+          "pub": "2026-08-21",
+          "url": "https://www.dailyecho.co.uk/news/26484845.harry-potter-thief-jailed-years-stealing-dobby-statue/",
+          "access": "Page reviewed"
+        },
+        {
+          "name": "CourtSentences (Southampton Crown Court)",
+          "pub": "2026-08-21",
+          "url": "https://courtsentences.co.uk/southampton-crown-court/sentences",
+          "access": "Search summary verified"
+        },
+        {
+          "name": "Hampshire and Isle of Wight Constabulary (original frozen link)",
+          "pub": "2026-08-21",
+          "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2026/august/man-jailed-for-over-four-years-for-burglary-series/",
+          "access": "Index only"
+        }
+      ]
+    },
+    {
+      "frozen_id": "DEV-H08 / DEV-H09 (Group PY)",
+      "county": "Devon",
+      "town": "Plymouth",
+      "frozen_status": "Group PY labeled 'Possible overlap' — 'No shared reference proves that the medal report is that first incident.'",
+      "audit_status": "CONFIRMED LINKED SERIES / DOCUMENTED PRE-DEC 2026 CUSTODIAL SENTENCE",
+      "documented_pre_dec2026_custodial_sentence": true,
+      "documented_sentencing_summary": "Plymouth Crown Court, 14 May 2026: one adult defendant (aged 39, Saltash) sentenced to 7 years 6 months imprisonment after pleading guilty to 8 burglaries (+ 7 offences TIC) across Plymouth and East Cornwall.",
+      "whereabouts_caveat": "Public sentencing press releases document the court conviction, sentencing date, and sentence term imposed only; they do NOT establish an individual's exact whereabouts or custodial status on 22–23 December 2026 (appeals, remand credit, early release, licence conditions, or uncharged co-offenders remain strictly for Dorset Police PNC verification).",
+      "verified_findings": "Full review of official Devon & Cornwall Police sentencing release (19c531e7-864f-f111-9d96-6045bdd24049) and Plymouth Herald court coverage confirms the November 2025 Elburton/Plymstock residential burglary (DEV-H08: 4 Nov 2025, 11:00–14:00, naval long service medal, football medals, gold Omega watch in red box, Rolex strap, >£10,000 jewellery) was explicitly part of the same 8-burglary (+ 7 TIC) series as DEV-H09. MO: daytime break-ins smashing doors/windows while mostly elderly occupants were briefly out; white van identified via CCTV; sprayed bleach/cleaning products inside homes to hinder forensic recovery.",
+      "court_conviction_citation": {
+        "court": "Plymouth Crown Court",
+        "sentencing_reported": "2026-05-14",
+        "sentence_imposed": "7 years 6 months imprisonment",
+        "counts": "8 counts burglary (+ 7 offences TIC)",
+        "official_court_report_ref": "Devon & Cornwall Police release 19c531e7-864f-f111-9d96-6045bdd24049 (defendant details anonymized for open release; see primary court report URL)"
+      },
+      "schema_upgrade_notes": "Upgrades Group PY from 'Possible overlap' to 'Court outcome' (confirmed linked series) with documented May 2026 custodial sentence.",
+      "sources": [
+        {
+          "name": "Devon & Cornwall Police (official sentencing release)",
+          "pub": "2026-05-14",
+          "url": "https://news.devon-cornwall.police.uk/news-article/19c531e7-864f-f111-9d96-6045bdd24049",
+          "access": "Page reviewed"
+        },
+        {
+          "name": "Plymouth Herald",
+          "pub": "2025-11-14",
+          "url": "https://www.plymouthherald.co.uk/news/plymouth-news/man-face-judge-over-alleged-10643345",
+          "access": "Search summary verified"
+        }
+      ]
+    },
+    {
+      "frozen_id": "DOR-01 / DOR-03 / DOR-04 (Group PL)",
+      "county": "Dorset",
+      "town": "Poole",
+      "frozen_status": "Court outcome covering three Poole burglaries (30 Jan, 3 Mar, 6 Apr 2026); sentencing details summarised without full court metadata.",
+      "audit_status": "DOCUMENTED PRE-DEC 2026 CUSTODIAL SENTENCE (PUBLIC COURT REPORT)",
+      "documented_pre_dec2026_custodial_sentence": true,
+      "documented_sentencing_summary": "Bournemouth Crown Court, 12 November 2026: one adult defendant (aged 46, Bournemouth; arrested 16 April 2026) sentenced to 5 years 6 months imprisonment after conviction on all three Poole residential burglary counts.",
+      "whereabouts_caveat": "Public sentencing press releases document the court conviction, sentencing date, and sentence term imposed only; they do NOT establish an individual's exact whereabouts or custodial status on 22–23 December 2026 (appeals, remand credit, early release, licence conditions, or uncharged co-offenders remain strictly for Dorset Police PNC verification).",
+      "verified_findings": "Official Dorset Police Neighbourhood Crime Team conviction (reported 13 Nov 2026) covers all three Poole residential burglaries (30 Jan ~£3k jewellery, 3 Mar ~£10k jewellery, 6 Apr watch/cash/bank cards), linked via CCTV, witness enquiries, and scene examination. Note Dorset Police original news article URL (5cceb17d-68df-f111-9da4-6045bdd24049) now returns a removed/archived notice; local press reports (Dorset Gazette & Bournemouth One) remain accessible.",
+      "court_conviction_citation": {
+        "court": "Bournemouth Crown Court",
+        "sentencing_reported": "2026-11-12",
+        "sentence_imposed": "5 years 6 months imprisonment",
+        "counts": "3 counts residential burglary (Poole, Jan–Apr 2026)",
+        "official_court_report_ref": "Dorset Police / Dorset Gazette 13 Nov 2026 (defendant details anonymized for open release; see primary court report URL)"
+      },
+      "schema_upgrade_notes": "Records documented Nov 2026 custodial sentence (subject to police PNC verification for exact Dec 2026 custody status).",
+      "sources": [
+        {
+          "name": "Dorset Police (archived release)",
+          "pub": "2026-11-13",
+          "url": "https://news.dorset.police.uk/news-article/5cceb17d-68df-f111-9da4-6045bdd24049",
+          "access": "Archived/removed on portal; verified via search index & secondary press"
+        },
+        {
+          "name": "Dorset Gazette",
+          "pub": "2026-11-13",
+          "url": "https://dorsetgazette.co.uk/story/383/burglar-jailed-following-investigation-by-forces-neighbourhood-crime-team",
+          "access": "Frozen source verified"
+        }
+      ]
+    },
+    {
+      "frozen_id": "DEV-01 / HAM-04 (Group TS)",
+      "county": "Devon / Hampshire",
+      "town": "Torquay / Southampton",
+      "frozen_status": "Police link (11 Jan & 14 Jan 2026); sentences imposed 14 Jul 2026.",
+      "audit_status": "DOCUMENTED PRE-DEC 2026 CUSTODIAL SENTENCES (6 CO-DEFENDANTS)",
+      "documented_pre_dec2026_custodial_sentence": true,
+      "documented_sentencing_summary": "Exeter Crown Court, 14 July 2026: six Swindon-based OCG defendants sentenced to 49 years combined imprisonment (individual terms up to 11 years 10 months) for conspiracy to commit dwelling burglary, false imprisonment, and kidnap.",
+      "whereabouts_caveat": "Public sentencing press releases document the court conviction, sentencing date, and sentence term imposed only; they do NOT establish an individual's exact whereabouts or custodial status on 22–23 December 2026 (appeals, remand credit, early release, licence conditions, or uncharged co-offenders remain strictly for Dorset Police PNC verification).",
+      "verified_findings": "Full review of official Devon & Cornwall Police release (65ffe397-3980-f111-9d99-6045bdd24049) confirms a six-man Swindon-based OCG targeted high-value watches by identifying victims via Instagram across southern England (Southampton 11 Jan, Torquay 14 Jan 2026). All six received substantial custodial sentences in July 2026.",
+      "court_conviction_citation": {
+        "court": "Exeter Crown Court",
+        "sentencing_reported": "2026-07-14",
+        "sentence_imposed": "49 years combined across 6 defendants (up to 11y 10m)",
+        "counts": "Conspiracy to commit dwelling burglary with intent to steal, kidnap, false imprisonment, handling stolen goods",
+        "official_court_report_ref": "Devon & Cornwall Police release 65ffe397-3980-f111-9d99-6045bdd24049 (defendant details anonymized for open release; see primary court report URL)"
+      },
+      "schema_upgrade_notes": "Important MO benchmark for social-media-driven watch target selection along M4/A350/M5/A303 corridors.",
+      "sources": [
+        {
+          "name": "Devon & Cornwall Police",
+          "pub": "2026-07-14",
+          "url": "https://news.devon-cornwall.police.uk/news-article/65ffe397-3980-f111-9d99-6045bdd24049",
+          "access": "Page reviewed"
+        }
+      ]
+    },
+    {
+      "frozen_id": "DOR-H18",
+      "county": "Dorset",
+      "town": "Stalbridge",
+      "frozen_status": "Open police appeal (11–14 Dec 2025, ref 55250184158); harp-shaped medals + Omega watch.",
+      "audit_status": "OPEN PUBLIC APPEAL (NO PUBLIC ARREST/CHARGE UPDATE AS OF 24 DEC 2026)",
+      "documented_pre_dec2026_custodial_sentence": false,
+      "documented_sentencing_summary": "No publicly reported arrests, charges, or court outcomes as of 24 December 2026.",
+      "whereabouts_caveat": "Open investigation; non-reporting of arrests does not preclude internal police lines of enquiry.",
+      "verified_findings": "Live check of Dorset Police renewed appeal (55b640fe-47ea-f011-9d8a-6045bdd24049) confirms full stolen inventory: pearl/sapphire/diamond/gold jewellery, cufflinks with engraving, four watches (Omega, Seiko, gold-plated pocket watch, vintage gold-rim watch), lion-crested silverware (forks, mustard pot, butter dish, matchbox, fish server, christening cups), antique warthog figurine, and three solid gold harp-shaped medals (non-military; civic/musical/cultural style). No subsequent arrest or charge release published as of 24 Dec 2026.",
+      "schema_upgrade_notes": "Confirms medals are NOT military awards and confirms multi-watch haul (4 watches incl. Omega) + residential absence window (Thu–Sun, mid-December).",
+      "sources": [
+        {
+          "name": "Dorset Police (renewed appeal)",
+          "pub": null,
+          "url": "https://news.dorset.police.uk/news-article/55b640fe-47ea-f011-9d8a-6045bdd24049",
+          "access": "Page reviewed"
+        }
+      ]
+    },
+    {
+      "frozen_id": "DOR-08 / DOR-14 (Group ST)",
+      "county": "Dorset",
+      "town": "Stalbridge",
+      "frozen_status": "Similarity only: DOR-08 (20–24 Aug 2026, ref 55260133445, safe + high-value jewellery) and DOR-14 (3 Nov 2026 evening, ref 55260172857, window damage + safe + jewellery + suspicious van 18:00–20:30).",
+      "audit_status": "OPEN PUBLIC APPEALS (NO PUBLIC ARREST/CHARGE UPDATE AS OF 24 DEC 2026)",
+      "documented_pre_dec2026_custodial_sentence": false,
+      "documented_sentencing_summary": "No publicly reported arrests, charges, or court outcomes as of 24 December 2026.",
+      "whereabouts_caveat": "Open investigations; administrative overlap of appealing officer does not establish evidential linkage.",
+      "verified_findings": "Live review of both official Dorset Police appeals confirms both remain open as of 24 Dec 2026. Both appeals were fronted by the same North Dorset neighbourhood officer, though Dorset Police did not publicly assert an established link between DOR-08 and DOR-14 (nor to the Mar–Apr 2026 Stalbridge cash/jewellery burglary EXP-DOR-04 or Dec 2025 DOR-H18). DOR-14 specifically sought CCTV/dashcam of a suspicious van between 18:00 and 20:30 on Tuesday 3 Nov 2026 (early-evening post-dusk window).",
+      "schema_upgrade_notes": "Confirms open appeal status and refines DOR-14 post-dusk van window (18:00–20:30, sunset ~16:39 UTC).",
+      "sources": [
+        {
+          "name": "Dorset Police (DOR-08)",
+          "pub": null,
+          "url": "https://news.dorset.police.uk/news-article/3e767f35-0ea2-f111-9d9d-6045bdd24049",
+          "access": "Page reviewed"
+        },
+        {
+          "name": "Dorset Police (DOR-14)",
+          "pub": null,
+          "url": "https://news.dorset.police.uk/news-article/3657f055-e1d9-f111-9da2-6045bdd24049",
+          "access": "Page reviewed"
+        }
+      ]
+    },
+    {
+      "frozen_id": "DOR-10 / DOR-11 / DOR-12 / DOR-13 (Group WM)",
+      "county": "Dorset",
+      "town": "West Moors",
+      "frozen_status": "Open question (30 Sep – 11 Oct 2026, ref 55260160703); 4 homes in single Dorset CID appeal.",
+      "audit_status": "OPEN PUBLIC APPEAL (NO PUBLIC ARREST/CHARGE UPDATE AS OF 24 DEC 2026)",
+      "documented_pre_dec2026_custodial_sentence": false,
+      "documented_sentencing_summary": "No publicly reported arrests, charges, or court outcomes as of 24 December 2026.",
+      "whereabouts_caveat": "Open Dorset CID linkage enquiry.",
+      "verified_findings": "Live review of Dorset Police appeal (1f48d414-ccd2-f111-9da2-6045bdd24049) confirms all four residential burglaries occurred while occupants were away from home in West Moors (directly adjacent to the A31 trunk road, 18.11 km road (21.6 min) / 13.77 km geodesic from Poole). DOR-10 involved a stolen safe, purse, cash, and ~£10,000 worth of graded Japanese 20th-anniversary Charizard Pokémon cards; DOR-11 involved watches, jewellery, and cash; DOR-12 involved rear-door entry overnight 4 Oct (nothing taken); DOR-13 involved jewellery reported 6 Oct. Dorset CID enquiries into linkage remain open with no public arrest update as of 24 Dec 2026.",
+      "schema_upgrade_notes": "Adds verified detail that victims were absent/away across the series and specifies ~£10k collectible card haul alongside safe & watches.",
+      "sources": [
+        {
+          "name": "Dorset Police",
+          "pub": null,
+          "url": "https://news.dorset.police.uk/news-article/1f48d414-ccd2-f111-9da2-6045bdd24049",
+          "access": "Page reviewed"
+        }
+      ]
+    },
+    {
+      "frozen_id": "WIL-H02",
+      "county": "Wiltshire",
+      "town": "Chippenham",
+      "frozen_status": "Individual (25 May 2022, watch + safe, >£100k loss).",
+      "audit_status": "PARTIAL COURT CONVICTIONS MAY 2023 (2 SENTENCED; 3RD SUSPECT WANTED AT SENTENCING; PROPERTY UNRECOVERED)",
+      "documented_pre_dec2026_custodial_sentence": true,
+      "documented_sentencing_summary": "Swindon Crown Court, May 2023: two defendants sentenced to 6 years (incl. robbery & Class A drugs) and 3 years (after guilty plea); a third suspect remained wanted at sentencing and stolen watches/jewellery were unrecovered.",
+      "whereabouts_caveat": "Public sentencing press releases document the court conviction, sentencing date, and sentence term imposed only; they do NOT establish an individual's exact whereabouts or custodial status on 22–23 December 2026 (appeals, remand credit, early release, licence conditions, or uncharged co-offenders remain strictly for Dorset Police PNC verification). Note specifically that a 3-year sentence imposed in May 2023 would ordinarily reach standard release eligibility well before December 2026; zero evidence links this Wiltshire case to Dorset.",
+      "verified_findings": "Wiltshire Police Fortitude Team secured two convictions at Swindon Crown Court (May 2023) for smashing rear patio doors and stealing a safe containing >£100,000 in sentimental watches and jewellery on 25 May 2022. Sentimental watches/jewellery were not recovered; a third suspect remained wanted at sentencing.",
+      "court_conviction_citation": {
+        "court": "Swindon Crown Court",
+        "sentencing_reported": "2023-05",
+        "sentence_imposed": "6 years (defendant 1) and 3 years (defendant 2)",
+        "counts": "Residential burglary (>£100k safe/watches) + separate robbery/drugs counts on defendant 1",
+        "official_court_report_ref": "Wiltshire Police May 2023 release (defendant details anonymized for open release; see primary court report URL)"
+      },
+      "schema_upgrade_notes": "Confirms entry method ('window/patio door smashed') and court outcome; prevents duplication in corpus_expansion.",
+      "sources": [
+        {
+          "name": "Wiltshire Police",
+          "pub": "2023-05-01",
+          "url": "https://www.wiltshire.police.uk/news/wiltshire/news/2023/may-2023/two-men-jailed-and-a-third-wanted-following-chippenham-burglary/",
+          "access": "Search summary verified (HTTP 403 direct)"
+        }
+      ]
+    },
+    {
+      "frozen_id": "EXCLUSION-1 (Kingsclere · Oct 2026)",
+      "county": "Hampshire",
+      "town": "Kingsclere",
+      "frozen_status": "Excluded: angle grinders were stolen tools, not established as entry tools.",
+      "audit_status": "EXCLUSION CONFIRMED (CONTEXT ONLY)",
+      "documented_pre_dec2026_custodial_sentence": false,
+      "documented_sentencing_summary": "No public arrest/court outcome reported.",
+      "whereabouts_caveat": "Context-only power-tool theft.",
+      "verified_findings": "Confirmed exclusion criterion: cordless/power angle grinders stolen from rural/outbuilding/renovation sites (paralleling Poole Canford Cliffs 1 Sep 2026 ref 55260136718 and Branksome West 21–22 Aug 2026 ref 55260133170) document local tool theft rather than confirmed grinder-entry residential burglaries.",
+      "schema_upgrade_notes": "Keep excluded from primary grinder-entry cohort.",
+      "sources": [
+        {
+          "name": "Basingstoke Post",
+          "pub": "2026-10-01",
+          "url": "https://basingstokepost.co.uk/news/north-hampshire-rural-burglaries",
+          "access": "Frozen reference verified"
+        }
+      ]
+    },
+    {
+      "frozen_id": "EXCLUSION-2 (Bournemouth · Jul 2026)",
+      "county": "Dorset",
+      "town": "Bournemouth",
+      "frozen_status": "Excluded: street watch robbery, no burglary described.",
+      "audit_status": "EXCLUSION CONFIRMED",
+      "documented_pre_dec2026_custodial_sentence": false,
+      "documented_sentencing_summary": "Not applicable (non-burglary street robbery).",
+      "whereabouts_caveat": "Non-burglary exclusion.",
+      "verified_findings": "Confirmed non-burglary street robbery offence; correctly excluded.",
+      "schema_upgrade_notes": "Keep excluded.",
+      "sources": [
+        {
+          "name": "Dorset Police",
+          "pub": "2026-07-01",
+          "url": "https://news.dorset.police.uk/news-article/11c885dc-b37e-f111-9d98-6045bdd24049",
+          "access": "Frozen reference verified"
+        }
+      ]
+    },
+    {
+      "frozen_id": "EXCLUSION-3 (Callington and St Ann’s Chapel · Sep 2026)",
+      "county": "Cornwall",
+      "town": "Callington / St Ann’s Chapel",
+      "frozen_status": "Excluded from 5-county baseline because both localities are in Cornwall (outside Devon/Dorset/Hampshire/Wiltshire/Somerset).",
+      "audit_status": "VERIFIED OFFICIAL POLICE APPEAL (OPEN) — PROMOTED TO BORDERING-COUNTY EXPANSION (EXP-COR-01)",
+      "documented_pre_dec2026_custodial_sentence": false,
+      "documented_sentencing_summary": "No publicly reported arrests or charges as of 24 December 2026.",
+      "whereabouts_caveat": "Open Devon & Cornwall Police appeal.",
+      "verified_findings": "Direct review of official Devon & Cornwall Police appeal (fe8f47d3-58c2-f111-9da0-6045bdd24049, ref 50260251873) confirms six residential burglaries starting Saturday 19 Sep 2026 (4 in Callington, 2 in St Ann's Chapel, East Cornwall — ~22 km NW of Plymouth across the Devon border), targeting unoccupied homes, causing significant property damage, and stealing cash, jewellery, and war medals in one home. Correctly excluded from the frozen 5-county baseline; retained as bordering-county expansion EXP-COR-01.",
+      "schema_upgrade_notes": "Added to new_records as EXP-COR-01 (tier='tier_2_bordering_county_expansion').",
+      "sources": [
+        {
+          "name": "Devon & Cornwall Police",
+          "pub": "2026-09-25",
+          "url": "https://news.devon-cornwall.police.uk/news-article/fe8f47d3-58c2-f111-9da0-6045bdd24049",
+          "access": "Page reviewed"
+        }
+      ]
+    },
+    {
+      "frozen_id": "EXCLUSION-4 (Chandler’s Ford · 2022 appeal)",
+      "county": "Hampshire",
+      "town": "Chandler’s Ford",
+      "frozen_status": "Excluded: appeal wrote 'Thursday 30 September' (a weekday mismatch in 2022 where 30 Sep was Friday), leaving year uncertain vs 2021.",
+      "audit_status": "DATE RESOLVED VIA POLICE REF 44220397097 (YEAR = 2022) — PROMOTED TO EXPANSION SENSITIVITY (EXP-HAM-01)",
+      "documented_pre_dec2026_custodial_sentence": false,
+      "documented_sentencing_summary": "No publicly reported arrests or charges.",
+      "whereabouts_caveat": "Open historical Hampshire Police appeal.",
+      "verified_findings": "Daily Echo (21 Nov 2022) confirms Hampshire Police crime reference 44220397097, where prefix '4422' unambiguously establishes year = 2022 (44 = Hampshire, 22 = 2022; sequence 0397097 corresponds to late September 2022; 'Thursday 30 September' was a 1-day weekday/date typo for Thu 29 or Fri 30 Sep 2022). Stolen items included a rare 1860 Taku Forts military campaign medal (misprinted '1960' in press), a gold-coloured Favre-Leuba wristwatch, cufflinks, and diamond/gold jewellery between 20:00 and 20:30.",
+      "schema_upgrade_notes": "Added to new_records as EXP-HAM-01 (tier='tier_1a_five_county_core_recovered_exclusion', start='2022-09-29', end='2022-09-30').",
+      "sources": [
+        {
+          "name": "Daily Echo",
+          "pub": "2022-11-21",
+          "url": "https://www.dailyecho.co.uk/news/23138940.rare-medal-jewellery-cufflinks-taken-chandlers-ford-burglary/",
+          "access": "Page reviewed"
+        },
+        {
+          "name": "Hampshire and Isle of Wight Constabulary",
+          "pub": "2022-11-21",
+          "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/november/appeal-after-medal-stolen-in-burglary/",
+          "access": "Search summary verified"
+        }
+      ]
+    }
+  ],
+  "prepare_py_coding_audit": {
+    "source_file_read_only": "scripts/baseline/prepare.py (lines 73–75)",
+    "frozen_baseline_policy": "Preserved untouched in SHA256SUMS; documented solely as an analytical coding-audit note.",
+    "findings": [
+      {
+        "record_id": "DOR-07",
+        "issue": "Shared negative lookahead regex in prepare.py lines 73–75 suppresses 'forced entry' even though entry explicitly reads 'Garage entry forced.' (suppressed because detail contains 'No report of a safe or jewellery').",
+        "recommendation": "Evaluate trait-specific exclusions independently rather than via a shared negative lookahead across all traits."
+      },
+      {
+        "record_id": "HAM-H30",
+        "issue": "Text mentions a 'jewellery box' only, which does NOT establish confirmed theft of jewellery itself; prepare.py's exclusion of '\\bjewellery box\\b' is appropriate here and should NOT be conflated with confirmed jewellery omissions (e.g., DEV-05, DOR-H01).",
+        "recommendation": "Keep HAM-H30 distinct from confirmed jewellery-loss recodes; review every affected field independently."
+      }
+    ]
+  },
+  "new_records": [
+    {
+      "id": "EXP-HAM-01",
+      "county": "Hampshire",
+      "town": "Chandler’s Ford",
+      "geocoded_lookup_key": "Hampshire::Chandler’s Ford",
+      "lat": 50.98284,
+      "lon": -1.38331,
+      "straight_line_km_from_poole": 51.48,
+      "road_distance_km_from_poole": 61.48,
+      "drive_minutes_from_poole": 52.4,
+      "arterial_corridors": [
+        "M3",
+        "M27",
+        "A31"
+      ],
+      "start": "2022-09-29",
+      "end": "2022-09-30",
+      "window": 1,
+      "time": "20:00 to 20:30",
+      "site": "Home",
+      "event": "Burglary",
+      "tags": [
+        "medal",
+        "watch"
+      ],
+      "entry": "Unreported",
+      "detail": "Rare 1860 Taku Forts military campaign medal (press misprint '1960'), gold Favre-Leuba wristwatch, cufflinks, and diamond/gold jewellery stolen in evening residential burglary. Previously excluded due to 'Thursday 30 September' weekday/date typo; occurrence ref 44220397097 confirms year 2022.",
+      "ref": "44220397097",
+      "outcome": "Public appeal; no arrest reported.",
+      "level": "Police",
+      "kind": "Individual",
+      "date_basis": "Ref-verified year (1-day weekday/date typo)",
+      "features": {
+        "medal": "Reported stolen",
+        "watch": "Reported stolen"
+      },
+      "traits": [
+        "medal / taken",
+        "watch / taken",
+        "jewellery"
+      ],
+      "omit": [],
+      "sources": [
+        {
+          "name": "Daily Echo",
+          "pub": "2022-11-21",
+          "url": "https://www.dailyecho.co.uk/news/23138940.rare-medal-jewellery-cufflinks-taken-chandlers-ford-burglary/",
+          "access": "Page reviewed"
+        },
+        {
+          "name": "Hampshire and Isle of Wight Constabulary",
+          "pub": "2022-11-21",
+          "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/november/appeal-after-medal-stolen-in-burglary/",
+          "access": "Search summary verified"
+        }
+      ],
+      "inclusion_tier": "tier_1a_five_county_core_recovered_exclusion",
+      "sensitivity_cohort_eligibility": "eligible_five_county_primary_sensitivity",
+      "corridor_relevance": "Directly on M3 J12–J13 / M27 corridor (61.48 km road (52.4 min) / 51.48 km geodesic from Poole); rare military medal + named watch pair in evening residential burglary."
+    },
+    {
+      "id": "EXP-DOR-01",
+      "county": "Dorset",
+      "town": "Ferndown",
+      "geocoded_lookup_key": "Dorset::Ferndown",
+      "lat": 50.80224,
+      "lon": -1.89059,
+      "straight_line_km_from_poole": 11.54,
+      "road_distance_km_from_poole": 15.72,
+      "drive_minutes_from_poole": 20.1,
+      "arterial_corridors": [
+        "A31"
+      ],
+      "start": "2026-06-23",
+      "end": "2026-06-30",
+      "window": 7,
+      "time": "Multi-day window",
+      "site": "Home",
+      "event": "Theft in a dwelling / reported burglary",
+      "tags": [
+        "medal"
+      ],
+      "entry": "No forced entry reported; police noted theft occurred while another man was present at the address.",
+      "detail": "First World War medals inscribed 'E J Mayne' (green, blue, red ribbons) stored in loft stolen alongside 1960s–70s stamp collection and Victorian coins. Man in his 40s from Bournemouth arrested on suspicion of theft and released under investigation.",
+      "ref": "55260124766",
+      "outcome": "Arrest on suspicion of theft; released under investigation (as of Oct 2026).",
+      "level": "Media",
+      "kind": "Individual",
+      "date_basis": "Incident window",
+      "features": {
+        "medal": "Reported stolen"
+      },
+      "traits": [
+        "medal / taken"
+      ],
+      "omit": [
+        "Different or uncertain offence"
+      ],
+      "sources": [
+        {
+          "name": "Bournemouth Echo",
+          "pub": "2026-10-17",
+          "url": "https://www.bournemouthecho.co.uk/news/26645926.man-arrested-wwi-medal-theft-ferndown-home/",
+          "access": "Page reviewed"
+        }
+      ],
+      "inclusion_tier": "tier_1a_five_county_core_missing",
+      "sensitivity_cohort_eligibility": "eligible_five_county_broad_sensitivity_only",
+      "corridor_relevance": "Directly on A31 corridor (15.72 km road (20.1 min) / 11.54 km geodesic from Poole, adjacent to West Moors); excluded from primary burglary sensitivity because police treated as theft in dwelling while another man was present."
+    },
+    {
+      "id": "EXP-DOR-02",
+      "county": "Dorset",
+      "town": "Christchurch",
+      "geocoded_lookup_key": "Dorset::Christchurch",
+      "lat": 50.73837,
+      "lon": -1.78473,
+      "straight_line_km_from_poole": 14.19,
+      "road_distance_km_from_poole": 18.05,
+      "drive_minutes_from_poole": 26.7,
+      "arterial_corridors": [
+        "A35",
+        "A338",
+        "A31"
+      ],
+      "start": "2024-02-26",
+      "end": "2024-02-26",
+      "window": 0,
+      "time": "Reported at 01:23",
+      "site": "Business",
+      "event": "Burglary",
+      "tags": [
+        "grinder"
+      ],
+      "entry": "Forced entry to bank premises by three masked men in possession of angle grinders and crowbars.",
+      "detail": "Overnight commercial burglary at Santander branch on High Street, Christchurch; three suspects forced entry with angle grinders and crowbars and fled in a black Volkswagen Golf. Bank confirmed no cash was taken.",
+      "ref": "55240029069",
+      "outcome": "Public appeal by BCP CID; forensic cordon placed.",
+      "level": "Police",
+      "kind": "Individual",
+      "date_basis": "Incident window",
+      "features": {
+        "grinder": "Reported use during entry"
+      },
+      "traits": [
+        "grinder / reported use during entry",
+        "forced entry"
+      ],
+      "omit": [],
+      "sources": [
+        {
+          "name": "Dorset Police",
+          "pub": "2024-02-26",
+          "url": "https://news.dorset.police.uk/news-article/1c91f1c0-a9d4-ee11-9d61-6045bdd24049",
+          "access": "Page reviewed"
+        }
+      ],
+      "inclusion_tier": "tier_1a_five_county_core_missing",
+      "sensitivity_cohort_eligibility": "eligible_five_county_primary_sensitivity",
+      "corridor_relevance": "A35/A338 BCP corridor (18.05 km road (26.7 min) / 14.19 km geodesic from Poole); verified Dorset angle-grinder forced-entry burglary (commercial bank target, not residential)."
+    },
+    {
+      "id": "EXP-WIL-01",
+      "county": "Wiltshire",
+      "town": "Westbury",
+      "geocoded_lookup_key": "Wiltshire::Westbury",
+      "lat": 51.26108,
+      "lon": -2.18365,
+      "straight_line_km_from_poole": 62.14,
+      "road_distance_km_from_poole": 73.86,
+      "drive_minutes_from_poole": 72.7,
+      "arterial_corridors": [
+        "A350",
+        "A303"
+      ],
+      "start": "2023-01-01",
+      "end": "2023-04-04",
+      "window": 93,
+      "time": "Multi-month series",
+      "site": "Home",
+      "event": "Series",
+      "tags": [
+        "medal",
+        "watch"
+      ],
+      "entry": "Multiple residential burglaries across Westbury and South West (high-end cars and household valuables).",
+      "detail": "Wiltshire Police search of a stolen Peugeot Boxer campervan recovered First World War medals, a pocket watch, and jewellery stolen from South West residential burglaries (Jan–Apr 2023). One adult defendant (aged 41) was sentenced at Swindon Crown Court on 12 Feb 2026 to 4 years 2 months imprisonment for burglary/theft and 4 counts handling stolen goods (public sentencing record only; exact Dec 2026 status subject to police PNC verification).",
+      "ref": "",
+      "outcome": "Documented pre-Dec 2026 custodial sentence (Swindon Crown Court, 12 Feb 2026, 4y 2m; subject to PNC verification).",
+      "level": "Media",
+      "kind": "Series",
+      "date_basis": "Series month/arrest bounds",
+      "features": {
+        "medal": "Combined inventory",
+        "watch": "Combined inventory"
+      },
+      "traits": [
+        "medal / combined inventory",
+        "watch / combined inventory",
+        "jewellery"
+      ],
+      "omit": [
+        "Pooled or context record",
+        "Wide or uncertain date"
+      ],
+      "sources": [
+        {
+          "name": "White Horse News",
+          "pub": "2026-02-25",
+          "url": "https://whitehorsenews.co.uk/man-jailed-over-westbury-burglaries/",
+          "access": "Page reviewed"
+        },
+        {
+          "name": "Wiltshire Times",
+          "pub": "2026-02-20",
+          "url": "https://www.wiltshiretimes.co.uk/news/25870086.career-criminal-jailed-snagged-off-duty-cop/",
+          "access": "Search summary verified"
+        }
+      ],
+      "inclusion_tier": "tier_1a_five_county_core_missing",
+      "sensitivity_cohort_eligibility": "eligible_series_context_only",
+      "corridor_relevance": "Directly on A350 north of Poole (73.86 km road (72.7 min) / 62.14 km geodesic from Poole); illustrates WWI medals + pocket watch recovery inside stolen campervan on A350 corridor.",
+      "court_conviction_citation": {
+        "court": "Swindon Crown Court",
+        "sentencing_reported": "2026-02-12",
+        "sentence_imposed": "4 years 2 months",
+        "official_court_report_ref": "White Horse News 25 Feb 2026 / Wiltshire Times (defendant details anonymized for open release; see primary court report URL)"
+      }
+    },
+    {
+      "id": "EXP-DOR-03",
+      "county": "Dorset",
+      "town": "Poole · Canford Cliffs",
+      "geocoded_lookup_key": "Dorset::Poole · Canford Cliffs",
+      "lat": 50.70495,
+      "lon": -1.92134,
+      "straight_line_km_from_poole": 4.56,
+      "road_distance_km_from_poole": 7.28,
+      "drive_minutes_from_poole": 12.6,
+      "arterial_corridors": [
+        "A35",
+        "A338"
+      ],
+      "start": "2026-09-01",
+      "end": "2026-09-01",
+      "window": 0,
+      "time": "Unspecified",
+      "site": "Other",
+      "event": "Burglary",
+      "tags": [],
+      "entry": "Entry to property under renovation.",
+      "detail": "Disc cutter, angle grinder, and laser level stolen from a renovation property in Canford Cliffs. Parallel to Branksome West (21–22 Aug 2026) and Kingsclere (Oct 2026) power-tool thefts; grinder was stolen property rather than confirmed entry tool.",
+      "ref": "55260136718",
+      "outcome": "Dorset Alert local crime update.",
+      "level": "Index",
+      "kind": "Context",
+      "date_basis": "Incident window",
+      "features": {},
+      "traits": [],
+      "omit": [
+        "Pooled or context record",
+        "Limited source"
+      ],
+      "sources": [
+        {
+          "name": "Dorset Alert / Neighbourhood Alert",
+          "pub": "2026-09-03",
+          "url": "https://neighbourhoodalert.co.uk/Alerts/A/491493/Local-Crime-Update---Canford-Cliffs",
+          "access": "Search summary verified"
+        }
+      ],
+      "inclusion_tier": "tier_1b_five_county_context_2025_2026",
+      "sensitivity_cohort_eligibility": "context_only_tool_theft_not_core",
+      "corridor_relevance": "Affluent Poole coastal suburb (7.28 km road (12.6 min) / 4.56 km geodesic from Poole); documents local theft of angle grinder/disc cutter 16 weeks before DOR-15."
+    },
+    {
+      "id": "EXP-DOR-04",
+      "county": "Dorset",
+      "town": "Stalbridge",
+      "geocoded_lookup_key": "Dorset::Stalbridge",
+      "lat": 50.9594,
+      "lon": -2.3784,
+      "straight_line_km_from_poole": 38.71,
+      "road_distance_km_from_poole": 47.85,
+      "drive_minutes_from_poole": 51.6,
+      "arterial_corridors": [
+        "A350",
+        "A303"
+      ],
+      "start": "2026-03-27",
+      "end": "2026-04-01",
+      "window": 5,
+      "time": "Multi-day window",
+      "site": "Home",
+      "event": "Burglary",
+      "tags": [],
+      "entry": "Unreported",
+      "detail": "Residential burglary in Stalbridge; cash and items of jewellery believed stolen. Previously noted as unintegrated Context in stalbridge/analysis.py; absent from frozen observations.json.",
+      "ref": "",
+      "outcome": "Open Dorset Police appeal (North Dorset).",
+      "level": "Police",
+      "kind": "Context",
+      "date_basis": "Incident window",
+      "features": {},
+      "traits": [
+        "jewellery",
+        "cash"
+      ],
+      "omit": [
+        "Pooled or context record"
+      ],
+      "sources": [
+        {
+          "name": "Dorset Police",
+          "pub": "2026-04-06",
+          "url": "https://news.dorset.police.uk/news-article/b7978214-442f-f111-9d90-6045bdd24049",
+          "access": "Page reviewed"
+        },
+        {
+          "name": "Bournemouth Echo",
+          "pub": "2026-04-06",
+          "url": "https://www.bournemouthecho.co.uk/news/25993894.items-jewellery-stolen-following-burglary-stalbridge/",
+          "access": "Search summary verified"
+        }
+      ],
+      "inclusion_tier": "tier_1b_five_county_context_2025_2026",
+      "sensitivity_cohort_eligibility": "context_only_no_core_tag",
+      "corridor_relevance": "A350/A357 Stalbridge cluster (47.85 km road (51.6 min) / 38.71 km geodesic from Poole); 4th Stalbridge residential jewellery burglary within 11 months alongside DOR-H18, DOR-08, and DOR-14."
+    },
+    {
+      "id": "EXP-DOR-05",
+      "county": "Dorset",
+      "town": "Wimborne",
+      "geocoded_lookup_key": "Dorset::Wimborne",
+      "lat": 50.804,
+      "lon": -1.978,
+      "straight_line_km_from_poole": 9.72,
+      "road_distance_km_from_poole": 11.83,
+      "drive_minutes_from_poole": 17.6,
+      "arterial_corridors": [
+        "A31",
+        "A350"
+      ],
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "window": 0,
+      "time": "Early hours (reported 05:55)",
+      "site": "Business",
+      "event": "Burglary",
+      "tags": [],
+      "entry": "Front door and internal door forced/damaged.",
+      "detail": "Pre-Christmas commercial break-in at Royal British Legion club in Wimborne (10 days before DOR-15); fruit machine cash compartment smashed and cash stolen. No military medals reported stolen.",
+      "ref": "",
+      "outcome": "Dorset Police forensic examination and ongoing investigation.",
+      "level": "Media",
+      "kind": "Context",
+      "date_basis": "Incident window",
+      "features": {},
+      "traits": [
+        "forced entry",
+        "cash"
+      ],
+      "omit": [
+        "Pooled or context record"
+      ],
+      "sources": [
+        {
+          "name": "Bournemouth Echo",
+          "pub": "2026-12-24",
+          "url": "https://www.bournemouthecho.co.uk/news/26845873.wimborne-royal-british-legion-targeted-break-in/",
+          "access": "Page reviewed"
+        }
+      ],
+      "inclusion_tier": "tier_1b_five_county_context_2025_2026",
+      "sensitivity_cohort_eligibility": "context_only_no_core_tag",
+      "corridor_relevance": "Directly on A31 north of Poole (11.83 km road (17.6 min) / 9.72 km geodesic from Poole); late-Dec 2026 commercial break-in at veteran-affiliated venue, distinct MO/target from DOR-15."
+    },
+    {
+      "id": "EXP-DOR-06",
+      "county": "Dorset",
+      "town": "Sherborne",
+      "geocoded_lookup_key": "Dorset::Sherborne",
+      "lat": 50.95027,
+      "lon": -2.51792,
+      "straight_line_km_from_poole": 45.65,
+      "road_distance_km_from_poole": 62.97,
+      "drive_minutes_from_poole": 57.1,
+      "arterial_corridors": [
+        "A350",
+        "A303"
+      ],
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "window": 0,
+      "time": "Approx. 03:00",
+      "site": "Business",
+      "event": "Burglary",
+      "tags": [],
+      "entry": "Forced entry by three balaclava-clad individuals.",
+      "detail": "Commercial burglary at Co-op store in Sherborne four days prior to DOR-15; cash and cigarettes stolen.",
+      "ref": "",
+      "outcome": "Dorset Police witness appeal.",
+      "level": "Media",
+      "kind": "Context",
+      "date_basis": "Incident window",
+      "features": {},
+      "traits": [
+        "forced entry",
+        "cash"
+      ],
+      "omit": [
+        "Pooled or context record"
+      ],
+      "sources": [
+        {
+          "name": "Dorset Echo",
+          "pub": "2026-12-19",
+          "url": "https://www.dorsetecho.co.uk/news/26832664.sherborne-co-op-burgled-cash-cigarettes-stolen/",
+          "access": "Page reviewed"
+        }
+      ],
+      "inclusion_tier": "tier_1b_five_county_context_2025_2026",
+      "sensitivity_cohort_eligibility": "context_only_no_core_tag",
+      "corridor_relevance": "A30/A350 North-West Dorset (62.97 km road (57.1 min) / 45.65 km geodesic from Poole, immediately west of Stalbridge); commercial convenience-store raid 4 days before DOR-15."
+    },
+    {
+      "id": "EXP-DOR-07",
+      "county": "Dorset",
+      "town": "Bridport",
+      "geocoded_lookup_key": "Dorset::Bridport",
+      "lat": 50.73378,
+      "lon": -2.7589,
+      "straight_line_km_from_poole": 54.63,
+      "road_distance_km_from_poole": 64.04,
+      "drive_minutes_from_poole": 55.8,
+      "arterial_corridors": [
+        "A35"
+      ],
+      "start": "2026-11-29",
+      "end": "2026-11-29",
+      "window": 0,
+      "time": "Around 03:00",
+      "site": "Home",
+      "event": "Burglary",
+      "tags": [],
+      "entry": "Rear access gained to residential property.",
+      "detail": "Residential car-key burglary in Bradpole/Bridport; offenders stole keys and drove away a black Audi S3 from driveway; nothing else reported stolen.",
+      "ref": "55260186789",
+      "outcome": "Dorset Police witness/CCTV appeal.",
+      "level": "Police",
+      "kind": "Context",
+      "date_basis": "Incident window",
+      "features": {},
+      "traits": [],
+      "omit": [
+        "Pooled or context record"
+      ],
+      "sources": [
+        {
+          "name": "Dorset Police",
+          "pub": "2026-12-01",
+          "url": "https://news.dorset.police.uk/news-article/14866e48-a6ec-f111-9da4-6045bdd24049",
+          "access": "Page reviewed"
+        }
+      ],
+      "inclusion_tier": "tier_1b_five_county_context_2025_2026",
+      "sensitivity_cohort_eligibility": "context_only_no_core_tag",
+      "corridor_relevance": "Directly on A35 coastal corridor west of Poole (64.04 km road (55.8 min) / 54.63 km geodesic from Poole); late-Nov 2026 vehicle-key residential burglary."
+    },
+    {
+      "id": "EXP-DOR-08",
+      "county": "Dorset",
+      "town": "Poole · Canford Cliffs",
+      "geocoded_lookup_key": "Dorset::Poole · Canford Cliffs",
+      "lat": 50.70495,
+      "lon": -1.92134,
+      "straight_line_km_from_poole": 4.56,
+      "road_distance_km_from_poole": 7.28,
+      "drive_minutes_from_poole": 12.6,
+      "arterial_corridors": [
+        "A35",
+        "A338"
+      ],
+      "start": "2026-06-01",
+      "end": "2026-06-07",
+      "window": 6,
+      "time": "Multi-day unoccupied window",
+      "site": "Home",
+      "event": "Burglary",
+      "tags": [],
+      "entry": "Window damaged at unoccupied residential property.",
+      "detail": "Burglary at an unoccupied home in Canford Cliffs (1–7 Jun 2026) linked by Dorset Police to a suspicious entry at an unoccupied home in Sandbanks (12 Sep 2026); public CCTV manhunt issued.",
+      "ref": "",
+      "outcome": "Dorset Police CCTV appeal (linked Jun/Sep unoccupied property enquiries).",
+      "level": "Media",
+      "kind": "Context",
+      "date_basis": "Incident window",
+      "features": {},
+      "traits": [
+        "window damage"
+      ],
+      "omit": [
+        "Pooled or context record"
+      ],
+      "sources": [
+        {
+          "name": "Bournemouth Echo",
+          "pub": "2026-09-16",
+          "url": "https://www.bournemouthecho.co.uk/news/26556729.man-hunt-continues-burglary-suspicious-incident/",
+          "access": "Page reviewed"
+        },
+        {
+          "name": "Dorset Police (from stalbridge/extra_links.json)",
+          "pub": "2026-09-15",
+          "url": "https://news.dorset.police.uk/news-article/8d00de0b-e0b1-f111-9da0-6045bdd24049",
+          "access": "Index only"
+        }
+      ],
+      "inclusion_tier": "tier_1b_five_county_context_2025_2026",
+      "sensitivity_cohort_eligibility": "context_only_no_core_tag",
+      "corridor_relevance": "Affluent Poole coastal enclave (7.28 km road (12.6 min) / 4.56 km geodesic from Poole); unoccupied-residence window-damage context."
+    },
+    {
+      "id": "EXP-DOR-09",
+      "county": "Dorset",
+      "town": "Poole · Canford Cliffs",
+      "geocoded_lookup_key": "Dorset::Poole · Canford Cliffs",
+      "lat": 50.70495,
+      "lon": -1.92134,
+      "straight_line_km_from_poole": 4.56,
+      "road_distance_km_from_poole": 7.28,
+      "drive_minutes_from_poole": 12.6,
+      "arterial_corridors": [
+        "A35",
+        "A338"
+      ],
+      "start": "2026-06-27",
+      "end": "2026-06-30",
+      "window": 3,
+      "time": "14:00 to 08:30 across dates",
+      "site": "Home",
+      "event": "Burglary",
+      "tags": [],
+      "entry": "Rear patio doors forced; extensive interior search.",
+      "detail": "Residential and garage burglary in Canford Cliffs; Trek e-bikes, boxing memorabilia, and stone Labradorite sculpture stolen. No grinder/safe/watch reported.",
+      "ref": "55260096983",
+      "outcome": "Dorset Alert crime update.",
+      "level": "Index",
+      "kind": "Context",
+      "date_basis": "Incident window",
+      "features": {},
+      "traits": [
+        "forced entry"
+      ],
+      "omit": [
+        "Pooled or context record",
+        "Limited source"
+      ],
+      "sources": [
+        {
+          "name": "Dorset Alert",
+          "pub": "2026-07-02",
+          "url": "https://www.dorsetalert.co.uk/Alerts/A/465537/Local-Crime-Update---Canford-Cliffs",
+          "access": "Search summary verified"
+        }
+      ],
+      "inclusion_tier": "tier_1b_five_county_context_2025_2026",
+      "sensitivity_cohort_eligibility": "context_only_no_core_tag",
+      "corridor_relevance": "Affluent Poole coastal enclave (7.28 km road (12.6 min) / 4.56 km geodesic from Poole); mirrors stalbridge/poole.py local context."
+    },
+    {
+      "id": "EXP-DOR-10",
+      "county": "Dorset",
+      "town": "Poole · Sandbanks",
+      "geocoded_lookup_key": "Dorset::Poole · Sandbanks",
+      "lat": 50.68536,
+      "lon": -1.94619,
+      "straight_line_km_from_poole": 4.35,
+      "road_distance_km_from_poole": 8.72,
+      "drive_minutes_from_poole": 14.9,
+      "arterial_corridors": [
+        "A35",
+        "A338"
+      ],
+      "start": "2025-07-25",
+      "end": "2025-07-25",
+      "window": 0,
+      "time": "Night",
+      "site": "Home",
+      "event": "Burglary",
+      "tags": [],
+      "entry": "Front door forced using hammers while property was empty.",
+      "detail": "High-profile residential burglary at empty waterfront Sandbanks home (reported widely in national/local press); masked intruders smashed front door with hammers and stole jewellery.",
+      "ref": "",
+      "outcome": "Dorset Police confirmed investigation.",
+      "level": "Media",
+      "kind": "Context",
+      "date_basis": "Incident window",
+      "features": {},
+      "traits": [
+        "forced entry",
+        "jewellery"
+      ],
+      "omit": [
+        "Pooled or context record"
+      ],
+      "sources": [
+        {
+          "name": "LBC",
+          "pub": "2025-08-01",
+          "url": "https://www.lbc.co.uk/article/harry-redknapp-dorset-poole-5Hjd89m_2/",
+          "access": "Frozen extra_links reference verified"
+        }
+      ],
+      "inclusion_tier": "tier_1b_five_county_context_2025_2026",
+      "sensitivity_cohort_eligibility": "context_only_no_core_tag",
+      "corridor_relevance": "Poole Harbour Sandbanks peninsula (8.72 km road (14.9 min) / 4.35 km geodesic from Poole); demonstrates high-profile empty-home targeting in Poole."
+    },
+    {
+      "id": "EXP-HAM-02",
+      "county": "Hampshire",
+      "town": "Aldershot",
+      "geocoded_lookup_key": "Hampshire::Aldershot",
+      "lat": 51.24942,
+      "lon": -0.76301,
+      "straight_line_km_from_poole": 103.95,
+      "road_distance_km_from_poole": 124.17,
+      "drive_minutes_from_poole": 98.7,
+      "arterial_corridors": [
+        "M3",
+        "A31",
+        "M27"
+      ],
+      "start": "2026-11-18",
+      "end": "2026-11-18",
+      "window": 0,
+      "time": "17:00 to 19:30",
+      "site": "Home",
+      "event": "Series",
+      "tags": [],
+      "entry": "Unreported",
+      "detail": "Two early-evening residential burglaries in Aldershot on 18 Nov 2026 (17:00–19:15 gold/jewellery ref 44260566023; 18:00–19:30 cash/jewellery ref 44260566172), investigated by Hampshire Police as linked to three further M3-corridor burglaries on 30 Nov 2026 (EXP-HAM-03).",
+      "ref": "44260566023 / 44260566172",
+      "outcome": "Active Hampshire Police Dec 2026 witness appeal investigating 5-incident linkage.",
+      "level": "Police",
+      "kind": "Series",
+      "date_basis": "Incident window",
+      "features": {},
+      "traits": [
+        "jewellery",
+        "cash"
+      ],
+      "omit": [
+        "Pooled or context record"
+      ],
+      "sources": [
+        {
+          "name": "Hampshire and Isle of Wight Constabulary",
+          "pub": "2026-12-04",
+          "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/december/witness-appeal-following-recent-burglary-reports-in-basingstoke-hart-and-rushmoor/",
+          "access": "Search summary verified (HTTP 403 direct)"
+        },
+        {
+          "name": "Hampshire Alert",
+          "pub": "2026-12-04",
+          "url": "https://www.hampshirealert.co.uk/Alerts/A/535704/Witness-appeal-following-recent-burglary-reports-in-Basingstoke-Hart-and-Rushmoor",
+          "access": "Search summary verified"
+        }
+      ],
+      "inclusion_tier": "tier_1b_five_county_context_2025_2026",
+      "sensitivity_cohort_eligibility": "context_only_no_core_tag",
+      "corridor_relevance": "M3 J4 / A31 corridor (124.17 km road (98.7 min) / 103.95 km geodesic from Poole); November dusk-window (17:00–19:30) residential gold/jewellery spree."
+    },
+    {
+      "id": "EXP-HAM-03",
+      "county": "Hampshire",
+      "town": "Basingstoke",
+      "geocoded_lookup_key": "Hampshire::Basingstoke",
+      "lat": 51.26283,
+      "lon": -1.0862,
+      "straight_line_km_from_poole": 87.35,
+      "road_distance_km_from_poole": 102.49,
+      "drive_minutes_from_poole": 78.9,
+      "arterial_corridors": [
+        "M3",
+        "A303",
+        "M27",
+        "A31"
+      ],
+      "start": "2026-11-30",
+      "end": "2026-11-30",
+      "window": 0,
+      "time": "16:00 to 21:00",
+      "site": "Home",
+      "event": "Series",
+      "tags": [],
+      "entry": "Unreported",
+      "detail": "Three same-evening residential burglaries spanning Basingstoke (~19:00, ref 44260587486), Hook (16:00–20:00, ref 44260586372), and Farnborough (~21:00, ref 44260586437) along the M3 J4–J6 corridor stealing jewellery and cash; investigated as linked to 18 Nov Aldershot pair (EXP-HAM-02).",
+      "ref": "44260587486 / 44260586372 / 44260586437",
+      "outcome": "Active Hampshire Police Dec 2026 witness appeal investigating 5-incident linkage.",
+      "level": "Police",
+      "kind": "Series",
+      "date_basis": "Incident window",
+      "features": {},
+      "traits": [
+        "jewellery",
+        "cash"
+      ],
+      "omit": [
+        "Pooled or context record"
+      ],
+      "sources": [
+        {
+          "name": "Hampshire and Isle of Wight Constabulary",
+          "pub": "2026-12-04",
+          "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/december/witness-appeal-following-recent-burglary-reports-in-basingstoke-hart-and-rushmoor/",
+          "access": "Search summary verified (HTTP 403 direct)"
+        },
+        {
+          "name": "Hampshire Alert",
+          "pub": "2026-12-04",
+          "url": "https://www.hampshirealert.co.uk/Alerts/A/535704/Witness-appeal-following-recent-burglary-reports-in-Basingstoke-Hart-and-Rushmoor",
+          "access": "Search summary verified"
+        }
+      ],
+      "inclusion_tier": "tier_1b_five_county_context_2025_2026",
+      "sensitivity_cohort_eligibility": "context_only_no_core_tag",
+      "corridor_relevance": "Directly on M3 J4–J6 corridor (102.49 km road (78.9 min) / 87.35 km geodesic from Poole); active late-Nov 2026 multi-town post-dusk (16:00–21:00) travelling burglary series along M3."
+    },
+    {
+      "id": "EXP-HAM-04",
+      "county": "Hampshire",
+      "town": "Horndean",
+      "geocoded_lookup_key": "Hampshire::Horndean",
+      "lat": 50.92245,
+      "lon": -1.00224,
+      "straight_line_km_from_poole": 72.62,
+      "road_distance_km_from_poole": 101.21,
+      "drive_minutes_from_poole": 80.6,
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ],
+      "start": "2026-06-12",
+      "end": "2026-06-12",
+      "window": 0,
+      "time": "Daytime/unspecified",
+      "site": "Home",
+      "event": "Burglary",
+      "tags": [],
+      "entry": "Intruder disturbed by homeowner and fled on bicycle.",
+      "detail": "Residential burglary in Horndean stealing cash and jewellery (rings, necklaces, earrings).",
+      "ref": "",
+      "outcome": "Hampshire Alert CCTV/image appeal.",
+      "level": "Index",
+      "kind": "Context",
+      "date_basis": "Incident window",
+      "features": {},
+      "traits": [
+        "jewellery",
+        "cash"
+      ],
+      "omit": [
+        "Pooled or context record",
+        "Limited source"
+      ],
+      "sources": [
+        {
+          "name": "Hampshire Alert",
+          "pub": "2026-06-18",
+          "url": "https://www.hampshirealert.co.uk/Alerts/A/458081/Police-investigate-Waterlooville-burglaries-and-release-image-of-man",
+          "access": "Search summary verified"
+        }
+      ],
+      "inclusion_tier": "tier_1b_five_county_context_2025_2026",
+      "sensitivity_cohort_eligibility": "context_only_no_core_tag",
+      "corridor_relevance": "M27 / A3(M) corridor (101.21 km road (80.6 min) / 72.62 km geodesic from Poole); local opportunistic pedal-cycle suspect profile."
+    },
+    {
+      "id": "EXP-SOM-01",
+      "county": "Somerset",
+      "town": "Bridgwater, Yeovil, Somerton and Glastonbury",
+      "geocoded_lookup_key": "Somerset::Bridgwater, Yeovil, Somerton and Glastonbury",
+      "lat": 51.06783,
+      "lon": -2.77127,
+      "straight_line_km_from_poole": 67.67,
+      "road_distance_km_from_poole": 94.44,
+      "drive_minutes_from_poole": 86.1,
+      "arterial_corridors": [
+        "A303",
+        "A35",
+        "A350",
+        "M5"
+      ],
+      "start": "2026-01-01",
+      "end": "2026-02-28",
+      "window": 58,
+      "time": "Early 2026 series",
+      "site": "Home",
+      "event": "Series",
+      "tags": [],
+      "entry": "Series of over a dozen high-value residential burglaries targeting cash and jewellery.",
+      "detail": "Avon & Somerset Police charged six men (residents of South Gloucestershire, Bristol, Essex, and no fixed address; unnamed here pending verified Crown Court conviction) in late Feb / Mar 2026 with conspiracy to commit dwelling burglary across Avon & Somerset and Devon & Cornwall policing areas. Directly contextualizes SOM-01 gold/safe warning.",
+      "ref": "",
+      "outcome": "Six men charged and sent to Bristol Crown Court (hearings from April 2026; conviction outcome unverified as of Dec 2026 — sub judice).",
+      "level": "Police",
+      "kind": "Series",
+      "date_basis": "Series bounds",
+      "features": {},
+      "traits": [
+        "jewellery",
+        "cash"
+      ],
+      "omit": [
+        "Pooled or context record",
+        "Wide or uncertain date"
+      ],
+      "sources": [
+        {
+          "name": "Avon and Somerset Police",
+          "pub": "2026-03-02",
+          "url": "https://www.avonandsomerset.police.uk/news/2026/03/five-men-charged-with-dwelling-burglary-offence/",
+          "access": "Search summary verified"
+        },
+        {
+          "name": "Avon and Somerset Police",
+          "pub": "2026-03-10",
+          "url": "https://www.avonandsomerset.police.uk/news/2026/03/sixth-man-charged-over-burglaries/",
+          "access": "Search summary verified"
+        }
+      ],
+      "inclusion_tier": "tier_1b_five_county_context_2025_2026",
+      "sensitivity_cohort_eligibility": "context_only_series_sub_judice",
+      "corridor_relevance": "M5 / A303 corridor; demonstrates cross-force (Bristol/Essex -> Somerset & Devon/Cornwall) high-value residential burglary conspiracy in early 2026."
+    },
+    {
+      "id": "EXP-COR-01",
+      "county": "Cornwall",
+      "town": "Callington",
+      "geocoded_lookup_key": "Cornwall::Callington",
+      "lat": 50.50257,
+      "lon": -4.31336,
+      "straight_line_km_from_poole": 166.12,
+      "road_distance_km_from_poole": 215.14,
+      "drive_minutes_from_poole": 170.4,
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ],
+      "start": "2026-09-19",
+      "end": "2026-09-25",
+      "window": 6,
+      "time": "Multi-day spree while homes unoccupied",
+      "site": "Home",
+      "event": "Series",
+      "tags": [
+        "medal"
+      ],
+      "entry": "Significant property damage caused to some premises while unoccupied.",
+      "detail": "Six residential burglaries across Callington (4) and nearby St Ann's Chapel (2), East Cornwall, starting Saturday 19 Sep 2026; cash, jewellery, and war medals (in one home) stolen. Official Devon & Cornwall Police appeal (ref 50260251873). Previously excluded from 5-county baseline solely because Cornwall lies outside the 5 counties.",
+      "ref": "50260251873",
+      "outcome": "Open Devon & Cornwall Police appeal; no arrests reported as of 24 Dec 2026.",
+      "level": "Police",
+      "kind": "Series",
+      "date_basis": "Appeal range from 19 Sep",
+      "features": {
+        "medal": "Reported stolen"
+      },
+      "traits": [
+        "medal / taken",
+        "jewellery",
+        "cash"
+      ],
+      "omit": [
+        "Pooled or context record",
+        "Outside 5-county baseline"
+      ],
+      "sources": [
+        {
+          "name": "Devon & Cornwall Police",
+          "pub": "2026-09-25",
+          "url": "https://news.devon-cornwall.police.uk/news-article/fe8f47d3-58c2-f111-9da0-6045bdd24049",
+          "access": "Page reviewed"
+        }
+      ],
+      "inclusion_tier": "tier_2_bordering_county_expansion",
+      "sensitivity_cohort_eligibility": "eligible_bordering_county_sensitivity",
+      "corridor_relevance": "East Cornwall A38/A390 (~22 km NW of Plymouth, 215.14 km road (170.4 min) / 166.12 km geodesic from Poole); open autumn 2026 unoccupied-home war-medal burglary cluster."
+    },
+    {
+      "id": "EXP-OXF-01",
+      "county": "Oxfordshire",
+      "town": "Broadwell",
+      "geocoded_lookup_key": "Oxfordshire::Broadwell",
+      "lat": 51.73463,
+      "lon": -1.63585,
+      "straight_line_km_from_poole": 115.75,
+      "road_distance_km_from_poole": 177.95,
+      "drive_minutes_from_poole": 138.7,
+      "arterial_corridors": [
+        "M4",
+        "A338"
+      ],
+      "start": "2025-11-11",
+      "end": "2025-11-11",
+      "window": 0,
+      "time": "11:30 to 16:00",
+      "site": "Home",
+      "event": "Burglary",
+      "tags": [
+        "medal"
+      ],
+      "entry": "Rear window smashed while veteran was away at Remembrance Day commemorations.",
+      "detail": "Military veteran's home in Broadwell (near Carterton, West Oxfordshire) burgled on Remembrance Day; offenders smashed a rear window and stole WWI family medals (1914–15 Star, British War Medal, Victory Medal) PLUS the veteran's own modern British service medals (GSM Northern Ireland, Afghanistan, Iraq with Bar, Kosovo, ACSM, Jubilee medals, and LSGC).",
+      "ref": "",
+      "outcome": "Thames Valley Police (Oxfordshire Priority Crime Team) appeal; no arrest reported.",
+      "level": "Media",
+      "kind": "Individual",
+      "date_basis": "Incident window",
+      "features": {
+        "medal": "Reported stolen"
+      },
+      "traits": [
+        "medal / taken",
+        "window damage"
+      ],
+      "omit": [
+        "Outside 5-county baseline"
+      ],
+      "sources": [
+        {
+          "name": "Oxford Mail",
+          "pub": "2025-11-13",
+          "url": "https://www.oxfordmail.co.uk/news/25619345.medals-stolen-remembrance-day-veteran-pays-respects/",
+          "access": "Page reviewed"
+        }
+      ],
+      "inclusion_tier": "tier_2_bordering_county_expansion",
+      "sensitivity_cohort_eligibility": "eligible_bordering_county_sensitivity",
+      "corridor_relevance": "M4 J15 / A419 / A40 corridor north of Swindon (177.95 km road (138.7 min) / 115.75 km geodesic from Poole); closest bordering-county descriptive analogue to DOR-15 on modern Afghanistan/Iraq military medals + smashed rear window + predictable calendar absence (Remembrance Day vs Christmas travel)."
+    },
+    {
+      "id": "EXP-WSX-01",
+      "county": "West Sussex",
+      "town": "East Grinstead",
+      "geocoded_lookup_key": "West Sussex::East Grinstead",
+      "lat": 51.12856,
+      "lon": -0.0143,
+      "straight_line_km_from_poole": 145.41,
+      "road_distance_km_from_poole": 200.23,
+      "drive_minutes_from_poole": 149.8,
+      "arterial_corridors": [
+        "M27",
+        "M3"
+      ],
+      "start": "2025-04-24",
+      "end": "2025-04-24",
+      "window": 0,
+      "time": "Around 02:00",
+      "site": "Home",
+      "event": "Aggravated burglary",
+      "tags": [
+        "medal",
+        "watch"
+      ],
+      "entry": "Five men forced entry at 02:00 and threatened occupants inside.",
+      "detail": "Aggravated residential burglary in East Grinstead; five offenders stole tens of thousands of pounds in watches, jewellery, a coin collection, and First World War medals. Sussex Police arrested a 27-year-old man from Enfield (North London) while hunting remaining suspects.",
+      "ref": "Sussex serial 104 of 24/04",
+      "outcome": "One arrest (Enfield suspect); remaining suspects sought.",
+      "level": "Media",
+      "kind": "Individual",
+      "date_basis": "Incident window",
+      "features": {
+        "medal": "Reported stolen",
+        "watch": "Reported stolen"
+      },
+      "traits": [
+        "medal / taken",
+        "watch / taken",
+        "jewellery",
+        "forced entry"
+      ],
+      "omit": [
+        "Outside 5-county baseline"
+      ],
+      "sources": [
+        {
+          "name": "Sussex Express",
+          "pub": "2025-04-26",
+          "url": "https://www.sussexexpress.co.uk/news/crime/watches-jewellery-and-first-world-war-medals-stolen-in-aggravated-burglary-in-east-grinstead-5103665",
+          "access": "Search summary verified (HTTP 403 direct)"
+        }
+      ],
+      "inclusion_tier": "tier_2_bordering_county_expansion",
+      "sensitivity_cohort_eligibility": "eligible_bordering_county_sensitivity",
+      "corridor_relevance": "M25/M23/A22 corridor bordering Hampshire/Surrey (200.23 km road (149.8 min) / 145.41 km geodesic from Poole); illustrates London-based travelling multi-offender team taking watches + WWI medals together."
+    },
+    {
+      "id": "EXP-SUR-01",
+      "county": "Surrey",
+      "town": "Esher",
+      "geocoded_lookup_key": "Surrey::Esher",
+      "lat": 51.36939,
+      "lon": -0.36541,
+      "straight_line_km_from_poole": 134.39,
+      "road_distance_km_from_poole": 162.15,
+      "drive_minutes_from_poole": 119.9,
+      "arterial_corridors": [
+        "M3",
+        "M27",
+        "A31"
+      ],
+      "start": "2024-11-03",
+      "end": "2024-12-11",
+      "window": 38,
+      "time": "Dusk / darkness (Nov–Dec series)",
+      "site": "Home",
+      "event": "Series",
+      "tags": [
+        "watch",
+        "grinder"
+      ],
+      "entry": "Upper-floor forced entry scaling to 1st/2nd floor windows to bypass ground-floor alarms; broken angle grinder blade left at Esher scene yielded DNA.",
+      "detail": "Eleven+ targeted residential burglaries across affluent Surrey commuter towns (Esher, Epsom) and West London stealing >£80,000 in watches, jewellery, and designer goods. Dropped mobile phone held pinned residential maps; arrests at Heathrow (5 Dec 2024) and West London getaway car (11 Dec 2024). Four defendants sentenced at Guildford Crown Court (2025) to 17 years 6 months combined.",
+      "ref": "",
+      "outcome": "Documented pre-Dec 2026 custodial sentences (Guildford Crown Court, 2025, 17y 6m combined across 4 defendants; subject to PNC verification).",
+      "level": "Media",
+      "kind": "Series",
+      "date_basis": "Incident window",
+      "features": {
+        "watch": "Combined inventory",
+        "grinder": "Reported use during entry"
+      },
+      "traits": [
+        "watch / combined inventory",
+        "grinder / reported use during entry",
+        "jewellery",
+        "forced entry"
+      ],
+      "omit": [
+        "Pooled or context record",
+        "Outside 5-county baseline"
+      ],
+      "sources": [
+        {
+          "name": "The Independent",
+          "pub": "2025-09-22",
+          "url": "https://www.independent.co.uk/news/uk/crime/surrey-burglary-tourists-london-chile-b2831383.html",
+          "access": "Page reviewed"
+        }
+      ],
+      "inclusion_tier": "tier_2_bordering_county_expansion",
+      "sensitivity_cohort_eligibility": "eligible_bordering_county_sensitivity",
+      "corridor_relevance": "Directly on A3 / M3 / M25 corridor (162.15 km road (119.9 min) / 134.39 km geodesic from Poole); verified UK court precedent combining Nov–Dec seasonality, affluent commuter-belt homes, luxury watches, AND cordless angle grinder brought to a residential burglary.",
+      "court_conviction_citation": {
+        "court": "Guildford Crown Court",
+        "sentencing_reported": "2025-09",
+        "sentence_imposed": "17 years 6 months combined (6y9m, 5y3m, 2y9m, 2y9m)",
+        "official_court_report_ref": "The Independent 22 Sep 2025 (defendant details anonymized for open release; see primary court report URL)"
+      }
+    }
+  ],
+  "ocg_convictions": [
+    {
+      "case_id": "OCG-01",
+      "label": "Surrey & West London 'Burglary Tourists' Angle-Grinder Watch OCG",
+      "court": "Guildford Crown Court",
+      "sentencing_year_date": "2025 (offences 3 Nov – 11 Dec 2024)",
+      "convicted_count": 4,
+      "combined_sentence": "17 years 6 months (6y9m, 5y3m, 2y9m, 2y9m)",
+      "corridors_counties": [
+        "Surrey (Esher, Epsom)",
+        "West London (Hillingdon)",
+        "A3 / M3 / M25 / Heathrow"
+      ],
+      "premises_target": "Affluent detached residential homes in commuter belt",
+      "mo_patterns": {
+        "timing": "Pre-Christmas Nov–Dec dark evenings (3 Nov – 11 Dec)",
+        "target_selection": "Pre-pinned target addresses on mobile phone mapping screenshots; affluent enclaves",
+        "entry_tools": "Scaling to 1st/2nd-floor windows to defeat ground-floor PIR alarms; cordless angle grinder (broken blade yielded DNA at Esher scene)",
+        "vehicles_logistics": "Hire/getaway car (red Hyundai intercepted on Fulham Palace Road); international flight rotation via Heathrow Airport",
+        "stolen_property": "Luxury watches, jewellery, designer clothing (>£80,000 across 11+ raids)",
+        "fencing_disposal": "Rapid international flight exfiltration / London handlers"
+      },
+      "carns_analytical_relevance": "Empirical UK court precedent showing organised residential crews targeting affluent southern-England homes in November–December can carry cordless angle grinders alongside watch/jewellery targeting.",
+      "source_url": "https://www.independent.co.uk/news/uk/crime/surrey-burglary-tourists-london-chile-b2831383.html"
+    },
+    {
+      "case_id": "OCG-02",
+      "label": "Swindon-Based Instagram-Targeted Watch Burglary & Kidnap OCG (DEV-01 / HAM-04)",
+      "court": "Exeter Crown Court",
+      "sentencing_year_date": "2026-07-14 (offences Jan 2026)",
+      "convicted_count": 6,
+      "combined_sentence": "49 years combined (up to 11y 10m individual)",
+      "corridors_counties": [
+        "Wiltshire (Swindon base)",
+        "Hampshire (Southampton)",
+        "Devon (Torquay)",
+        "M4 / A350 / A303 / M5"
+      ],
+      "premises_target": "Targeted residential properties across Southern & South West England",
+      "mo_patterns": {
+        "timing": "Coordinated overnight/planned strikes across multi-county distances (225+ km Swindon->Torquay)",
+        "target_selection": "Open-source social media reconnaissance (identifying luxury watch owners on Instagram)",
+        "entry_tools": "Coordinated group home intrusion / confrontation",
+        "vehicles_logistics": "Cross-county road travel from Swindon M4 hub into Hampshire & Devon",
+        "stolen_property": "Luxury watches demanded/targeted",
+        "fencing_disposal": "Organised handling network"
+      },
+      "carns_analytical_relevance": "Demonstrates 150–250 km cross-county travel from M4 corridor into South Coast / Devon using public social-media OSINT to select watch-owning residential targets. Documented July 2026 custodial sentences for all 6 defendants (subject to PNC verification).",
+      "source_url": "https://news.devon-cornwall.police.uk/news-article/65ffe397-3980-f111-9d99-6045bdd24049"
+    },
+    {
+      "case_id": "OCG-03",
+      "label": "Southampton–Exeter Absent-Homeowner Medal & Watch Serial Burglar (HAM-01)",
+      "court": "Southampton Crown Court",
+      "sentencing_year_date": "2026-08-21 (offences Jan–Jun 2026)",
+      "convicted_count": 1,
+      "combined_sentence": "4 years 2 months (4 dwelling burglaries + 2 TIC + 2 fraud)",
+      "corridors_counties": [
+        "Hampshire (Southampton)",
+        "Devon (Exeter)",
+        "A31 / A35 / A303 corridor"
+      ],
+      "premises_target": "Residential properties while residents were away",
+      "mo_patterns": {
+        "timing": "Targeted during confirmed occupant absences",
+        "target_selection": "Absent homeowners across two counties (>170 km separation)",
+        "entry_tools": "Smashed windows to gain entry",
+        "vehicles_logistics": "Inter-city travel spanning Southampton and Exeter",
+        "stolen_property": "Military medals, watches, heirloom jewellery, handbags, credit cards (>£24k in single home)",
+        "fencing_disposal": "Credit card fraud + general valuables disposal"
+      },
+      "carns_analytical_relevance": "Closest 2026 five-county descriptive MO parallel to DOR-15 (absent homeowner + smashed window + military medals + watches); documented Aug 2026 custodial sentence (subject to PNC verification).",
+      "source_url": "https://www.dailyecho.co.uk/news/26484845.harry-potter-thief-jailed-years-stealing-dobby-statue/"
+    },
+    {
+      "case_id": "OCG-04",
+      "label": "Plymouth & East Cornwall Bleach Anti-Forensic Medal/Omega Serial Burglar (DEV-H08 / DEV-H09)",
+      "court": "Plymouth Crown Court",
+      "sentencing_year_date": "2026-05-14 (offences incl. Nov 2025)",
+      "convicted_count": 1,
+      "combined_sentence": "7 years 6 months (8 burglaries + 7 TIC)",
+      "corridors_counties": [
+        "Devon (Plymouth/Plymstock)",
+        "Cornwall (Saltash / East Cornwall)",
+        "A38 corridor"
+      ],
+      "premises_target": "Residential homes, predominantly elderly victims",
+      "mo_patterns": {
+        "timing": "Daytime windows when occupants briefly departed (e.g. 11:00–14:00)",
+        "target_selection": "Elderly / sentimental jewellery households across Devon–Cornwall border",
+        "entry_tools": "Smashed doors and windows; sprayed bleach/cleaning products inside scenes to hinder forensics",
+        "vehicles_logistics": "White van identified via neighbourhood CCTV",
+        "stolen_property": "Naval long service medal, football medals, gold Omega watch, gold jewellery, cash",
+        "fencing_disposal": "Partial police recovery across series"
+      },
+      "carns_analytical_relevance": "Resolves Group PY linkage and documents May 2026 7y 6m custodial sentence (subject to PNC verification); highlights white-van logistics and forensic countermeasures.",
+      "source_url": "https://news.devon-cornwall.police.uk/news-article/19c531e7-864f-f111-9d96-6045bdd24049"
+    },
+    {
+      "case_id": "OCG-05",
+      "label": "Southampton-Based 25-County £600k Smash-and-Grab Commercial Burglary OCG",
+      "court": "Winchester Crown Court",
+      "sentencing_year_date": "2025-11 (offences Apr 2022 – Sep 2023)",
+      "convicted_count": 6,
+      "combined_sentence": "28 years combined",
+      "corridors_counties": [
+        "Hampshire (Southampton/Eastleigh base)",
+        "Somerset (Yeovil)",
+        "Berkshire",
+        "Sussex",
+        "25 counties total",
+        "M27 / M3 / A303 / A31 / M4"
+      ],
+      "premises_target": "Commercial stores, Co-ops, ATMs, high-value retail (e.g., £60k Yeovil raid)",
+      "mo_patterns": {
+        "timing": "Rapid overnight raids",
+        "target_selection": "Convenience stores & cash/high-liquidity stock across 25 counties",
+        "entry_tools": "Rapid forced smash-and-grab entry",
+        "vehicles_logistics": "Stolen, hired, and borrowed vehicles fitted with cloned number plates operating from Southampton/Eastleigh hub",
+        "stolen_property": "Cash (£450k+) and high-value retail stock (£600k+ loss/damage)",
+        "fencing_disposal": "Regional resale & cash dispersal"
+      },
+      "carns_analytical_relevance": "Documents Southampton/Eastleigh M27 hub capability for high-mileage multi-county overnight raids using cloned-plate vehicles across Dorset's immediate road network.",
+      "source_url": "https://www.hampshire.police.uk/news/hampshire/news/news/2025/november/wild-and-feral-gang-jailed-for-600k-burglary-conspiracy-spanning-25-counties-in-england-and-wales/"
+    },
+    {
+      "case_id": "OCG-06",
+      "label": "Hampshire–Dorset–Wiltshire £2m Overnight Driveway Vehicle OCG",
+      "court": "Southampton Crown Court",
+      "sentencing_year_date": "2025-10 (offences Feb – Oct 2023)",
+      "convicted_count": 12,
+      "combined_sentence": "Multi-year custodial terms (key principals 51–64 months)",
+      "corridors_counties": [
+        "Hampshire",
+        "Dorset",
+        "Wiltshire",
+        "A31 / M27 / A338 / A350"
+      ],
+      "premises_target": "Residential driveways across tri-county rural & suburban corridor",
+      "mo_patterns": {
+        "timing": "Overnight while residents slept",
+        "target_selection": "107 high-value motor vehicles (>£2m) across Dorset, Hampshire, and Wiltshire",
+        "entry_tools": "Keyless / overnight theft equipment",
+        "vehicles_logistics": "Cross-border tri-county teams",
+        "stolen_property": "High-end vehicles",
+        "fencing_disposal": "Dedicated illicit 'chop shop' stripping and parts resale"
+      },
+      "carns_analytical_relevance": "Establishes the exact Dorset–Hampshire–Wiltshire A31/M27/A338 operational triangle used by organised cross-border night crews.",
+      "source_url": "https://www.hampshire.police.uk/news/hampshire/news/news/2025/october-2025/organised-crime-gang-sentenced-for-stealing-more-than-2million-worth-of-vehicles/"
+    },
+    {
+      "case_id": "OCG-07",
+      "label": "New Forest / Christchurch (Bransgore) Cross-Border Burglary & Theft Series",
+      "court": "Southampton Crown Court",
+      "sentencing_year_date": "2026-11 (offences Feb 2024 – Jan 2025)",
+      "convicted_count": 3,
+      "combined_sentence": "17 years custodial across twin principals (9y, 8y) + 1 suspended",
+      "corridors_counties": [
+        "Dorset (Christchurch/Bransgore border)",
+        "Hampshire (New Forest)",
+        "A31 / A35 / A338"
+      ],
+      "premises_target": "Businesses, properties, and high-value plant/vehicles",
+      "mo_patterns": {
+        "timing": "Coordinated cross-border strikes over 11 months",
+        "target_selection": "High-value vehicles, motorcycles, excavators, and commercial premises (>£218,000)",
+        "entry_tools": "Forced entry & plant/vehicle theft",
+        "vehicles_logistics": "Operated directly astride the Dorset–Hampshire A31/A35 border",
+        "stolen_property": "Vehicles, plant machinery, property (>£218k)",
+        "fencing_disposal": "Regional resale"
+      },
+      "carns_analytical_relevance": "Local BCP/New Forest border OCG sentenced Nov 2026 (subject to PNC verification); documents cross-border Dorset–Hampshire burglary activity along A31/A35.",
+      "source_url": "https://www.neighbourhoodalert.co.uk/Alerts/A/530310/Two-men-jailed-for-theft-and-burglary-series-in-the-New-Forest-and-beyond"
+    },
+    {
+      "case_id": "OCG-08",
+      "label": "South Wales -> Taunton £50k Aggravated Residential Jewellery Burglary OCG",
+      "court": "Newport Crown Court",
+      "sentencing_year_date": "2024-04",
+      "convicted_count": 5,
+      "combined_sentence": "45 years combined",
+      "corridors_counties": [
+        "South Wales",
+        "Somerset (Taunton)",
+        "M4 / M5 corridor"
+      ],
+      "premises_target": "High-value residential home in Taunton",
+      "mo_patterns": {
+        "timing": "Planned cross-border intrusion",
+        "target_selection": "Targeted residential gold/jewellery cache (~£50,000)",
+        "entry_tools": "Crowbars and weapons (machetes); occupants restrained",
+        "vehicles_logistics": "Long-distance M4/M5 cross-border travel (>130 km)",
+        "stolen_property": "High-value jewellery (~£50,000)",
+        "fencing_disposal": "Cross-regional disposal; disrupted via digital tracking"
+      },
+      "carns_analytical_relevance": "Illustrates M4/M5 long-range travelling burglary OCGs striking South West residential jewellery targets.",
+      "source_url": "https://www.south-wales.police.uk/news/south-wales/news/2024/april/criminal-gang-locked-up-for-a-total-of-45-years/"
+    },
+    {
+      "case_id": "OCG-09",
+      "label": "London & Home Counties £1m High-Value Gold/Heirloom Residential OCG",
+      "court": "Snaresbrook Crown Court",
+      "sentencing_year_date": "2025-07-11 (arrested Jul 2024)",
+      "convicted_count": 4,
+      "combined_sentence": "18 years 6 months combined (5y7m, 5y3m, 5y3m, 2y5m)",
+      "corridors_counties": [
+        "Greater London",
+        "Home Counties / M25 ring"
+      ],
+      "premises_target": "Residential properties targeted for gold & heirloom jewellery",
+      "mo_patterns": {
+        "timing": "Repeat targeted residential break-ins over ~1 year",
+        "target_selection": "Culturally significant high-purity gold & heirloom caches (South Asian households)",
+        "entry_tools": "Rapid dwelling forced entry",
+        "vehicles_logistics": "Mobile vehicle crew intercepted via police tactical stop with hundreds of stolen items aboard",
+        "stolen_property": ">£1m gold jewellery, wedding rings, solid gold heirlooms",
+        "fencing_disposal": "Bulk gold melting / specialist jewellery handlers"
+      },
+      "carns_analytical_relevance": "Benchmark for high-value residential gold/heirloom burglary OCGs operating out of London/M25; shows gold items move rapidly toward melting/handlers unless intercepted in transit.",
+      "source_url": "https://news.met.police.uk/news/successful-operation-disrupts-organised-crime-network-as-four-sentenced-to-17-years-499368"
+    },
+    {
+      "case_id": "OCG-10",
+      "label": "Hampshire–Dorset–Wiltshire–Somerset–Surrey–Sussex £418k Commercial Convoy OCG",
+      "court": "Southampton Crown Court",
+      "sentencing_year_date": "2023-06 / 2023-08 (offences Oct–Dec 2020)",
+      "convicted_count": 6,
+      "combined_sentence": "Multi-year custodial terms (up to 4.5 years each)",
+      "corridors_counties": [
+        "Hampshire",
+        "Dorset",
+        "Wiltshire",
+        "Avon & Somerset",
+        "Surrey",
+        "Sussex"
+      ],
+      "premises_target": "26 commercial premises (mobile phone, bicycle, retail stores)",
+      "mo_patterns": {
+        "timing": "Autumn–December burst (Oct–Dec)",
+        "target_selection": "High-resale consumer stock across six southern counties",
+        "entry_tools": "Heavy forced entry tools",
+        "vehicles_logistics": "Multi-car convoys using cloned number plates across A31/M27/A303/M3",
+        "stolen_property": "£418,000 stolen goods and property damage",
+        "fencing_disposal": "Organised wholesale fencing"
+      },
+      "carns_analytical_relevance": "Demonstrates recurring Oct–Dec seasonal convoy pattern spanning all study counties plus Surrey/Sussex.",
+      "source_url": "https://www.hampshire.police.uk/news/hampshire/news/news/2023/june/gang-convicted-of-burglary-conspiracy-worth-418000-across-hampshire-and-five-other-counties/"
+    }
+  ]
+}

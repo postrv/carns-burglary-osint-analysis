@@ -1,0 +1,205 @@
+[
+  {
+    "county": "Devon",
+    "town": "Torquay",
+    "start": "2026-01-14",
+    "end": "2026-01-14",
+    "time": "Around 01:00",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "Demand for watches seen online during a home intrusion. No watches obtained here. The occupant was kidnapped.",
+    "ref": "",
+    "outcome": "Police linked some participants to a Southampton burglary on 11 January. Sentences imposed on 14 July 2026.",
+    "source": "Devon & Cornwall Police",
+    "pub": "",
+    "url": "https://news.devon-cornwall.police.uk/news-article/65ffe397-3980-f111-9d99-6045bdd24049",
+    "level": "Police"
+  },
+  {
+    "county": "Somerset",
+    "town": "Bridgwater, Yeovil, Somerton and Glastonbury",
+    "start": "2026-02-01",
+    "end": "2026-02-05",
+    "time": "",
+    "site": "Home",
+    "event": "Series",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Forced entry",
+    "detail": "Police reported high-value gold, cash and safe thefts across a wider region. Dates bound the early February Somerset reports only. Exact incident dates and which premises lost safes were not stated.",
+    "ref": "5225345842",
+    "outcome": "Grouped in a police warning. No attribution to a common offender assumed.",
+    "source": "Avon and Somerset Police",
+    "pub": "2026-02-05",
+    "url": "https://www.avonandsomerset.police.uk/news/2026/02/warning-issued-following-high-value-gold-thefts/",
+    "level": "Police"
+  },
+  {
+    "county": "Devon",
+    "town": "Exeter and Kennford",
+    "start": "2026-05-01",
+    "end": "2026-08-31",
+    "time": "",
+    "site": "Business",
+    "event": "Series",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Forced entry in at least one case",
+    "detail": "Cash taken from safes and tills among a series at retailers, charities and clubs. Bounds indicate months only. Police did not specify which premises had safes.",
+    "ref": "",
+    "outcome": "Police linked the offences. Guilty pleas and sentencing in December 2026.",
+    "source": "Devon & Cornwall Police",
+    "pub": "2026-12-23",
+    "url": "https://news.devon-cornwall.police.uk/news-article/00a89146-e2fe-f111-9da7-6045bdd24049",
+    "level": "Police"
+  },
+  {
+    "county": "Somerset",
+    "town": "Walton-in-Gordano",
+    "start": "2026-05-10",
+    "end": "2026-05-25",
+    "time": "",
+    "site": "Other",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Unreported",
+    "detail": "Church safe broken into and silverware, including a fifteenth-century chalice, stolen. Dates follow the June release and reference. The release calls 25 May a Sunday, but it was a Monday.",
+    "ref": "5226143633",
+    "outcome": "",
+    "source": "Avon and Somerset Police",
+    "pub": "2026-06-03",
+    "url": "https://www.avonandsomerset.police.uk/news/2026/06/appeal-after-silverware-stolen-in-north-somerset-church-burglary/",
+    "level": "Police"
+  },
+  {
+    "county": "Somerset",
+    "town": "Clevedon",
+    "start": "2026-05-16",
+    "end": "2026-05-16",
+    "time": "Around 02:00 BST",
+    "site": "Business",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Unreported",
+    "detail": "A bar safe containing cash and staff tips was carried away on CCTV. Date inferred from Saturday in a 19 May report. Original unavailable. Indexed reproduction only.",
+    "ref": "",
+    "outcome": "",
+    "source": "BBC News (indexed reproduction)",
+    "pub": "2026-05-19",
+    "url": "https://www.bbc.co.uk/news/articles/cx21550qdv9o",
+    "level": "Index"
+  },
+  {
+    "county": "Devon",
+    "town": "Plymouth",
+    "start": "2026-05-19",
+    "end": "2026-05-19",
+    "time": "",
+    "site": "Business",
+    "event": "Series",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Access to staff areas",
+    "detail": "Two businesses reported attempts to access office safes. Nothing was taken. Year from dated release and police reference.",
+    "ref": "50260128588",
+    "outcome": "Police described a single suspect for both attempts.",
+    "source": "Devon & Cornwall Police",
+    "pub": "2026-06-05",
+    "url": "https://news.devon-cornwall.police.uk/news-article/1e31d373-ea60-f111-9d96-6045bdd24049",
+    "level": "Police"
+  },
+  {
+    "county": "Devon",
+    "town": "Dawlish",
+    "start": "2026-11-05",
+    "end": "2026-11-05",
+    "time": "Around 23:15",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "A silver Swarovski watch was taken with a jewellery box, gold chain, diamond ring and brooch. Intruder disturbed.",
+    "ref": "50260298918",
+    "outcome": "",
+    "source": "Devon & Cornwall Police",
+    "pub": "2026-11-10",
+    "url": "https://news.devon-cornwall.police.uk/news-article/18fc81a1-f6dc-f111-9da2-6045bdd24049",
+    "level": "Police"
+  },
+  {
+    "county": "Devon",
+    "town": "Plymouth",
+    "start": "2026-02-03",
+    "end": "2026-02-03",
+    "time": "Around 22:00",
+    "site": "Business",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "Watches and jewellery reportedly taken from an auction house. Secondary, AI-assisted account of 5 February press coverage. Original article unverified.",
+    "ref": "50260029265",
+    "outcome": "Some suspected stolen property reportedly recovered. No item-level confirmation.",
+    "source": "Burglaries.uk (secondary)",
+    "pub": "2026-06-30",
+    "url": "https://burglaries.uk/2026/06/30/burglary-at-an-auction-house-in-plymouth/",
+    "level": "Media"
+  },
+  {
+    "county": "Devon",
+    "town": "Uffculme",
+    "start": "2026-11-14",
+    "end": "2026-11-16",
+    "time": "14:00 to 10:30 two days later",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "Owners reported losses including watches, jewellery and heirlooms. The police confirmed the burglary window. No watch model stated.",
+    "ref": "50260308157",
+    "outcome": "",
+    "source": "Crediton Courier",
+    "pub": "2026-11-23",
+    "url": "https://www.creditoncourier.co.uk/news/999/mid-devon-couples-home-burgled-ps110000-stolen-974491",
+    "level": "Media"
+  },
+  {
+    "county": "Somerset",
+    "town": "Langford Budville",
+    "start": "2026-11-26",
+    "end": "2026-11-27",
+    "time": "22:30 to 06:30",
+    "site": "Business",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Forced entry",
+    "detail": "Jewellery workshop safe taken and found empty nearby. Stock including gems reported stolen.",
+    "ref": "5226380673",
+    "outcome": "Police reported no link to other incidents on 2 December. Local reporting on 19 December confirmed recovery of a large amount of jewellery.",
+    "source": "ITV West Country",
+    "pub": "2026-12-02",
+    "url": "https://www.itv.com/news/westcountry/2026-12-02/somerset-jeweller-left-to-rebuild-livelihood-after-robbery",
+    "level": "Media",
+    "url2": "https://www.aroundwellington.co.uk/delight-as-stolen-jewellery-is-recovered/",
+    "pub2": "2026-12-19",
+    "source2": "Around Wellington"
+  }
+]

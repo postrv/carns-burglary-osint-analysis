@@ -1,0 +1,256 @@
+[
+  {
+    "county": "Wiltshire",
+    "town": "Calne",
+    "start": "2022-02-09",
+    "end": "2022-02-09",
+    "time": "About 14:15",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Distraction burglary",
+    "detail": "A safe containing a large amount of cash was taken. Date from the next day’s police appeal.",
+    "ref": "54220014367",
+    "outcome": "Two arrests reported by police on 1 April 2022.",
+    "source": "Wiltshire Police",
+    "pub": "2022-02-10",
+    "url": "https://www.wiltshire.police.uk/news/wiltshire/news/2022/february-2022/distraction-burglary-in-calne---appeal-for-witnesses/",
+    "level": "Police"
+  },
+  {
+    "county": "Wiltshire",
+    "town": "Chippenham",
+    "start": "2022-05-25",
+    "end": "2022-05-25",
+    "time": "",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch",
+      "safe"
+    ],
+    "entry": "Forced door",
+    "detail": "A stolen safe held watches of financial and sentimental value. Police put the overall loss above £100,000. Date from the police account of the previous year.",
+    "ref": "54220054860",
+    "outcome": "Two people jailed. Stolen items still missing at publication.",
+    "source": "Wiltshire Police",
+    "pub": "2023-05-25",
+    "url": "https://www.wiltshire.police.uk/news/wiltshire/news/2023/may-2023/two-men-jailed-and-a-third-wanted-following-chippenham-burglary/",
+    "level": "Police"
+  },
+  {
+    "county": "Wiltshire",
+    "town": "Purton",
+    "start": "2022-07-29",
+    "end": "2022-07-29",
+    "time": "Around midday",
+    "site": "Unclear",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Unreported",
+    "detail": "A safe containing jewellery valued at £15,000–£20,000 was stolen. Year from the appeal date and police reference.",
+    "ref": "54220079797",
+    "outcome": "",
+    "source": "Swindon Link",
+    "pub": "2022-08-30",
+    "url": "https://swindonlink.com/news/purton-burglary/",
+    "level": "Media"
+  },
+  {
+    "county": "Wiltshire",
+    "town": "Swindon",
+    "start": "2022-11-20",
+    "end": "2022-11-20",
+    "time": "Police called shortly after 17:45",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Glass heard breaking",
+    "detail": "Police confirmed jewellery was stolen. Watches were found alongside cash and jewellery in a vehicle later stopped in London. The source does not confirm the watches came from this house. Date from the next day’s appeal.",
+    "ref": "54220122618",
+    "outcome": "Two arrests and property seized.",
+    "source": "Wiltshire Police",
+    "pub": "2022-11-21",
+    "url": "https://www.wiltshire.police.uk/news/wiltshire/news/2022/november-2022/two-arrested-following-high-value-burglary-in-swindon/",
+    "level": "Police",
+    "roles": {
+      "watch": "Seized, origin unconfirmed"
+    }
+  },
+  {
+    "county": "Wiltshire",
+    "town": "Trowbridge",
+    "start": "2023-03-20",
+    "end": "2023-03-20",
+    "time": "",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Window entry",
+    "detail": "Watches and silver bangles were taken. The police report distinguishes this theft from a January burglary involving family jewellery.",
+    "ref": "",
+    "outcome": "Guilty pleas to two burglaries.",
+    "source": "Wiltshire Police",
+    "pub": "2024-01-19",
+    "url": "https://www.wiltshire.police.uk/news/wiltshire/news/2024/january-2024/man-pleads-guilty-to-trowbridge-burglaries/",
+    "level": "Police"
+  },
+  {
+    "county": "Wiltshire",
+    "town": "Boscombe (near Amesbury)",
+    "start": "2023-07-21",
+    "end": "2023-07-22",
+    "time": "22:30–12:00 next day",
+    "site": "Business",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Unreported",
+    "detail": "A safe, jukebox and door locks were damaged at a social club. No theft of the safe or its contents was confirmed. Year from the report and police reference.",
+    "ref": "54230077189",
+    "outcome": "",
+    "source": "Greatest Hits Radio Salisbury",
+    "pub": "2023-07-31",
+    "url": "https://www.hellorayo.co.uk/greatest-hits/salisbury/news/boscombe-working-mens-club-burglary",
+    "level": "Media",
+    "roles": {
+      "safe": "Damaged"
+    }
+  },
+  {
+    "county": "Wiltshire",
+    "town": "Stratton St Margaret (Swindon)",
+    "start": "2023-09-11",
+    "end": "2023-09-11",
+    "time": "",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Forced entry",
+    "detail": "Watches, bracelets, rings and coins were stolen. Year inferred from the January 2024 court report and a contemporaneous local report of a gold jewellery burglary on the same date in this area.",
+    "ref": "",
+    "outcome": "Two jailed. Some property recovered, individual items unspecified.",
+    "source": "Swindon Link",
+    "pub": "2024-01-23",
+    "url": "https://swindonlink.com/news/steele-stratford/",
+    "level": "Media"
+  },
+  {
+    "county": "Wiltshire",
+    "town": "Salisbury",
+    "start": "2023-11-18",
+    "end": "2023-11-19",
+    "time": "",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch",
+      "safe"
+    ],
+    "entry": "Unreported",
+    "detail": "A stolen safe contained a TAG watch reportedly worth thousands of pounds, cash, jewellery and personal items. Year from the appeal and police reference.",
+    "ref": "54230122578",
+    "outcome": "",
+    "source": "Greatest Hits Radio Salisbury",
+    "pub": "2023-11-27",
+    "url": "https://www.hellorayo.co.uk/greatest-hits/salisbury/news/safe-stolen-salisbury-burglary-2",
+    "level": "Media"
+  },
+  {
+    "county": "Wiltshire",
+    "town": "Sherston",
+    "start": "2025-04-19",
+    "end": "2025-04-20",
+    "time": "Evening to around 07:00 next day",
+    "site": "Unclear",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "Two watches were thought to have been stolen. No models were given. Year from the appeal and police reference.",
+    "ref": "54250047917",
+    "outcome": "",
+    "source": "Greatest Hits Radio Salisbury",
+    "pub": "2025-04-23",
+    "url": "https://www.hellorayo.co.uk/greatest-hits/salisbury/news/police-appeal-after-burglary-in-sherston",
+    "level": "Media",
+    "roles": {
+      "watch": "Possibly stolen"
+    }
+  },
+  {
+    "county": "Wiltshire",
+    "town": "Nettleton",
+    "start": "2025-04-30",
+    "end": "2025-04-30",
+    "time": "15:15–16:30",
+    "site": "Unclear",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "Jewellery and watches worth a combined £40,000 were reported stolen. Year from the following day’s report.",
+    "ref": "",
+    "outcome": "Police were considering possible links between burglaries in Nettleton, Corsham and Swindon.",
+    "source": "Calne News",
+    "pub": "2025-05-01",
+    "url": "https://www.calnenews.com/local-news/police-appeal-for-witnesses-after-high-value-burglaries-in-chippenham-and-corsham",
+    "level": "Media"
+  },
+  {
+    "county": "Wiltshire",
+    "town": "Coombe Bissett",
+    "start": "2025-05-02",
+    "end": "2025-05-02",
+    "time": "About 16:00",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "medal"
+    ],
+    "entry": "Unreported",
+    "detail": "Several medals were reported stolen, including sporting medals. No military award was specified. Year from the appeal and police reference.",
+    "ref": "54250053257",
+    "outcome": "",
+    "source": "Greatest Hits Radio Salisbury",
+    "pub": "2025-05-08",
+    "url": "https://www.hellorayo.co.uk/greatest-hits/salisbury/news/sporting-medals-stolen-coombe-bissett-burglary",
+    "level": "Media"
+  },
+  {
+    "county": "Wiltshire",
+    "town": "Salisbury",
+    "start": "2025-08-07",
+    "end": "2025-08-07",
+    "time": "Early hours",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Unreported",
+    "detail": "A safe was found outside the home. Police believed its contents had been targeted. No loss of contents was confirmed.",
+    "ref": "",
+    "outcome": "Guilty plea to aggravated burglary and custodial sentence.",
+    "source": "Salisbury Radio",
+    "pub": "2026-03-06",
+    "url": "https://www.salisburyradio.co.uk/news/local-news/burglar-who-broke-into-house-and-attacked-victim-whilst-he-slept-is-jailed/",
+    "level": "Media",
+    "roles": {
+      "safe": "Found outside"
+    }
+  }
+]

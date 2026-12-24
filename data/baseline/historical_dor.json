@@ -1,0 +1,416 @@
+[
+  {
+    "county": "Dorset",
+    "town": "Gillingham",
+    "start": "2022-04-08",
+    "end": "2022-04-09",
+    "time": "14:30 to 19:30 the next day",
+    "site": "Unclear",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "A jewellery box containing watches, necklaces and rings was taken. The appeal did not identify a watch model.",
+    "ref": "55220056167",
+    "outcome": "",
+    "source": "Dorset Eye",
+    "pub": "2022-04-14",
+    "url": "https://dorseteye.com/burglary-in-gillingham/",
+    "level": "Media"
+  },
+  {
+    "county": "Dorset",
+    "town": "Poole",
+    "start": "2022-08-30",
+    "end": "2022-08-30",
+    "time": "",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "Jewellery and watches valued collectively at over £20,000 were reported stolen.",
+    "ref": "",
+    "outcome": "Sentencing reported in March 2023.",
+    "source": "Hits Radio · Rayo",
+    "pub": "2023-03-10",
+    "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/burglar-jailed-jewellery-stolen-poole",
+    "level": "Media"
+  },
+  {
+    "county": "Dorset",
+    "town": "Bournemouth",
+    "start": "2022-10-08",
+    "end": "2022-10-15",
+    "time": "",
+    "site": "Home",
+    "event": "Series",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "Two home burglaries on 8 and 15 October. The account mentions a DKNY watch and jewellery without clearly allocating every loss to an address.",
+    "ref": "",
+    "outcome": "A guilty plea covered both incidents. Forensic evidence linked the two scenes.",
+    "source": "Hits Radio · Rayo",
+    "pub": "2023-01-26",
+    "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/bournemouth-man-jailed-for-burglary",
+    "level": "Media",
+    "roles": {
+      "watch": "Combined inventory"
+    },
+    "date_basis": "Two incident dates"
+  },
+  {
+    "county": "Dorset",
+    "town": "Poole",
+    "start": "2022-11-29",
+    "end": "2022-11-30",
+    "time": "16:00 to 14:00 the next day",
+    "site": "Unclear",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Door forced",
+    "detail": "Jewellery and watches were taken. The account identifies the premises as a property.",
+    "ref": "55220194050",
+    "outcome": "",
+    "source": "Purbeck Gazette",
+    "pub": "2022-12-05",
+    "url": "https://purbeckgazette.co.uk/news/watch-and-jewellery-among-items-stolen-in-poole-burglary/",
+    "level": "Media"
+  },
+  {
+    "county": "Dorset",
+    "town": "Poole",
+    "start": "2022-12-01",
+    "end": "2022-12-01",
+    "time": "19:05–19:25",
+    "site": "Unclear",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Unreported",
+    "detail": "High-value jewellery was stolen from a safe. Removal of the container itself is unclear.",
+    "ref": "55220194794",
+    "outcome": "",
+    "source": "Hits Radio · Rayo",
+    "pub": "2022-12-12",
+    "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/expensive-jewellery-stolen-poole",
+    "level": "Media",
+    "roles": {
+      "safe": "Contents taken"
+    },
+    "date_basis": "Year inferred"
+  },
+  {
+    "county": "Dorset",
+    "town": "Wimborne",
+    "start": "2023-01-10",
+    "end": "2023-01-10",
+    "time": "18:00–18:10",
+    "site": "Business",
+    "event": "Aggravated burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Unreported",
+    "detail": "Police reported cash stolen from a post office safe. A firearm was reported.",
+    "ref": "55230005000",
+    "outcome": "Police reported two arrests.",
+    "source": "Dorset Police",
+    "pub": "",
+    "url": "https://news.dorset.police.uk/news-article/d5c450fd-8d92-ed11-9d52-6045bdd24049",
+    "level": "Police",
+    "roles": {
+      "safe": "Contents taken"
+    }
+  },
+  {
+    "county": "Dorset",
+    "town": "Poole",
+    "start": "2023-01-16",
+    "end": "2023-01-16",
+    "time": "07:45–18:00",
+    "site": "Unclear",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Unreported",
+    "detail": "Safe holding jewellery and cash taken. The article body gives Monday 16 January, consistent with the weekday. The introduction gives 6 January.",
+    "ref": "55230008271",
+    "outcome": "",
+    "source": "Dorset View",
+    "pub": "2023-01-20",
+    "url": "https://dorsetview.co.uk/safe-stolen-from-property-in-poole/",
+    "level": "Index",
+    "date_basis": "Conflicting date"
+  },
+  {
+    "county": "Dorset",
+    "town": "Poole",
+    "start": "2023-02-21",
+    "end": "2023-02-21",
+    "time": "Around 12:50, reported at 13:43",
+    "site": "Home",
+    "event": "Aggravated burglary",
+    "tags": [
+      "watch",
+      "safe"
+    ],
+    "entry": "Forced entry. Occupants threatened.",
+    "detail": "Police reported watches and jewellery stolen in an occupied home. Court coverage describes a demand to open a safe. No safe theft established.",
+    "ref": "55230027852",
+    "outcome": "Sentences reported November 2024.",
+    "source": "Dorset Police",
+    "pub": "",
+    "url": "https://news.dorset.police.uk/news-article/b8fcb5df-17b4-ed11-9d53-6045bdd24049",
+    "level": "Police",
+    "roles": {
+      "safe": "Access demanded"
+    },
+    "source2": "Dorset View",
+    "pub2": "2024-11-07",
+    "url2": "https://dorsetview.co.uk/sandbanks-robbers-who-used-a-fake-gun-face-lengthy-jail-time/",
+    "source3": "LBC",
+    "pub3": "2024-11-08",
+    "url3": "https://www.lbc.co.uk/article/daughter-refused-open-safe-armed-criminals-posed-police-dorset-5HjctRs_2/"
+  },
+  {
+    "county": "Dorset",
+    "town": "Christchurch",
+    "start": "2023-06-28",
+    "end": "2023-06-29",
+    "time": "",
+    "site": "Unclear",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Entry forced",
+    "detail": "Watches, earrings and a necklace taken. Police released images of two watches.",
+    "ref": "55230100954",
+    "outcome": "",
+    "source": "Dorset Police",
+    "pub": "",
+    "url": "https://news.dorset.police.uk/news-article/f80c4804-e831-ee11-9d59-6045bdd24049",
+    "level": "Police",
+    "source2": "Hits Radio · Rayo",
+    "pub2": "2023-08-04",
+    "url2": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/jewellery-stolen-chirstchurch-burglary"
+  },
+  {
+    "county": "Dorset",
+    "town": "Bournemouth",
+    "start": "2023-07-11",
+    "end": "2023-07-11",
+    "time": "Around noon",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Forced entry following an approach about home repairs.",
+    "detail": "Police believed a safe with cash, keys and documents was taken from an occupied home.",
+    "ref": "55230107890",
+    "outcome": "",
+    "source": "Hits Radio · Rayo",
+    "pub": "2023-08-02",
+    "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/elderly-woman-burgled-bournemouth",
+    "level": "Media",
+    "roles": {
+      "safe": "Believed stolen"
+    },
+    "date_basis": "Year inferred"
+  },
+  {
+    "county": "Dorset",
+    "town": "Winterborne Houghton",
+    "start": "2023-08-11",
+    "end": "2023-08-19",
+    "time": "",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "A Breitling SAS 138 Seawolf watch and other jewellery were reported stolen. The reported brand and unit differ from the reference watches.",
+    "ref": "55230131198",
+    "outcome": "",
+    "source": "Hits Radio · Rayo",
+    "pub": "2023-08-30",
+    "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/rare-watch-stolen-blandford",
+    "level": "Media",
+    "date_basis": "Year inferred"
+  },
+  {
+    "county": "Dorset",
+    "town": "Poole",
+    "start": "2024-04-23",
+    "end": "2024-04-23",
+    "time": "11:00–21:30",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "Two watches, earrings, a brooch and other jewellery were taken.",
+    "ref": "55240060300",
+    "outcome": "",
+    "source": "Hits Radio · Rayo",
+    "pub": "2024-04-27",
+    "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/jewellery-stolen-poole-burglary-2",
+    "level": "Media"
+  },
+  {
+    "county": "Dorset",
+    "town": "Bournemouth",
+    "start": "2024-04-24",
+    "end": "2024-04-24",
+    "time": "",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [],
+    "entry": "Unreported",
+    "detail": "Jewellery, cameras, computer equipment and coins reported stolen.",
+    "ref": "",
+    "outcome": "One court outcome covers these selected incidents and others in the same series.",
+    "source": "Hampshire and Isle of Wight Constabulary",
+    "pub": "2024-08-08",
+    "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2024/august/burglar-41-jailed-for-five-years-after-he-stole-jewellery-in-hampshire-and-dorset2/",
+    "level": "Police",
+    "cluster": "BH",
+    "date_basis": "Year inferred"
+  },
+  {
+    "county": "Dorset",
+    "town": "Colehill",
+    "start": "2024-05-08",
+    "end": "2024-05-08",
+    "time": "",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [],
+    "entry": "Unreported",
+    "detail": "Jewellery reported stolen.",
+    "ref": "",
+    "outcome": "One court outcome covers these selected incidents and others in the same series.",
+    "source": "Hampshire and Isle of Wight Constabulary",
+    "pub": "2024-08-08",
+    "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2024/august/burglar-41-jailed-for-five-years-after-he-stole-jewellery-in-hampshire-and-dorset2/",
+    "level": "Police",
+    "cluster": "BH",
+    "date_basis": "Year inferred"
+  },
+  {
+    "county": "Hampshire",
+    "town": "Bishop’s Waltham",
+    "start": "2024-05-17",
+    "end": "2024-05-17",
+    "time": "",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "Jewellery and watches were taken.",
+    "ref": "",
+    "outcome": "One court outcome covers these selected incidents and others in the same series.",
+    "source": "Hampshire and Isle of Wight Constabulary",
+    "pub": "2024-08-08",
+    "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2024/august/burglar-41-jailed-for-five-years-after-he-stole-jewellery-in-hampshire-and-dorset2/",
+    "level": "Police",
+    "cluster": "BH",
+    "date_basis": "Year inferred"
+  },
+  {
+    "county": "Dorset",
+    "town": "Weymouth",
+    "start": "2025-03-22",
+    "end": "2025-03-23",
+    "time": "21:30 to 22:25 next day",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "Wedding rings and watches taken. The Omega was identified as a black-faced Speedmaster, a different model from the missing Seamaster.",
+    "ref": "55250041196",
+    "outcome": "",
+    "source": "Hits Radio · Rayo",
+    "pub": "2025-03-26",
+    "url": "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/police-appeal-residential-burglary-weymouth",
+    "level": "Media"
+  },
+  {
+    "county": "Dorset",
+    "town": "Bournemouth",
+    "start": "2025-05-11",
+    "end": "2025-05-12",
+    "time": "20:00 to 12:00 next day",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Entry forced",
+    "detail": "A watch, jewellery, fishing and camping equipment, a tablet and trainers were reported stolen from a flat.",
+    "ref": "",
+    "outcome": "Police reported an arrest and release under investigation.",
+    "source": "Dorset Police",
+    "pub": "",
+    "url": "https://news.dorset.police.uk/news-article/6aba2d42-4a41-f011-9d7b-6045bdd24049",
+    "level": "Police"
+  },
+  {
+    "county": "Dorset",
+    "town": "Blandford Forum",
+    "start": "2025-05-12",
+    "end": "2025-05-14",
+    "time": "13:00 to 12:00 two days later",
+    "site": "Other",
+    "event": "Burglary",
+    "tags": [
+      "medal"
+    ],
+    "entry": "Unreported",
+    "detail": "A Royal British Legion building lost three First World War medals and donations. The medals predate the reference awards.",
+    "ref": "",
+    "outcome": "",
+    "source": "New Blackmore Vale",
+    "pub": "2025-05-27",
+    "url": "https://blackmorevale.net/more-than-1000-raised-after-blandford-rbl-branch-broken-into/",
+    "level": "Media",
+    "date_basis": "Year inferred"
+  },
+  {
+    "county": "Dorset",
+    "town": "Stalbridge",
+    "start": "2025-12-11",
+    "end": "2025-12-14",
+    "time": "",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch",
+      "medal"
+    ],
+    "entry": "Unreported",
+    "detail": "Three gold harp-shaped medals and several watches, including an unspecified Omega, were taken with jewellery and silverware. No military award or SBS marking is described.",
+    "ref": "55250184158",
+    "outcome": "",
+    "source": "Dorset Police",
+    "pub": "",
+    "url": "https://news.dorset.police.uk/news-article/55b640fe-47ea-f011-9d8a-6045bdd24049",
+    "level": "Police"
+  }
+]

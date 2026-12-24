@@ -1,0 +1,8500 @@
+{
+  "clock": {
+    "Main register": {
+      "all": 79,
+      "clock": 40,
+      "counts": {
+        "Inside": 27,
+        "Full day or longer": 5,
+        "No single clock interval": 34,
+        "Outside": 3,
+        "Partial": 10
+      },
+      "short": {
+        "Inside": 21,
+        "Outside": 3,
+        "Partial": 2
+      },
+      "nshort": 26,
+      "overlaps": 37,
+      "rotation_mean": 34.29236111111111,
+      "rotation_min": 27,
+      "rotation_max": 39,
+      "at_least": 407
+    },
+    "Original Home labels": {
+      "all": 54,
+      "clock": 26,
+      "counts": {
+        "Full day or longer": 2,
+        "Inside": 16,
+        "No single clock interval": 26,
+        "Outside": 3,
+        "Partial": 7
+      },
+      "short": {
+        "Inside": 13,
+        "Outside": 3,
+        "Partial": 1
+      },
+      "nshort": 17,
+      "overlaps": 23,
+      "rotation_mean": 22.34861111111111,
+      "rotation_min": 18,
+      "rotation_max": 25,
+      "at_least": 893
+    },
+    "Dorset main": {
+      "all": 21,
+      "clock": 7,
+      "counts": {
+        "No single clock interval": 11,
+        "Inside": 3,
+        "Full day or longer": 3,
+        "Partial": 3,
+        "Outside": 1
+      },
+      "short": {
+        "Inside": 3,
+        "Outside": 1
+      },
+      "nshort": 4,
+      "overlaps": 6,
+      "rotation_mean": 6.065277777777778,
+      "rotation_min": 5,
+      "rotation_max": 7,
+      "at_least": 1157
+    },
+    "Poole main": {
+      "all": 6,
+      "clock": 4,
+      "counts": {
+        "No single clock interval": 2,
+        "Partial": 2,
+        "Outside": 1,
+        "Inside": 1
+      },
+      "short": {
+        "Outside": 1,
+        "Inside": 1
+      },
+      "nshort": 2,
+      "overlaps": 3,
+      "rotation_mean": 3.536111111111111,
+      "rotation_min": 3,
+      "rotation_max": 4,
+      "at_least": 1440
+    },
+    "Wider sample": {
+      "all": 99,
+      "clock": 52,
+      "counts": {
+        "Inside": 36,
+        "Full day or longer": 6,
+        "No single clock interval": 41,
+        "Outside": 4,
+        "Partial": 12
+      },
+      "short": {
+        "Inside": 30,
+        "Outside": 4,
+        "Partial": 2
+      },
+      "nshort": 36,
+      "overlaps": 48,
+      "rotation_mean": 44.15486111111111,
+      "rotation_min": 36,
+      "rotation_max": 51,
+      "at_least": 407
+    }
+  },
+  "features": {
+    "Main register": {
+      "standard": {
+        "n": 79,
+        "frequency": {
+          "watch": 48,
+          "window": 3,
+          "medal": 6,
+          "grinder": 2
+        },
+        "n1": 57,
+        "n2": 2,
+        "n3": 0,
+        "both": [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        "property_method": [],
+        "method_pair": []
+      },
+      "forced": {
+        "n": 79,
+        "frequency": {
+          "watch": 48,
+          "window": 5,
+          "medal": 6,
+          "grinder": 2
+        },
+        "n1": 58,
+        "n2": 3,
+        "n3": 0,
+        "both": [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        "property_method": [
+          "SOM-H01"
+        ],
+        "method_pair": []
+      },
+      "loose": {
+        "n": 79,
+        "frequency": {
+          "watch": 48,
+          "window": 7,
+          "medal": 6,
+          "grinder": 2
+        },
+        "n1": 58,
+        "n2": 5,
+        "n3": 0,
+        "both": [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        "property_method": [
+          "DOR-05",
+          "WIL-H05",
+          "SOM-H01"
+        ],
+        "method_pair": []
+      }
+    },
+    "Original Home labels": {
+      "standard": {
+        "n": 54,
+        "frequency": {
+          "watch": 41,
+          "window": 1,
+          "medal": 5
+        },
+        "n1": 45,
+        "n2": 2,
+        "n3": 0,
+        "both": [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        "property_method": [],
+        "method_pair": []
+      },
+      "forced": {
+        "n": 54,
+        "frequency": {
+          "watch": 41,
+          "window": 2,
+          "medal": 5
+        },
+        "n1": 45,
+        "n2": 3,
+        "n3": 0,
+        "both": [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        "property_method": [
+          "SOM-H01"
+        ],
+        "method_pair": []
+      },
+      "loose": {
+        "n": 54,
+        "frequency": {
+          "watch": 41,
+          "window": 4,
+          "medal": 5
+        },
+        "n1": 45,
+        "n2": 5,
+        "n3": 0,
+        "both": [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        "property_method": [
+          "DOR-05",
+          "WIL-H05",
+          "SOM-H01"
+        ],
+        "method_pair": []
+      }
+    },
+    "Dorset main": {
+      "standard": {
+        "n": 21,
+        "frequency": {
+          "window": 1,
+          "watch": 14,
+          "medal": 2
+        },
+        "n1": 16,
+        "n2": 1,
+        "n3": 0,
+        "both": [
+          "DOR-H18"
+        ],
+        "property_method": [],
+        "method_pair": []
+      },
+      "forced": {
+        "n": 21,
+        "frequency": {
+          "window": 1,
+          "watch": 14,
+          "medal": 2
+        },
+        "n1": 16,
+        "n2": 1,
+        "n3": 0,
+        "both": [
+          "DOR-H18"
+        ],
+        "property_method": [],
+        "method_pair": []
+      },
+      "loose": {
+        "n": 21,
+        "frequency": {
+          "window": 2,
+          "watch": 14,
+          "medal": 2
+        },
+        "n1": 16,
+        "n2": 2,
+        "n3": 0,
+        "both": [
+          "DOR-H18"
+        ],
+        "property_method": [
+          "DOR-05"
+        ],
+        "method_pair": []
+      }
+    },
+    "Poole main": {
+      "standard": {
+        "n": 6,
+        "frequency": {
+          "watch": 5
+        },
+        "n1": 5,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "forced": {
+        "n": 6,
+        "frequency": {
+          "watch": 5
+        },
+        "n1": 5,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "loose": {
+        "n": 6,
+        "frequency": {
+          "watch": 5
+        },
+        "n1": 5,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      }
+    },
+    "Wider sample": {
+      "standard": {
+        "n": 99,
+        "frequency": {
+          "watch": 51,
+          "window": 3,
+          "grinder": 3,
+          "medal": 6
+        },
+        "n1": 61,
+        "n2": 2,
+        "n3": 0,
+        "both": [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        "property_method": [],
+        "method_pair": []
+      },
+      "forced": {
+        "n": 99,
+        "frequency": {
+          "watch": 51,
+          "window": 6,
+          "grinder": 3,
+          "medal": 6
+        },
+        "n1": 63,
+        "n2": 3,
+        "n3": 0,
+        "both": [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        "property_method": [
+          "SOM-H01"
+        ],
+        "method_pair": []
+      },
+      "loose": {
+        "n": 99,
+        "frequency": {
+          "watch": 51,
+          "window": 8,
+          "grinder": 5,
+          "medal": 6
+        },
+        "n1": 65,
+        "n2": 5,
+        "n3": 0,
+        "both": [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        "property_method": [
+          "DOR-05",
+          "WIL-H05",
+          "SOM-H01"
+        ],
+        "method_pair": []
+      }
+    }
+  },
+  "known": [
+    {
+      "group": "Poole 2026",
+      "ids": [
+        "DOR-04",
+        "DOR-01"
+      ],
+      "days": 66,
+      "shared": [],
+      "time1": "Evening",
+      "time2": "Afternoon"
+    },
+    {
+      "group": "Poole 2026",
+      "ids": [
+        "DOR-04",
+        "DOR-03"
+      ],
+      "days": 34,
+      "shared": [],
+      "time1": "Evening",
+      "time2": "Evening"
+    },
+    {
+      "group": "Farnborough 2025",
+      "ids": [
+        "HAM-H33",
+        "HAM-H32"
+      ],
+      "days": 6,
+      "shared": [
+        "jewellery",
+        "watch / taken"
+      ],
+      "time1": "",
+      "time2": ""
+    },
+    {
+      "group": "Dorset and Hampshire 2024",
+      "ids": [
+        "HAM-H01",
+        "DOR-H13"
+      ],
+      "days": 23,
+      "shared": [
+        "jewellery"
+      ],
+      "time1": "",
+      "time2": ""
+    },
+    {
+      "group": "Dorset and Hampshire 2024",
+      "ids": [
+        "HAM-H01",
+        "DOR-H14"
+      ],
+      "days": 9,
+      "shared": [
+        "jewellery"
+      ],
+      "time1": "",
+      "time2": ""
+    },
+    {
+      "group": "Poole 2026",
+      "ids": [
+        "DOR-01",
+        "DOR-03"
+      ],
+      "days": 32,
+      "shared": [
+        "jewellery"
+      ],
+      "time1": "Afternoon",
+      "time2": "Evening"
+    },
+    {
+      "group": "Dorset and Hampshire 2024",
+      "ids": [
+        "DOR-H13",
+        "DOR-H14"
+      ],
+      "days": 14,
+      "shared": [
+        "jewellery"
+      ],
+      "time1": "",
+      "time2": ""
+    }
+  ],
+  "screen": {
+    "Same town within 30 days": {
+      "retrieved": 1,
+      "candidates": 3,
+      "series": {
+        "Poole 2026": 0,
+        "Dorset and Hampshire 2024": 0,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ]
+      ]
+    },
+    "Same town within 90 days": {
+      "retrieved": 4,
+      "candidates": 9,
+      "series": {
+        "Poole 2026": 3,
+        "Dorset and Hampshire 2024": 0,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-04",
+          "DOR-01"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ]
+      ]
+    },
+    "Same town, 90 days and shared property": {
+      "retrieved": 2,
+      "candidates": 7,
+      "series": {
+        "Poole 2026": 1,
+        "Dorset and Hampshire 2024": 0,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ]
+      ]
+    },
+    "Same town, 90 days and two shared property types": {
+      "retrieved": 1,
+      "candidates": 3,
+      "series": {
+        "Poole 2026": 0,
+        "Dorset and Hampshire 2024": 0,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ]
+      ]
+    },
+    "Any town, 90 days and shared property": {
+      "retrieved": 5,
+      "candidates": 201,
+      "series": {
+        "Poole 2026": 1,
+        "Dorset and Hampshire 2024": 3,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "SOM-04",
+          "DEV-05"
+        ],
+        [
+          "SOM-04",
+          "DOR-14"
+        ],
+        [
+          "SOM-04",
+          "DOR-11"
+        ],
+        [
+          "SOM-04",
+          "DOR-10"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DOR-11"
+        ],
+        [
+          "DEV-06",
+          "DOR-09"
+        ],
+        [
+          "DEV-06",
+          "DOR-08"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-11"
+        ],
+        [
+          "DEV-05",
+          "DOR-09"
+        ],
+        [
+          "DEV-05",
+          "DOR-08"
+        ],
+        [
+          "DOR-14",
+          "DOR-11"
+        ],
+        [
+          "DOR-14",
+          "DOR-10"
+        ],
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-11",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "WIL-02"
+        ],
+        [
+          "DOR-10",
+          "DOR-08"
+        ],
+        [
+          "DOR-09",
+          "DOR-05"
+        ],
+        [
+          "DOR-08",
+          "WIL-02"
+        ],
+        [
+          "DOR-08",
+          "HAM-06"
+        ],
+        [
+          "WIL-02",
+          "HAM-06"
+        ],
+        [
+          "DOR-05",
+          "HAM-06"
+        ],
+        [
+          "DOR-05",
+          "DOR-04"
+        ],
+        [
+          "HAM-06",
+          "DOR-04"
+        ],
+        [
+          "HAM-06",
+          "DOR-03"
+        ],
+        [
+          "DOR-04",
+          "HAM-03"
+        ],
+        [
+          "DOR-02",
+          "HAM-05"
+        ],
+        [
+          "DOR-02",
+          "HAM-03"
+        ],
+        [
+          "DOR-02",
+          "DOR-H18"
+        ],
+        [
+          "DOR-02",
+          "DOR-01"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "HAM-05",
+          "DEV-H10"
+        ],
+        [
+          "HAM-03",
+          "DOR-H18"
+        ],
+        [
+          "HAM-03",
+          "DEV-H10"
+        ],
+        [
+          "HAM-03",
+          "DEV-H08"
+        ],
+        [
+          "HAM-03",
+          "HAM-H33"
+        ],
+        [
+          "HAM-03",
+          "HAM-H32"
+        ],
+        [
+          "HAM-03",
+          "DOR-01"
+        ],
+        [
+          "HAM-03",
+          "DOR-03"
+        ],
+        [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        [
+          "DOR-H18",
+          "HAM-H33"
+        ],
+        [
+          "DOR-H18",
+          "HAM-H32"
+        ],
+        [
+          "DOR-H18",
+          "HAM-H30"
+        ],
+        [
+          "DOR-H18",
+          "DOR-01"
+        ],
+        [
+          "DOR-H18",
+          "DOR-03"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H30"
+        ],
+        [
+          "DEV-H08",
+          "DEV-H07"
+        ],
+        [
+          "DEV-H08",
+          "SOM-H06"
+        ],
+        [
+          "DEV-H08",
+          "DOR-01"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H30"
+        ],
+        [
+          "HAM-H33",
+          "DEV-H07"
+        ],
+        [
+          "HAM-H33",
+          "SOM-H06"
+        ],
+        [
+          "HAM-H32",
+          "HAM-H30"
+        ],
+        [
+          "HAM-H32",
+          "DEV-H07"
+        ],
+        [
+          "HAM-H32",
+          "SOM-H06"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "HAM-H30",
+          "SOM-H06"
+        ],
+        [
+          "DEV-H07",
+          "SOM-H06"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "DOR-H16",
+          "DOR-H15"
+        ],
+        [
+          "DOR-H16",
+          "DEV-H06"
+        ],
+        [
+          "WIL-H10",
+          "DOR-H15"
+        ],
+        [
+          "WIL-H10",
+          "DEV-H06"
+        ],
+        [
+          "DOR-H15",
+          "DEV-H06"
+        ],
+        [
+          "SOM-H03",
+          "DEV-H05"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H26",
+          "HAM-H25"
+        ],
+        [
+          "HAM-H25",
+          "HAM-H24"
+        ],
+        [
+          "HAM-H25",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H25",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H25",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H25",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H24",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H23"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "HAM-H23"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "HAM-H23"
+        ],
+        [
+          "DOR-H12",
+          "HAM-H21"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H23",
+          "HAM-H21"
+        ],
+        [
+          "HAM-H22",
+          "WIL-H08"
+        ],
+        [
+          "HAM-H21",
+          "WIL-H08"
+        ],
+        [
+          "HAM-H21",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H19"
+        ],
+        [
+          "WIL-H08",
+          "WIL-H07"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H18"
+        ],
+        [
+          "DEV-H03",
+          "WIL-H07"
+        ],
+        [
+          "DEV-H03",
+          "HAM-H17"
+        ],
+        [
+          "DEV-H03",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H19"
+        ],
+        [
+          "HAM-H20",
+          "WIL-H07"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H17"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H20",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H19",
+          "HAM-H18"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "WIL-H07",
+          "DOR-H11"
+        ],
+        [
+          "WIL-H07",
+          "DEV-H02"
+        ],
+        [
+          "WIL-H07",
+          "DOR-H09"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H17",
+          "DEV-H02"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H09"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "DEV-H02"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H11",
+          "DEV-H02"
+        ],
+        [
+          "DOR-H11",
+          "DOR-H09"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DEV-H02",
+          "HAM-H16"
+        ],
+        [
+          "DOR-H09",
+          "HAM-H16"
+        ],
+        [
+          "HAM-H16",
+          "WIL-H05"
+        ],
+        [
+          "HAM-H16",
+          "DOR-H08"
+        ],
+        [
+          "WIL-H05",
+          "DOR-H08"
+        ],
+        [
+          "WIL-H05",
+          "HAM-H14"
+        ],
+        [
+          "DOR-H08",
+          "HAM-H14"
+        ],
+        [
+          "DOR-H08",
+          "HAM-H12"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "HAM-H11"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H08",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H14",
+          "HAM-H12"
+        ],
+        [
+          "HAM-H14",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H14",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H14",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H14",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H14",
+          "HAM-H07"
+        ],
+        [
+          "DOR-H06",
+          "HAM-H11"
+        ],
+        [
+          "DOR-H06",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H06",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H08"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H08"
+        ],
+        [
+          "DOR-H05",
+          "DEV-H11"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H11",
+          "DEV-H11"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H08"
+        ],
+        [
+          "DOR-H04",
+          "DEV-H11"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H10",
+          "DEV-H11"
+        ],
+        [
+          "HAM-H10",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H09",
+          "DEV-H11"
+        ],
+        [
+          "HAM-H09",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H08",
+          "DEV-H11"
+        ],
+        [
+          "HAM-H08",
+          "DOR-H02"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "DEV-H11",
+          "WIL-H03"
+        ],
+        [
+          "DOR-H02",
+          "WIL-H03"
+        ],
+        [
+          "WIL-H03",
+          "HAM-H06"
+        ],
+        [
+          "WIL-H03",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "WIL-H02",
+          "DOR-H01"
+        ],
+        [
+          "WIL-H02",
+          "HAM-H04"
+        ],
+        [
+          "WIL-H02",
+          "SOM-H01"
+        ],
+        [
+          "DOR-H01",
+          "HAM-H04"
+        ],
+        [
+          "DOR-H01",
+          "SOM-H01"
+        ],
+        [
+          "DOR-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "HAM-H04",
+          "WIL-H01"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "Any town, 90 days, shared property and method": {
+      "retrieved": 0,
+      "candidates": 12,
+      "series": {
+        "Poole 2026": 0,
+        "Dorset and Hampshire 2024": 0,
+        "Farnborough 2025": 0
+      },
+      "pair_ids": [
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "HAM-03",
+          "DEV-H08"
+        ],
+        [
+          "DEV-H08",
+          "DEV-H07"
+        ],
+        [
+          "DEV-H08",
+          "SOM-H06"
+        ],
+        [
+          "DEV-H07",
+          "SOM-H06"
+        ],
+        [
+          "WIL-H07",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "WIL-H02",
+          "HAM-H04"
+        ],
+        [
+          "WIL-H02",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ]
+      ]
+    },
+    "Two routes combined": {
+      "retrieved": 7,
+      "candidates": 80,
+      "series": {
+        "Poole 2026": 3,
+        "Dorset and Hampshire 2024": 3,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "SOM-04",
+          "DEV-05"
+        ],
+        [
+          "SOM-04",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-08",
+          "WIL-02"
+        ],
+        [
+          "DOR-05",
+          "HAM-06"
+        ],
+        [
+          "DOR-04",
+          "DOR-01"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DOR-02",
+          "HAM-05"
+        ],
+        [
+          "DOR-02",
+          "DOR-01"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "HAM-03",
+          "DOR-H18"
+        ],
+        [
+          "HAM-03",
+          "DOR-01"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "DEV-H07",
+          "SOM-H06"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H24",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H23",
+          "HAM-H21"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H19"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "WIL-H05",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H07"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "HAM-H04",
+          "WIL-H01"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "Any town within 90 days": {
+      "retrieved": 7,
+      "candidates": 315,
+      "series": {
+        "Poole 2026": 3,
+        "Dorset and Hampshire 2024": 3,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "SOM-04",
+          "DEV-05"
+        ],
+        [
+          "SOM-04",
+          "DOR-14"
+        ],
+        [
+          "SOM-04",
+          "DOR-11"
+        ],
+        [
+          "SOM-04",
+          "DOR-10"
+        ],
+        [
+          "SOM-04",
+          "DOR-09"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DOR-11"
+        ],
+        [
+          "DEV-06",
+          "DOR-10"
+        ],
+        [
+          "DEV-06",
+          "DOR-09"
+        ],
+        [
+          "DEV-06",
+          "DOR-08"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-11"
+        ],
+        [
+          "DEV-05",
+          "DOR-10"
+        ],
+        [
+          "DEV-05",
+          "DOR-09"
+        ],
+        [
+          "DEV-05",
+          "DOR-08"
+        ],
+        [
+          "DOR-14",
+          "DOR-11"
+        ],
+        [
+          "DOR-14",
+          "DOR-10"
+        ],
+        [
+          "DOR-14",
+          "DOR-09"
+        ],
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-11",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "WIL-02"
+        ],
+        [
+          "DOR-10",
+          "DOR-09"
+        ],
+        [
+          "DOR-10",
+          "DOR-08"
+        ],
+        [
+          "DOR-10",
+          "WIL-02"
+        ],
+        [
+          "DOR-09",
+          "DOR-08"
+        ],
+        [
+          "DOR-09",
+          "WIL-02"
+        ],
+        [
+          "DOR-09",
+          "DOR-05"
+        ],
+        [
+          "DOR-08",
+          "WIL-02"
+        ],
+        [
+          "DOR-08",
+          "DOR-05"
+        ],
+        [
+          "DOR-08",
+          "WIL-01"
+        ],
+        [
+          "DOR-08",
+          "HAM-06"
+        ],
+        [
+          "WIL-02",
+          "DOR-05"
+        ],
+        [
+          "WIL-02",
+          "WIL-01"
+        ],
+        [
+          "WIL-02",
+          "HAM-06"
+        ],
+        [
+          "DOR-05",
+          "WIL-01"
+        ],
+        [
+          "DOR-05",
+          "HAM-06"
+        ],
+        [
+          "DOR-05",
+          "DOR-04"
+        ],
+        [
+          "WIL-01",
+          "HAM-06"
+        ],
+        [
+          "WIL-01",
+          "DOR-04"
+        ],
+        [
+          "HAM-06",
+          "DOR-04"
+        ],
+        [
+          "HAM-06",
+          "DOR-03"
+        ],
+        [
+          "DOR-04",
+          "DOR-02"
+        ],
+        [
+          "DOR-04",
+          "HAM-05"
+        ],
+        [
+          "DOR-04",
+          "HAM-03"
+        ],
+        [
+          "DOR-04",
+          "DOR-01"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DOR-02",
+          "HAM-05"
+        ],
+        [
+          "DOR-02",
+          "HAM-03"
+        ],
+        [
+          "DOR-02",
+          "DOR-H18"
+        ],
+        [
+          "DOR-02",
+          "DOR-01"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "HAM-05",
+          "DOR-H18"
+        ],
+        [
+          "HAM-05",
+          "DEV-H10"
+        ],
+        [
+          "HAM-05",
+          "DEV-H08"
+        ],
+        [
+          "HAM-05",
+          "DOR-01"
+        ],
+        [
+          "HAM-05",
+          "DOR-03"
+        ],
+        [
+          "HAM-03",
+          "DOR-H18"
+        ],
+        [
+          "HAM-03",
+          "DEV-H10"
+        ],
+        [
+          "HAM-03",
+          "DEV-H08"
+        ],
+        [
+          "HAM-03",
+          "HAM-H33"
+        ],
+        [
+          "HAM-03",
+          "HAM-H32"
+        ],
+        [
+          "HAM-03",
+          "DOR-01"
+        ],
+        [
+          "HAM-03",
+          "DOR-03"
+        ],
+        [
+          "DOR-H18",
+          "DEV-H10"
+        ],
+        [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        [
+          "DOR-H18",
+          "HAM-H33"
+        ],
+        [
+          "DOR-H18",
+          "HAM-H32"
+        ],
+        [
+          "DOR-H18",
+          "HAM-H30"
+        ],
+        [
+          "DOR-H18",
+          "DOR-01"
+        ],
+        [
+          "DOR-H18",
+          "DOR-03"
+        ],
+        [
+          "DEV-H10",
+          "DEV-H08"
+        ],
+        [
+          "DEV-H10",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H10",
+          "HAM-H32"
+        ],
+        [
+          "DEV-H10",
+          "HAM-H30"
+        ],
+        [
+          "DEV-H10",
+          "DEV-H07"
+        ],
+        [
+          "DEV-H10",
+          "DOR-01"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H30"
+        ],
+        [
+          "DEV-H08",
+          "DEV-H07"
+        ],
+        [
+          "DEV-H08",
+          "SOM-H06"
+        ],
+        [
+          "DEV-H08",
+          "DOR-01"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H30"
+        ],
+        [
+          "HAM-H33",
+          "DEV-H07"
+        ],
+        [
+          "HAM-H33",
+          "SOM-H06"
+        ],
+        [
+          "HAM-H32",
+          "HAM-H30"
+        ],
+        [
+          "HAM-H32",
+          "DEV-H07"
+        ],
+        [
+          "HAM-H32",
+          "SOM-H06"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "HAM-H30",
+          "SOM-H06"
+        ],
+        [
+          "DEV-H07",
+          "SOM-H06"
+        ],
+        [
+          "DOR-H17",
+          "DOR-H16"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H10"
+        ],
+        [
+          "DOR-H17",
+          "DOR-H15"
+        ],
+        [
+          "DOR-H17",
+          "DEV-H06"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "DOR-H16",
+          "DOR-H15"
+        ],
+        [
+          "DOR-H16",
+          "DEV-H06"
+        ],
+        [
+          "WIL-H11",
+          "WIL-H10"
+        ],
+        [
+          "WIL-H11",
+          "DOR-H15"
+        ],
+        [
+          "WIL-H11",
+          "DEV-H06"
+        ],
+        [
+          "WIL-H10",
+          "DOR-H15"
+        ],
+        [
+          "WIL-H10",
+          "DEV-H06"
+        ],
+        [
+          "DOR-H15",
+          "DEV-H06"
+        ],
+        [
+          "SOM-H03",
+          "HAM-H28"
+        ],
+        [
+          "SOM-H03",
+          "HAM-H27"
+        ],
+        [
+          "SOM-H03",
+          "HAM-H26"
+        ],
+        [
+          "SOM-H03",
+          "DEV-H05"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H28",
+          "DEV-H05"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H27",
+          "DEV-H05"
+        ],
+        [
+          "HAM-H26",
+          "DEV-H05"
+        ],
+        [
+          "HAM-H26",
+          "HAM-H25"
+        ],
+        [
+          "HAM-H26",
+          "DEV-H04"
+        ],
+        [
+          "DEV-H05",
+          "HAM-H25"
+        ],
+        [
+          "DEV-H05",
+          "DEV-H04"
+        ],
+        [
+          "HAM-H25",
+          "DEV-H04"
+        ],
+        [
+          "HAM-H25",
+          "HAM-H24"
+        ],
+        [
+          "HAM-H25",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H25",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H25",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H25",
+          "DOR-H14"
+        ],
+        [
+          "DEV-H04",
+          "HAM-H24"
+        ],
+        [
+          "DEV-H04",
+          "HAM-H01"
+        ],
+        [
+          "DEV-H04",
+          "DOR-H12"
+        ],
+        [
+          "DEV-H04",
+          "DOR-H13"
+        ],
+        [
+          "DEV-H04",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H24",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H23"
+        ],
+        [
+          "HAM-H24",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H24",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "HAM-H23"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "HAM-H23"
+        ],
+        [
+          "DOR-H12",
+          "HAM-H22"
+        ],
+        [
+          "DOR-H12",
+          "HAM-H21"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H23",
+          "HAM-H22"
+        ],
+        [
+          "HAM-H23",
+          "HAM-H21"
+        ],
+        [
+          "HAM-H23",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H23",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H22",
+          "HAM-H21"
+        ],
+        [
+          "HAM-H22",
+          "WIL-H08"
+        ],
+        [
+          "HAM-H22",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H21",
+          "WIL-H08"
+        ],
+        [
+          "HAM-H21",
+          "DEV-H03"
+        ],
+        [
+          "HAM-H21",
+          "HAM-H20"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H19"
+        ],
+        [
+          "WIL-H08",
+          "WIL-H07"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H18"
+        ],
+        [
+          "DEV-H03",
+          "HAM-H20"
+        ],
+        [
+          "DEV-H03",
+          "HAM-H19"
+        ],
+        [
+          "DEV-H03",
+          "WIL-H07"
+        ],
+        [
+          "DEV-H03",
+          "HAM-H17"
+        ],
+        [
+          "DEV-H03",
+          "HAM-H18"
+        ],
+        [
+          "DEV-H03",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H19"
+        ],
+        [
+          "HAM-H20",
+          "WIL-H07"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H17"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H20",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H19",
+          "WIL-H07"
+        ],
+        [
+          "HAM-H19",
+          "HAM-H17"
+        ],
+        [
+          "HAM-H19",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H19",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H19",
+          "WIL-H06"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "WIL-H07",
+          "DOR-H11"
+        ],
+        [
+          "WIL-H07",
+          "WIL-H06"
+        ],
+        [
+          "WIL-H07",
+          "DEV-H02"
+        ],
+        [
+          "WIL-H07",
+          "DOR-H09"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H17",
+          "WIL-H06"
+        ],
+        [
+          "HAM-H17",
+          "DEV-H02"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H09"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "WIL-H06"
+        ],
+        [
+          "HAM-H18",
+          "DEV-H02"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H11",
+          "WIL-H06"
+        ],
+        [
+          "DOR-H11",
+          "DEV-H02"
+        ],
+        [
+          "DOR-H11",
+          "DOR-H09"
+        ],
+        [
+          "WIL-H06",
+          "DEV-H02"
+        ],
+        [
+          "WIL-H06",
+          "DOR-H09"
+        ],
+        [
+          "WIL-H06",
+          "HAM-H16"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DEV-H02",
+          "HAM-H16"
+        ],
+        [
+          "DOR-H09",
+          "HAM-H16"
+        ],
+        [
+          "HAM-H16",
+          "WIL-H05"
+        ],
+        [
+          "HAM-H16",
+          "DOR-H08"
+        ],
+        [
+          "WIL-H05",
+          "DOR-H08"
+        ],
+        [
+          "WIL-H05",
+          "HAM-H15"
+        ],
+        [
+          "WIL-H05",
+          "HAM-H14"
+        ],
+        [
+          "WIL-H05",
+          "DOR-H06"
+        ],
+        [
+          "DOR-H08",
+          "HAM-H15"
+        ],
+        [
+          "DOR-H08",
+          "HAM-H14"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H06"
+        ],
+        [
+          "DOR-H08",
+          "HAM-H12"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "HAM-H11"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H08",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H15",
+          "HAM-H14"
+        ],
+        [
+          "HAM-H15",
+          "DOR-H06"
+        ],
+        [
+          "HAM-H15",
+          "HAM-H12"
+        ],
+        [
+          "HAM-H15",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H15",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H15",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H15",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H15",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H15",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H15",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H14",
+          "DOR-H06"
+        ],
+        [
+          "HAM-H14",
+          "HAM-H12"
+        ],
+        [
+          "HAM-H14",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H14",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H14",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H14",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H14",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H14",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H14",
+          "HAM-H07"
+        ],
+        [
+          "DOR-H06",
+          "HAM-H12"
+        ],
+        [
+          "DOR-H06",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H06",
+          "HAM-H11"
+        ],
+        [
+          "DOR-H06",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H06",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H06",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H06",
+          "HAM-H08"
+        ],
+        [
+          "DOR-H06",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H07"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H11"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H08"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H07"
+        ],
+        [
+          "DOR-H05",
+          "DEV-H11"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H11",
+          "DEV-H11"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H08"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H07"
+        ],
+        [
+          "DOR-H04",
+          "DEV-H11"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H10",
+          "DEV-H11"
+        ],
+        [
+          "HAM-H10",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H09",
+          "DEV-H11"
+        ],
+        [
+          "HAM-H09",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H08",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H08",
+          "DEV-H11"
+        ],
+        [
+          "HAM-H08",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H07",
+          "DEV-H11"
+        ],
+        [
+          "HAM-H07",
+          "DOR-H02"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "DEV-H11",
+          "WIL-H03"
+        ],
+        [
+          "DOR-H02",
+          "WIL-H03"
+        ],
+        [
+          "DOR-H02",
+          "HAM-H06"
+        ],
+        [
+          "WIL-H03",
+          "HAM-H06"
+        ],
+        [
+          "WIL-H03",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H06",
+          "DOR-H01"
+        ],
+        [
+          "WIL-H02",
+          "DOR-H01"
+        ],
+        [
+          "WIL-H02",
+          "HAM-H04"
+        ],
+        [
+          "WIL-H02",
+          "SOM-H01"
+        ],
+        [
+          "DOR-H01",
+          "HAM-H04"
+        ],
+        [
+          "DOR-H01",
+          "SOM-H01"
+        ],
+        [
+          "DOR-H01",
+          "HAM-H03"
+        ],
+        [
+          "DOR-H01",
+          "HAM-H02"
+        ],
+        [
+          "DOR-H01",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "HAM-H04",
+          "WIL-H01"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H02"
+        ],
+        [
+          "SOM-H01",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H03",
+          "HAM-H02"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    }
+  },
+  "prior": {
+    "Main register": {
+      "30": {
+        "n": 1,
+        "frequency": {},
+        "n1": 0,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "60": {
+        "n": 4,
+        "frequency": {
+          "watch": 2,
+          "window": 1
+        },
+        "n1": 3,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "90": {
+        "n": 6,
+        "frequency": {
+          "watch": 3,
+          "window": 1
+        },
+        "n1": 4,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "180": {
+        "n": 9,
+        "frequency": {
+          "watch": 4,
+          "window": 1,
+          "medal": 1
+        },
+        "n1": 6,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "365": {
+        "n": 16,
+        "frequency": {
+          "watch": 7,
+          "window": 2,
+          "medal": 1
+        },
+        "n1": 10,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      }
+    },
+    "Original Home labels": {
+      "30": {
+        "n": 0,
+        "frequency": {},
+        "n1": 0,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "60": {
+        "n": 3,
+        "frequency": {
+          "watch": 2,
+          "window": 1
+        },
+        "n1": 3,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "90": {
+        "n": 5,
+        "frequency": {
+          "watch": 3,
+          "window": 1
+        },
+        "n1": 4,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "180": {
+        "n": 8,
+        "frequency": {
+          "watch": 4,
+          "window": 1,
+          "medal": 1
+        },
+        "n1": 6,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "365": {
+        "n": 12,
+        "frequency": {
+          "watch": 7,
+          "window": 1,
+          "medal": 1
+        },
+        "n1": 9,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      }
+    },
+    "Dorset main": {
+      "30": {
+        "n": 0,
+        "frequency": {},
+        "n1": 0,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "60": {
+        "n": 1,
+        "frequency": {
+          "window": 1
+        },
+        "n1": 1,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "90": {
+        "n": 3,
+        "frequency": {
+          "window": 1,
+          "watch": 1
+        },
+        "n1": 2,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "180": {
+        "n": 5,
+        "frequency": {
+          "window": 1,
+          "watch": 2
+        },
+        "n1": 3,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "365": {
+        "n": 8,
+        "frequency": {
+          "window": 1,
+          "watch": 4
+        },
+        "n1": 5,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      }
+    },
+    "Poole main": {
+      "30": {
+        "n": 0,
+        "frequency": {},
+        "n1": 0,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "60": {
+        "n": 0,
+        "frequency": {},
+        "n1": 0,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "90": {
+        "n": 0,
+        "frequency": {},
+        "n1": 0,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "180": {
+        "n": 0,
+        "frequency": {},
+        "n1": 0,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "365": {
+        "n": 1,
+        "frequency": {
+          "watch": 1
+        },
+        "n1": 1,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      }
+    },
+    "Wider sample": {
+      "30": {
+        "n": 1,
+        "frequency": {},
+        "n1": 0,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "60": {
+        "n": 4,
+        "frequency": {
+          "watch": 2,
+          "window": 1
+        },
+        "n1": 3,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "90": {
+        "n": 7,
+        "frequency": {
+          "watch": 3,
+          "window": 1
+        },
+        "n1": 4,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "180": {
+        "n": 13,
+        "frequency": {
+          "watch": 4,
+          "window": 1,
+          "grinder": 1,
+          "medal": 1
+        },
+        "n1": 7,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      },
+      "365": {
+        "n": 25,
+        "frequency": {
+          "watch": 8,
+          "window": 2,
+          "grinder": 1,
+          "medal": 1
+        },
+        "n1": 12,
+        "n2": 0,
+        "n3": 0,
+        "both": [],
+        "property_method": [],
+        "method_pair": []
+      }
+    }
+  },
+  "context": [
+    {
+      "day": "16 Feb 2025",
+      "when": "Early hours",
+      "kind": "Home",
+      "obs": "Electronics and knives taken. Sleeping occupants discovered the theft later. Fingerprint evidence and a recovery featured in the court account.",
+      "url": "https://news.dorset.police.uk/news-article/78a82c68-d0a2-f111-9d9d-6045bdd24049",
+      "quality": "Police",
+      "ref": ""
+    },
+    {
+      "day": "17–24 Feb 2025",
+      "when": "Multiple days",
+      "kind": "Home",
+      "obs": "Car and key taken. A screwdriver yielded DNA. Its role in entry was not established.",
+      "url": "https://purbeckgazette.co.uk/crime/dna-found-at-victims-home-links-burglar-to-crime-in-poole/",
+      "quality": "Court report",
+      "ref": ""
+    },
+    {
+      "day": "21 Jun 2025",
+      "when": "23:00–23:30",
+      "kind": "Two homes",
+      "obs": "Forced entry, no reported loss. Police believed the two incidents linked. One shared window.",
+      "url": "https://news.dorset.police.uk/news-article/c258e708-9055-f011-9d7d-6045bdd24049",
+      "quality": "Police",
+      "ref": "55250090600"
+    },
+    {
+      "day": "25 Jul 2025¹",
+      "when": "Night",
+      "kind": "Home",
+      "obs": "A report describes a hammer, door damage, a search and stolen jewellery. Police confirmed an investigation. The tool and prior knowledge were not confirmed by police.",
+      "url": "https://www.lbc.co.uk/article/harry-redknapp-dorset-poole-5Hjd89m_2/",
+      "quality": "Press",
+      "ref": ""
+    },
+    {
+      "day": "25–26 Aug 2025",
+      "when": "Overnight",
+      "kind": "Home",
+      "obs": "Bank cards among items taken. The follow-up reported a charge covering this case and charges in four others. Counted once here.",
+      "url": "https://news.dorset.police.uk/news-article/edbcc9da-4d8e-f011-9d82-6045bdd24049",
+      "quality": "Police",
+      "ref": "55250127452"
+    },
+    {
+      "day": "1–7 Jun 2026",
+      "when": "Multiple days",
+      "kind": "Home",
+      "obs": "Police considered a possible connection to suspicious access reported in September. That report date is not a second confirmed burglary date.",
+      "url": "https://news.dorset.police.uk/news-article/8d00de0b-e0b1-f111-9da0-6045bdd24049",
+      "quality": "Indexed police notice",
+      "ref": ""
+    },
+    {
+      "day": "27–30 Jun 2026",
+      "when": "14:00–08:30 across dates",
+      "kind": "Home and garage",
+      "obs": "Forced door and a reported extensive search. Sculpture, electronics, cycles and other items taken. No grinder mentioned.",
+      "url": "https://www.dorsetalert.co.uk/Alerts/A/465537/Local-Crime-Update---Canford-Cliffs",
+      "quality": "Indexed alert",
+      "ref": "55260096983"
+    },
+    {
+      "day": "13–14 Jul 2026",
+      "when": "18:00–10:48",
+      "kind": "Renovation",
+      "obs": "A key box was forced. Hand and power tools were stolen. This is a different safe category from a removed valuables safe.",
+      "url": "https://www.dorsetalert.co.uk/Alerts/A/470849/Local-Crime-Update---Canford-Cliffs",
+      "quality": "Indexed alert",
+      "ref": "Alert 470849"
+    },
+    {
+      "day": "21 Aug 2026",
+      "when": "14:38–14:58",
+      "kind": "Renovation",
+      "obs": "Forced door. Items carried away. This and the following entry have different references in the same bulletin.",
+      "url": "https://www.dorsetalert.co.uk/Alerts/A/488879/Local-Crime-Update---Branksome-West",
+      "quality": "Indexed alert",
+      "ref": "55260133107"
+    },
+    {
+      "day": "21–22 Aug 2026",
+      "when": "17:00–08:00",
+      "kind": "Development",
+      "obs": "Forced door. A grinder was on the list of tools stolen. No grinder use described.",
+      "url": "https://www.dorsetalert.co.uk/Alerts/A/488879/Local-Crime-Update---Branksome-West",
+      "quality": "Indexed alert",
+      "ref": "55260133170"
+    },
+    {
+      "day": "15 Sep 2026",
+      "when": "About 00:20",
+      "kind": "Business",
+      "obs": "A drive-through window was smashed. A till was stolen. Different setting and inventory.",
+      "url": "https://news.dorset.police.uk/news-article/00300c17-c4b5-f111-9da0-6045bdd24049",
+      "quality": "Police",
+      "ref": "55260144194"
+    },
+    {
+      "day": "19 Sep 2026",
+      "when": "00:00–03:00",
+      "kind": "Garage",
+      "obs": "Damage to gates and lighting. A garage was entered. No particular tool identified.",
+      "url": "https://www.dorsetalert.co.uk/Alerts/A/499006/Local-Crime-Update---Canford-Cliffs",
+      "quality": "Indexed alert",
+      "ref": "55260147039"
+    },
+    {
+      "day": "19 Nov 2026",
+      "when": "Around 09:00",
+      "kind": "Property",
+      "obs": "Jewellery taken. Method and tool unspecified.",
+      "url": "https://dorsetalert.co.uk/Alerts/A/531054/Witness-appeal-after-burglary",
+      "quality": "Indexed alert",
+      "ref": "55260181617"
+    },
+    {
+      "day": "28 Nov 2026",
+      "when": "About 20:10",
+      "kind": "Business",
+      "obs": "Shutter forced using a vehicle. Trading cards stolen.",
+      "url": "https://news.dorset.police.uk/news-article/fc7982b3-dbef-f111-9da4-6045bdd24049",
+      "quality": "Police",
+      "ref": "55260186694"
+    },
+    {
+      "day": "3–4 Dec 2026",
+      "when": "Overnight",
+      "kind": "Home",
+      "obs": "Damage to a window. Pressure washer and copper pipe among the items taken. Neither valuables from the reference nor a grinder specified.",
+      "url": "https://news.dorset.police.uk/news-article/8e38eb0a-d4f3-f111-9da6-6045bdd24049",
+      "quality": "Police",
+      "ref": "55260191546"
+    }
+  ],
+  "notes": {
+    "DOR-H02": "Watches and jewellery. Court coverage records forensic evidence. No clock time given.",
+    "DOR-H04": "Door forced. Watches and jewellery reported stolen. The 22-hour window is too broad to specify an hour.",
+    "DOR-H05": "Jewellery taken from a safe. Removal of the safe itself was not established.",
+    "DOR-H07": "Safe with jewellery and cash reported stolen. Source gives conflicting dates in January. Kept outside the main sample.",
+    "DOR-H08": "Occupied home, forced entry and threats. A demand to open a safe is reported separately. No confirmed removal. The first police call was later than the incident.",
+    "DOR-H12": "Watches and jewellery. No specific method reported.",
+    "DOR-01": "Linked case 1. Jewellery. Approximate value £3,000.",
+    "DOR-03": "Linked case 2. Jewellery. Approximate value £10,000.",
+    "DOR-04": "Linked case 3. Unspecified watch, cash and cards.",
+    "DOR-06": "Axe damage to doors. A safe and its contents taken. The contents are unspecified. Indexed alert 55260110035.",
+    "DOR-07": "Garage entry forced. A grinder was used on bicycle security. Bicycles and equipment stolen. Indexed alert 55260138318."
+  },
+  "poole_annual": {
+    "new": 383,
+    "old": 463,
+    "ratio": 0.8272138228941684,
+    "ci": [
+      0.7205814111118797,
+      0.9491911311459562
+    ],
+    "p_two_sided": 0.006572007736220135
+  },
+  "two_towns": {
+    "rate_ratio_contrast": 2.4177545691906004,
+    "p_two_sided": 0.3136262812345407
+  },
+  "time_variation": {
+    "0": {
+      "Inside": 27,
+      "Outside": 3,
+      "Partial": 10
+    },
+    "30": {
+      "Inside": 26,
+      "Outside": 3,
+      "Partial": 11
+    },
+    "60": {
+      "Inside": 26,
+      "Outside": 3,
+      "Partial": 11
+    }
+  },
+  "trial_grid": {
+    "30/7": {
+      "retrieved": 1,
+      "candidates": 17,
+      "series": {
+        "Poole 2026": 0,
+        "Dorset and Hampshire 2024": 0,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ]
+      ]
+    },
+    "30/14": {
+      "retrieved": 3,
+      "candidates": 34,
+      "series": {
+        "Poole 2026": 0,
+        "Dorset and Hampshire 2024": 2,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "30/21": {
+      "retrieved": 3,
+      "candidates": 51,
+      "series": {
+        "Poole 2026": 0,
+        "Dorset and Hampshire 2024": 2,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "30/30": {
+      "retrieved": 4,
+      "candidates": 74,
+      "series": {
+        "Poole 2026": 0,
+        "Dorset and Hampshire 2024": 3,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "SOM-04",
+          "DEV-05"
+        ],
+        [
+          "SOM-04",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-08",
+          "WIL-02"
+        ],
+        [
+          "DOR-05",
+          "HAM-06"
+        ],
+        [
+          "DOR-02",
+          "HAM-05"
+        ],
+        [
+          "DOR-02",
+          "DOR-01"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "HAM-03",
+          "DOR-H18"
+        ],
+        [
+          "HAM-03",
+          "DOR-01"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "DEV-H07",
+          "SOM-H06"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H24",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H23",
+          "HAM-H21"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H19"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "WIL-H05",
+          "DOR-H08"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H07"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "HAM-H04",
+          "WIL-H01"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "30/45": {
+      "retrieved": 5,
+      "candidates": 98,
+      "series": {
+        "Poole 2026": 1,
+        "Dorset and Hampshire 2024": 3,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "SOM-04",
+          "DEV-05"
+        ],
+        [
+          "SOM-04",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DOR-11"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-11"
+        ],
+        [
+          "DEV-05",
+          "DOR-09"
+        ],
+        [
+          "DOR-14",
+          "DOR-11"
+        ],
+        [
+          "DOR-14",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-08",
+          "WIL-02"
+        ],
+        [
+          "DOR-05",
+          "HAM-06"
+        ],
+        [
+          "DOR-02",
+          "HAM-05"
+        ],
+        [
+          "DOR-02",
+          "DOR-01"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "HAM-03",
+          "DOR-H18"
+        ],
+        [
+          "HAM-03",
+          "DOR-01"
+        ],
+        [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H30"
+        ],
+        [
+          "HAM-H32",
+          "HAM-H30"
+        ],
+        [
+          "HAM-H32",
+          "DEV-H07"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "HAM-H30",
+          "SOM-H06"
+        ],
+        [
+          "DEV-H07",
+          "SOM-H06"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "WIL-H10",
+          "DOR-H15"
+        ],
+        [
+          "DOR-H15",
+          "DEV-H06"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H24",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H23",
+          "HAM-H21"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H19"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H19"
+        ],
+        [
+          "HAM-H19",
+          "HAM-H18"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "WIL-H07",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H09",
+          "HAM-H16"
+        ],
+        [
+          "WIL-H05",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H08",
+          "HAM-H14"
+        ],
+        [
+          "HAM-H14",
+          "HAM-H12"
+        ],
+        [
+          "DOR-H06",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H08"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H07"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "DOR-H02",
+          "WIL-H03"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "DOR-H01",
+          "HAM-H04"
+        ],
+        [
+          "DOR-H01",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "HAM-H04",
+          "WIL-H01"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "60/7": {
+      "retrieved": 3,
+      "candidates": 19,
+      "series": {
+        "Poole 2026": 2,
+        "Dorset and Hampshire 2024": 0,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ]
+      ]
+    },
+    "60/14": {
+      "retrieved": 5,
+      "candidates": 36,
+      "series": {
+        "Poole 2026": 2,
+        "Dorset and Hampshire 2024": 2,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "60/21": {
+      "retrieved": 5,
+      "candidates": 53,
+      "series": {
+        "Poole 2026": 2,
+        "Dorset and Hampshire 2024": 2,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "60/30": {
+      "retrieved": 6,
+      "candidates": 76,
+      "series": {
+        "Poole 2026": 2,
+        "Dorset and Hampshire 2024": 3,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "SOM-04",
+          "DEV-05"
+        ],
+        [
+          "SOM-04",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-08",
+          "WIL-02"
+        ],
+        [
+          "DOR-05",
+          "HAM-06"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DOR-02",
+          "HAM-05"
+        ],
+        [
+          "DOR-02",
+          "DOR-01"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "HAM-03",
+          "DOR-H18"
+        ],
+        [
+          "HAM-03",
+          "DOR-01"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "DEV-H07",
+          "SOM-H06"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H24",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H23",
+          "HAM-H21"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H19"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "WIL-H05",
+          "DOR-H08"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H07"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "HAM-H04",
+          "WIL-H01"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "60/45": {
+      "retrieved": 6,
+      "candidates": 99,
+      "series": {
+        "Poole 2026": 2,
+        "Dorset and Hampshire 2024": 3,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "SOM-04",
+          "DEV-05"
+        ],
+        [
+          "SOM-04",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DOR-11"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-11"
+        ],
+        [
+          "DEV-05",
+          "DOR-09"
+        ],
+        [
+          "DOR-14",
+          "DOR-11"
+        ],
+        [
+          "DOR-14",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-08",
+          "WIL-02"
+        ],
+        [
+          "DOR-05",
+          "HAM-06"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DOR-02",
+          "HAM-05"
+        ],
+        [
+          "DOR-02",
+          "DOR-01"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "HAM-03",
+          "DOR-H18"
+        ],
+        [
+          "HAM-03",
+          "DOR-01"
+        ],
+        [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H30"
+        ],
+        [
+          "HAM-H32",
+          "HAM-H30"
+        ],
+        [
+          "HAM-H32",
+          "DEV-H07"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "HAM-H30",
+          "SOM-H06"
+        ],
+        [
+          "DEV-H07",
+          "SOM-H06"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "WIL-H10",
+          "DOR-H15"
+        ],
+        [
+          "DOR-H15",
+          "DEV-H06"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H24",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H23",
+          "HAM-H21"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H19"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H19"
+        ],
+        [
+          "HAM-H19",
+          "HAM-H18"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "WIL-H07",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H09",
+          "HAM-H16"
+        ],
+        [
+          "WIL-H05",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H08",
+          "HAM-H14"
+        ],
+        [
+          "HAM-H14",
+          "HAM-H12"
+        ],
+        [
+          "DOR-H06",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H08"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H07"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "DOR-H02",
+          "WIL-H03"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "DOR-H01",
+          "HAM-H04"
+        ],
+        [
+          "DOR-H01",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "HAM-H04",
+          "WIL-H01"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "90/7": {
+      "retrieved": 4,
+      "candidates": 23,
+      "series": {
+        "Poole 2026": 3,
+        "Dorset and Hampshire 2024": 0,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-04",
+          "DOR-01"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ]
+      ]
+    },
+    "90/14": {
+      "retrieved": 6,
+      "candidates": 40,
+      "series": {
+        "Poole 2026": 3,
+        "Dorset and Hampshire 2024": 2,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-04",
+          "DOR-01"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "90/21": {
+      "retrieved": 6,
+      "candidates": 57,
+      "series": {
+        "Poole 2026": 3,
+        "Dorset and Hampshire 2024": 2,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-04",
+          "DOR-01"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "90/30": {
+      "retrieved": 7,
+      "candidates": 80,
+      "series": {
+        "Poole 2026": 3,
+        "Dorset and Hampshire 2024": 3,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "SOM-04",
+          "DEV-05"
+        ],
+        [
+          "SOM-04",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-08",
+          "WIL-02"
+        ],
+        [
+          "DOR-05",
+          "HAM-06"
+        ],
+        [
+          "DOR-04",
+          "DOR-01"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DOR-02",
+          "HAM-05"
+        ],
+        [
+          "DOR-02",
+          "DOR-01"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "HAM-03",
+          "DOR-H18"
+        ],
+        [
+          "HAM-03",
+          "DOR-01"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "DEV-H07",
+          "SOM-H06"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H24",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H23",
+          "HAM-H21"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H19"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "WIL-H05",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H07"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "HAM-H04",
+          "WIL-H01"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "90/45": {
+      "retrieved": 7,
+      "candidates": 103,
+      "series": {
+        "Poole 2026": 3,
+        "Dorset and Hampshire 2024": 3,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "SOM-04",
+          "DEV-05"
+        ],
+        [
+          "SOM-04",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DOR-11"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-11"
+        ],
+        [
+          "DEV-05",
+          "DOR-09"
+        ],
+        [
+          "DOR-14",
+          "DOR-11"
+        ],
+        [
+          "DOR-14",
+          "DOR-10"
+        ],
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-08",
+          "WIL-02"
+        ],
+        [
+          "DOR-05",
+          "HAM-06"
+        ],
+        [
+          "DOR-04",
+          "DOR-01"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DOR-02",
+          "HAM-05"
+        ],
+        [
+          "DOR-02",
+          "DOR-01"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "HAM-03",
+          "DOR-H18"
+        ],
+        [
+          "HAM-03",
+          "DOR-01"
+        ],
+        [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H30"
+        ],
+        [
+          "HAM-H32",
+          "HAM-H30"
+        ],
+        [
+          "HAM-H32",
+          "DEV-H07"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "HAM-H30",
+          "SOM-H06"
+        ],
+        [
+          "DEV-H07",
+          "SOM-H06"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "WIL-H10",
+          "DOR-H15"
+        ],
+        [
+          "DOR-H15",
+          "DEV-H06"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H24",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H23",
+          "HAM-H21"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H19"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H19"
+        ],
+        [
+          "HAM-H19",
+          "HAM-H18"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "WIL-H07",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H09",
+          "HAM-H16"
+        ],
+        [
+          "WIL-H05",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H08",
+          "HAM-H14"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H14",
+          "HAM-H12"
+        ],
+        [
+          "DOR-H06",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H08"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H07"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "DOR-H02",
+          "WIL-H03"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "DOR-H01",
+          "HAM-H04"
+        ],
+        [
+          "DOR-H01",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "HAM-H04",
+          "WIL-H01"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "120/7": {
+      "retrieved": 4,
+      "candidates": 25,
+      "series": {
+        "Poole 2026": 3,
+        "Dorset and Hampshire 2024": 0,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-04",
+          "DOR-01"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ]
+      ]
+    },
+    "120/14": {
+      "retrieved": 6,
+      "candidates": 42,
+      "series": {
+        "Poole 2026": 3,
+        "Dorset and Hampshire 2024": 2,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-04",
+          "DOR-01"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "120/21": {
+      "retrieved": 6,
+      "candidates": 59,
+      "series": {
+        "Poole 2026": 3,
+        "Dorset and Hampshire 2024": 2,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-04",
+          "DOR-01"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "120/30": {
+      "retrieved": 7,
+      "candidates": 82,
+      "series": {
+        "Poole 2026": 3,
+        "Dorset and Hampshire 2024": 3,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "SOM-04",
+          "DEV-05"
+        ],
+        [
+          "SOM-04",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-08",
+          "WIL-02"
+        ],
+        [
+          "DOR-05",
+          "HAM-06"
+        ],
+        [
+          "DOR-04",
+          "DOR-01"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DOR-02",
+          "HAM-05"
+        ],
+        [
+          "DOR-02",
+          "DOR-01"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "HAM-03",
+          "DOR-H18"
+        ],
+        [
+          "HAM-03",
+          "DOR-01"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "DEV-H07",
+          "SOM-H06"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H24",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H23",
+          "HAM-H21"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H19"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "WIL-H05",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H08"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H07"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H08"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "HAM-H04",
+          "WIL-H01"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    },
+    "120/45": {
+      "retrieved": 7,
+      "candidates": 105,
+      "series": {
+        "Poole 2026": 3,
+        "Dorset and Hampshire 2024": 3,
+        "Farnborough 2025": 1
+      },
+      "pair_ids": [
+        [
+          "SOM-04",
+          "DEV-06"
+        ],
+        [
+          "SOM-04",
+          "DEV-05"
+        ],
+        [
+          "SOM-04",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DEV-05"
+        ],
+        [
+          "DEV-06",
+          "DOR-14"
+        ],
+        [
+          "DEV-06",
+          "DOR-11"
+        ],
+        [
+          "DEV-05",
+          "DOR-14"
+        ],
+        [
+          "DEV-05",
+          "DOR-11"
+        ],
+        [
+          "DEV-05",
+          "DOR-09"
+        ],
+        [
+          "DOR-14",
+          "DOR-11"
+        ],
+        [
+          "DOR-14",
+          "DOR-10"
+        ],
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "DOR-11",
+          "DOR-10"
+        ],
+        [
+          "DOR-11",
+          "DOR-09"
+        ],
+        [
+          "DOR-08",
+          "WIL-02"
+        ],
+        [
+          "DOR-05",
+          "HAM-06"
+        ],
+        [
+          "DOR-04",
+          "DOR-01"
+        ],
+        [
+          "DOR-04",
+          "DOR-03"
+        ],
+        [
+          "DOR-02",
+          "HAM-05"
+        ],
+        [
+          "DOR-02",
+          "DOR-01"
+        ],
+        [
+          "DOR-02",
+          "DOR-03"
+        ],
+        [
+          "HAM-05",
+          "HAM-03"
+        ],
+        [
+          "HAM-03",
+          "DOR-H18"
+        ],
+        [
+          "HAM-03",
+          "DOR-01"
+        ],
+        [
+          "DOR-H18",
+          "DEV-H08"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H33"
+        ],
+        [
+          "DEV-H08",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H30"
+        ],
+        [
+          "HAM-H32",
+          "HAM-H30"
+        ],
+        [
+          "HAM-H32",
+          "DEV-H07"
+        ],
+        [
+          "HAM-H30",
+          "DEV-H07"
+        ],
+        [
+          "HAM-H30",
+          "SOM-H06"
+        ],
+        [
+          "DEV-H07",
+          "SOM-H06"
+        ],
+        [
+          "DOR-H17",
+          "WIL-H11"
+        ],
+        [
+          "DOR-H16",
+          "WIL-H10"
+        ],
+        [
+          "WIL-H10",
+          "DOR-H15"
+        ],
+        [
+          "DOR-H15",
+          "DEV-H06"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H27"
+        ],
+        [
+          "HAM-H28",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H27",
+          "HAM-H26"
+        ],
+        [
+          "HAM-H24",
+          "HAM-H01"
+        ],
+        [
+          "HAM-H24",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H12"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H13"
+        ],
+        [
+          "HAM-H01",
+          "DOR-H14"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H13"
+        ],
+        [
+          "DOR-H12",
+          "DOR-H14"
+        ],
+        [
+          "HAM-H23",
+          "HAM-H21"
+        ],
+        [
+          "WIL-H08",
+          "DEV-H03"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H20"
+        ],
+        [
+          "WIL-H08",
+          "HAM-H19"
+        ],
+        [
+          "HAM-H20",
+          "HAM-H19"
+        ],
+        [
+          "HAM-H19",
+          "HAM-H18"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H17"
+        ],
+        [
+          "WIL-H07",
+          "HAM-H18"
+        ],
+        [
+          "WIL-H07",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H17",
+          "HAM-H18"
+        ],
+        [
+          "HAM-H17",
+          "DOR-H11"
+        ],
+        [
+          "HAM-H18",
+          "DOR-H11"
+        ],
+        [
+          "DEV-H02",
+          "DOR-H09"
+        ],
+        [
+          "DOR-H09",
+          "HAM-H16"
+        ],
+        [
+          "WIL-H05",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H08",
+          "HAM-H14"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H14",
+          "HAM-H12"
+        ],
+        [
+          "DOR-H06",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H05"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H11"
+        ],
+        [
+          "HAM-H12",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H12",
+          "HAM-H08"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H04"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H05",
+          "HAM-H08"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H11",
+          "DOR-H04"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H10"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H11",
+          "HAM-H07"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H10"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H09"
+        ],
+        [
+          "DOR-H04",
+          "HAM-H08"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H02"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H09"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H08"
+        ],
+        [
+          "HAM-H10",
+          "HAM-H07"
+        ],
+        [
+          "HAM-H09",
+          "HAM-H08"
+        ],
+        [
+          "DEV-H11",
+          "DOR-H02"
+        ],
+        [
+          "DOR-H02",
+          "WIL-H03"
+        ],
+        [
+          "HAM-H06",
+          "WIL-H02"
+        ],
+        [
+          "DOR-H01",
+          "HAM-H04"
+        ],
+        [
+          "DOR-H01",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "SOM-H01"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H04",
+          "HAM-H02"
+        ],
+        [
+          "HAM-H04",
+          "WIL-H01"
+        ],
+        [
+          "SOM-H01",
+          "HAM-H03"
+        ],
+        [
+          "HAM-H03",
+          "WIL-H01"
+        ],
+        [
+          "HAM-H02",
+          "WIL-H01"
+        ],
+        [
+          "DOR-01",
+          "DOR-03"
+        ],
+        [
+          "DOR-H13",
+          "DOR-H14"
+        ]
+      ]
+    }
+  }
+}

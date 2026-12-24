@@ -1,0 +1,1380 @@
+{
+  "counts": {
+    "Main register, original coding": [
+      79,
+      41,
+      23,
+      11
+    ],
+    "Main register, reviewed coding": [
+      79,
+      48,
+      23,
+      12
+    ],
+    "Main, excluding Stalbridge": [
+      76,
+      45,
+      21,
+      10
+    ],
+    "Main, one row per first source URL": [
+      77,
+      46,
+      23,
+      12
+    ],
+    "Main, original Home labels": [
+      54,
+      38,
+      13,
+      9
+    ],
+    "Main, Home excluding both uncertain premises": [
+      52,
+      36,
+      11,
+      7
+    ],
+    "Main, Dorset only": [
+      21,
+      15,
+      4,
+      3
+    ],
+    "Main, Dorset in 2026": [
+      8,
+      4,
+      4,
+      3
+    ],
+    "Wider register, including lower certainty": [
+      99,
+      52,
+      28,
+      13
+    ]
+  },
+  "timing": [
+    {
+      "choices": 20,
+      "gaps": [
+        [
+          249,
+          256
+        ],
+        [
+          71,
+          75
+        ]
+      ],
+      "shared_weekday": 0,
+      "even_spacing": 0
+    },
+    {
+      "choices": 120,
+      "gaps": [
+        [
+          103,
+          111
+        ],
+        [
+          141,
+          150
+        ],
+        [
+          71,
+          75
+        ]
+      ],
+      "shared_weekday": 0,
+      "even_spacing": 0
+    }
+  ],
+  "comparisons": [
+    {
+      "ids": [
+        "DOR-H18",
+        "Context"
+      ],
+      "days": [
+        103,
+        111
+      ],
+      "shared": [
+        "jewellery"
+      ],
+      "jaccard": "1/4",
+      "drop_j": "0"
+    },
+    {
+      "ids": [
+        "DOR-H18",
+        "DOR-08"
+      ],
+      "days": [
+        249,
+        256
+      ],
+      "shared": [
+        "jewellery"
+      ],
+      "jaccard": "1/4",
+      "drop_j": "0"
+    },
+    {
+      "ids": [
+        "DOR-H18",
+        "DOR-14"
+      ],
+      "days": [
+        324,
+        327
+      ],
+      "shared": [
+        "jewellery"
+      ],
+      "jaccard": "1/5",
+      "drop_j": "0"
+    },
+    {
+      "ids": [
+        "Context",
+        "DOR-08"
+      ],
+      "days": [
+        141,
+        150
+      ],
+      "shared": [
+        "jewellery"
+      ],
+      "jaccard": "1/3",
+      "drop_j": "0"
+    },
+    {
+      "ids": [
+        "Context",
+        "DOR-14"
+      ],
+      "days": [
+        216,
+        221
+      ],
+      "shared": [
+        "jewellery"
+      ],
+      "jaccard": "1/4",
+      "drop_j": "0"
+    },
+    {
+      "ids": [
+        "DOR-08",
+        "DOR-14"
+      ],
+      "days": [
+        71,
+        75
+      ],
+      "shared": [
+        "jewellery",
+        "safe / taken"
+      ],
+      "jaccard": "2/3",
+      "drop_j": "1/2"
+    }
+  ],
+  "replacements": {
+    "All earlier records": {
+      "n": 70,
+      "observed": 0.225,
+      "higher": 35,
+      "equal": 13,
+      "at_least": 48
+    },
+    "Dorset only": {
+      "n": 15,
+      "observed": 0.225,
+      "higher": 7,
+      "equal": 3,
+      "at_least": 10
+    },
+    "Same number of features as December": {
+      "n": 15,
+      "observed": 0.225,
+      "higher": 1,
+      "equal": 13,
+      "at_least": 14
+    },
+    "Earlier, no reported safe theft": {
+      "n": 51,
+      "observed": 0.225,
+      "higher": 16,
+      "equal": 13,
+      "at_least": 29
+    },
+    "Previous 365 days before August": {
+      "n": 14,
+      "observed": 0.225,
+      "higher": 6,
+      "equal": 2,
+      "at_least": 8
+    },
+    "Original jewellery coding": {
+      "n": 70,
+      "observed": 0.225,
+      "higher": 32,
+      "equal": 12,
+      "at_least": 44
+    },
+    "Rare features given more weight": {
+      "n": 70,
+      "observed": 0.08619987471934801,
+      "higher": 44,
+      "equal": 0,
+      "at_least": 44
+    },
+    "Property categories only": {
+      "n": 70,
+      "observed": 0.25,
+      "higher": 43,
+      "equal": 7,
+      "at_least": 50
+    },
+    "Jewellery omitted": {
+      "n": 70,
+      "observed": 0.0,
+      "higher": 19,
+      "equal": 51,
+      "at_least": 70
+    }
+  },
+  "pair_controls": {
+    "All other primary rows": {
+      "n": 2926,
+      "higher": 224,
+      "equal": 252,
+      "at_least": 476
+    },
+    "Other safe thefts": {
+      "n": 210,
+      "higher": 26,
+      "equal": 9,
+      "at_least": 35
+    },
+    "Other safe and jewellery thefts": {
+      "n": 45,
+      "higher": 13,
+      "equal": 5,
+      "at_least": 18
+    }
+  },
+  "thresholds": {
+    "30": {
+      "min": {
+        "pairs": 3,
+        "hits": 0,
+        "value": 0.10714285714285714,
+        "exact": "3/28",
+        "eligible": [
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ]
+        ]
+      },
+      "max": {
+        "pairs": 3,
+        "hits": 0,
+        "value": 0.10714285714285714,
+        "exact": "3/28",
+        "eligible": [
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ]
+        ]
+      }
+    },
+    "60": {
+      "min": {
+        "pairs": 3,
+        "hits": 0,
+        "value": 0.10714285714285714,
+        "exact": "3/28",
+        "eligible": [
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ]
+        ]
+      },
+      "max": {
+        "pairs": 3,
+        "hits": 0,
+        "value": 0.10714285714285714,
+        "exact": "3/28",
+        "eligible": [
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ]
+        ]
+      }
+    },
+    "70": {
+      "min": {
+        "pairs": 3,
+        "hits": 0,
+        "value": 0.10714285714285714,
+        "exact": "3/28",
+        "eligible": [
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ]
+        ]
+      },
+      "max": {
+        "pairs": 3,
+        "hits": 0,
+        "value": 0.10714285714285714,
+        "exact": "3/28",
+        "eligible": [
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ]
+        ]
+      }
+    },
+    "71": {
+      "min": {
+        "pairs": 4,
+        "hits": 1,
+        "value": 0.21428571428571427,
+        "exact": "3/14",
+        "eligible": [
+          [
+            "DOR-08",
+            "DOR-14"
+          ],
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ]
+        ]
+      },
+      "max": {
+        "pairs": 3,
+        "hits": 0,
+        "value": 0.10714285714285714,
+        "exact": "3/28",
+        "eligible": [
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ]
+        ]
+      }
+    },
+    "73": {
+      "min": {
+        "pairs": 4,
+        "hits": 1,
+        "value": 0.21428571428571427,
+        "exact": "3/14",
+        "eligible": [
+          [
+            "DOR-08",
+            "DOR-14"
+          ],
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ]
+        ]
+      },
+      "max": {
+        "pairs": 3,
+        "hits": 0,
+        "value": 0.10714285714285714,
+        "exact": "3/28",
+        "eligible": [
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ]
+        ]
+      }
+    },
+    "75": {
+      "min": {
+        "pairs": 4,
+        "hits": 1,
+        "value": 0.21428571428571427,
+        "exact": "3/14",
+        "eligible": [
+          [
+            "DOR-08",
+            "DOR-14"
+          ],
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ]
+        ]
+      },
+      "max": {
+        "pairs": 4,
+        "hits": 1,
+        "value": 0.21428571428571427,
+        "exact": "3/14",
+        "eligible": [
+          [
+            "DOR-08",
+            "DOR-14"
+          ],
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ]
+        ]
+      }
+    },
+    "90": {
+      "min": {
+        "pairs": 6,
+        "hits": 1,
+        "value": 0.21428571428571427,
+        "exact": "3/14",
+        "eligible": [
+          [
+            "DOR-08",
+            "DOR-14"
+          ],
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H05",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ]
+        ]
+      },
+      "max": {
+        "pairs": 6,
+        "hits": 1,
+        "value": 0.21428571428571427,
+        "exact": "3/14",
+        "eligible": [
+          [
+            "DOR-08",
+            "DOR-14"
+          ],
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H05",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ]
+        ]
+      }
+    },
+    "120": {
+      "min": {
+        "pairs": 8,
+        "hits": 1,
+        "value": 0.21428571428571427,
+        "exact": "3/14",
+        "eligible": [
+          [
+            "DOR-08",
+            "DOR-14"
+          ],
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H05",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H05"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H04"
+          ]
+        ]
+      },
+      "max": {
+        "pairs": 8,
+        "hits": 1,
+        "value": 0.21428571428571427,
+        "exact": "3/14",
+        "eligible": [
+          [
+            "DOR-08",
+            "DOR-14"
+          ],
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "DOR-H05",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H05"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H04"
+          ]
+        ]
+      }
+    },
+    "180": {
+      "min": {
+        "pairs": 11,
+        "hits": 1,
+        "value": 0.2479591836734694,
+        "exact": "243/980",
+        "eligible": [
+          [
+            "DOR-08",
+            "DOR-14"
+          ],
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "HAM-H11",
+            "HAM-H16"
+          ],
+          [
+            "DOR-H05",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H05"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H04"
+          ],
+          [
+            "HAM-H06",
+            "HAM-H07"
+          ]
+        ]
+      },
+      "max": {
+        "pairs": 11,
+        "hits": 1,
+        "value": 0.2479591836734694,
+        "exact": "243/980",
+        "eligible": [
+          [
+            "DOR-08",
+            "DOR-14"
+          ],
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "HAM-H11",
+            "HAM-H16"
+          ],
+          [
+            "DOR-H05",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H05"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H04"
+          ],
+          [
+            "HAM-H06",
+            "HAM-H07"
+          ]
+        ]
+      }
+    },
+    "365": {
+      "min": {
+        "pairs": 15,
+        "hits": 1,
+        "value": 0.2816326530612245,
+        "exact": "69/245",
+        "eligible": [
+          [
+            "DOR-08",
+            "DOR-14"
+          ],
+          [
+            "DOR-14",
+            "DOR-H18"
+          ],
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "DOR-08",
+            "DOR-H18"
+          ],
+          [
+            "DEV-H06",
+            "DEV-H08"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "HAM-H09",
+            "HAM-H20"
+          ],
+          [
+            "HAM-H11",
+            "HAM-H16"
+          ],
+          [
+            "DOR-H05",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H05"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H04"
+          ],
+          [
+            "HAM-H06",
+            "HAM-H07"
+          ]
+        ]
+      },
+      "max": {
+        "pairs": 15,
+        "hits": 1,
+        "value": 0.2816326530612245,
+        "exact": "69/245",
+        "eligible": [
+          [
+            "DOR-08",
+            "DOR-14"
+          ],
+          [
+            "DOR-14",
+            "DOR-H18"
+          ],
+          [
+            "DOR-10",
+            "DOR-11"
+          ],
+          [
+            "DOR-08",
+            "DOR-H18"
+          ],
+          [
+            "DEV-H06",
+            "DEV-H08"
+          ],
+          [
+            "HAM-H32",
+            "HAM-H33"
+          ],
+          [
+            "HAM-H09",
+            "HAM-H20"
+          ],
+          [
+            "HAM-H11",
+            "HAM-H16"
+          ],
+          [
+            "DOR-H05",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H08"
+          ],
+          [
+            "DOR-H04",
+            "DOR-H05"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H05"
+          ],
+          [
+            "DOR-H02",
+            "DOR-H04"
+          ],
+          [
+            "HAM-H06",
+            "HAM-H07"
+          ]
+        ]
+      }
+    }
+  },
+  "variants": {
+    "Dorset 2026": {
+      "pairs": 2,
+      "hits": 1,
+      "value": 0.21428571428571427,
+      "exact": "3/14",
+      "eligible": [
+        [
+          "DOR-08",
+          "DOR-14"
+        ],
+        [
+          "DOR-10",
+          "DOR-11"
+        ]
+      ]
+    },
+    "Dorset 2026 plus March context": {
+      "pairs": 2,
+      "hits": 1,
+      "value": 0.16666666666666666,
+      "exact": "1/6",
+      "eligible": [
+        [
+          "DOR-08",
+          "DOR-14"
+        ],
+        [
+          "DOR-10",
+          "DOR-11"
+        ]
+      ]
+    },
+    "Dorset 2026, safe thefts only": {
+      "pairs": 1,
+      "hits": 1,
+      "value": 0.5,
+      "exact": "1/2",
+      "eligible": [
+        [
+          "DOR-08",
+          "DOR-14"
+        ]
+      ]
+    },
+    "Dorset 2026, one row per first URL": {
+      "pairs": 1,
+      "hits": 1,
+      "value": 0.14285714285714285,
+      "exact": "1/7",
+      "eligible": [
+        [
+          "DOR-08",
+          "DOR-14"
+        ]
+      ]
+    },
+    "Dorset 2026, separate first URLs": {
+      "pairs": 1,
+      "hits": 1,
+      "value": 0.10714285714285714,
+      "exact": "3/28",
+      "eligible": [
+        [
+          "DOR-08",
+          "DOR-14"
+        ]
+      ]
+    },
+    "Five counties, all years pooled": {
+      "pairs": 6,
+      "hits": 1,
+      "value": 0.11925462981155097,
+      "exact": "34327239/287848271",
+      "eligible": [
+        [
+          "DOR-08",
+          "DOR-14"
+        ],
+        [
+          "DOR-10",
+          "DOR-11"
+        ],
+        [
+          "HAM-H32",
+          "HAM-H33"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H05"
+        ]
+      ]
+    },
+    "Five counties, within county": {
+      "pairs": 6,
+      "hits": 1,
+      "value": 0.08867632791656561,
+      "exact": "29249/329840",
+      "eligible": [
+        [
+          "DOR-08",
+          "DOR-14"
+        ],
+        [
+          "DOR-10",
+          "DOR-11"
+        ],
+        [
+          "HAM-H32",
+          "HAM-H33"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H05"
+        ]
+      ]
+    },
+    "Five counties, within county and year": {
+      "pairs": 6,
+      "hits": 1,
+      "value": 0.21428571428571427,
+      "exact": "3/14",
+      "eligible": [
+        [
+          "DOR-08",
+          "DOR-14"
+        ],
+        [
+          "DOR-10",
+          "DOR-11"
+        ],
+        [
+          "HAM-H32",
+          "HAM-H33"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H05"
+        ]
+      ]
+    },
+    "Five counties, one row per first URL": {
+      "pairs": 4,
+      "hits": 1,
+      "value": 0.14285714285714285,
+      "exact": "1/7",
+      "eligible": [
+        [
+          "DOR-H04",
+          "DOR-H05"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H08"
+        ],
+        [
+          "DOR-08",
+          "DOR-14"
+        ]
+      ]
+    },
+    "Five counties, police source": {
+      "pairs": 3,
+      "hits": 1,
+      "value": 0.2,
+      "exact": "1/5",
+      "eligible": [
+        [
+          "DOR-08",
+          "DOR-14"
+        ],
+        [
+          "DOR-10",
+          "DOR-11"
+        ],
+        [
+          "HAM-H32",
+          "HAM-H33"
+        ]
+      ]
+    },
+    "Wider sample, county and year": {
+      "pairs": 9,
+      "hits": 1,
+      "value": 0.13333333333333333,
+      "exact": "2/15",
+      "eligible": [
+        [
+          "DOR-08",
+          "DOR-14"
+        ],
+        [
+          "DOR-10",
+          "DOR-11"
+        ],
+        [
+          "HAM-H32",
+          "HAM-H33"
+        ],
+        [
+          "DOR-H07",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H08"
+        ],
+        [
+          "DOR-H05",
+          "DOR-H07"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H07"
+        ],
+        [
+          "DOR-H04",
+          "DOR-H05"
+        ]
+      ]
+    }
+  },
+  "alternatives": {
+    "safe / taken": {
+      "value": 0.21428571428571427,
+      "exact": "3/14",
+      "observed": [
+        [
+          "DOR-14",
+          "DOR-08"
+        ]
+      ]
+    },
+    "watch / taken": {
+      "value": 0.9166666666666666,
+      "exact": "11/12",
+      "observed": [
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ]
+      ]
+    },
+    "medal / taken": {
+      "value": 0.0,
+      "exact": "0",
+      "observed": []
+    },
+    "safe / taken+watch / taken+medal / taken": {
+      "value": 0.9345238095238095,
+      "exact": "157/168",
+      "observed": [
+        [
+          "DOR-14",
+          "DOR-08"
+        ],
+        [
+          "HAM-H33",
+          "HAM-H32"
+        ],
+        [
+          "DOR-H08",
+          "DOR-H04"
+        ]
+      ]
+    }
+  },
+  "fixed_pair": {
+    "Dorset 2026": "3/28",
+    "Dorset + March": "1/12",
+    "Dorset safe subset": "1/2",
+    "Primary": "22/1027",
+    "All Dorset": "1/70"
+  },
+  "annual": {
+    "new": 6,
+    "old": 3,
+    "ratio": 2.0,
+    "ci": [
+      0.4271342151363714,
+      12.359226824499896
+    ],
+    "p_two_sided": 0.5078125
+  },
+  "feature_counts": {
+    "jewellery": 48,
+    "forced entry": 17,
+    "safe / taken": 23,
+    "watch / taken": 48,
+    "window damage": 4,
+    "cash": 16,
+    "medal / taken": 6,
+    "safe / attempt": 2,
+    "bags": 5,
+    "grinder / reported use on safe": 1,
+    "safe / contents": 4,
+    "grinder / reported use during entry": 1,
+    "safe / damaged": 1
+  },
+  "recode": {
+    "DEV-05": "Chain, diamond ring and brooch",
+    "DEV-H08": "Pearl necklace in the inventory",
+    "HAM-H25": "Gemstone ring",
+    "SOM-H01": "Two rings",
+    "WIL-H02": "Police mention jewellery in the victim’s property",
+    "SOM-H06": "Two gold chains",
+    "DOR-H01": "Necklaces and rings in a box"
+  },
+  "within_year": {
+    "DOR-H18": [
+      "jewellery"
+    ],
+    "DOR-H17": [],
+    "DOR-H16": [
+      "jewellery"
+    ],
+    "DOR-H15": [
+      "jewellery"
+    ]
+  },
+  "eligible_triples": [
+    {
+      "ids": [
+        "DOR-H02",
+        "DOR-H04",
+        "DOR-H05"
+      ],
+      "common": [
+        "jewellery"
+      ],
+      "later_pair": [
+        "jewellery"
+      ]
+    },
+    {
+      "ids": [
+        "DOR-H02",
+        "DOR-H04",
+        "DOR-H08"
+      ],
+      "common": [
+        "jewellery",
+        "watch / taken"
+      ],
+      "later_pair": [
+        "forced entry",
+        "jewellery",
+        "watch / taken"
+      ]
+    },
+    {
+      "ids": [
+        "DOR-H02",
+        "DOR-H05",
+        "DOR-H08"
+      ],
+      "common": [
+        "jewellery"
+      ],
+      "later_pair": [
+        "jewellery"
+      ]
+    },
+    {
+      "ids": [
+        "DOR-H04",
+        "DOR-H05",
+        "DOR-H08"
+      ],
+      "common": [
+        "jewellery"
+      ],
+      "later_pair": [
+        "jewellery"
+      ]
+    },
+    {
+      "ids": [
+        "DOR-H18",
+        "DOR-08",
+        "DOR-14"
+      ],
+      "common": [
+        "jewellery"
+      ],
+      "later_pair": [
+        "jewellery",
+        "safe / taken"
+      ]
+    }
+  ],
+  "bridges": {
+    "watch and medal": [
+      "DOR-H18",
+      "DEV-H08"
+    ],
+    "watch and safe": [
+      "WIL-H08",
+      "DEV-H02",
+      "WIL-H02"
+    ],
+    "medal and safe": [],
+    "watch and medal and safe": []
+  },
+  "disclosure_sensitivity": {
+    "January renewal included": 0.225,
+    "December initial statement only": 0.2916666666666667,
+    "March, if the suspected losses count": 0.2916666666666667,
+    "Hypothetical addition of safe to December": 0.45
+  }
+}

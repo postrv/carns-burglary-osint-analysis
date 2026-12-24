@@ -1,0 +1,105 @@
+id,scope,window,clock_start_minute,duration_minutes,state,reported_reference_categories,source
+DOR-15,Reference,16:00 to 10:15 next day,960,1095,Inside,grinder | medal | watch | window,https://crimestoppers-uk.org/news-media/news/2026/dec/reward-of-up-to-50-000-offered-for-safe-return-of-war-veteran-al-carns%E2%80%99-stolen-medals
+SOM-04,Primary,22:30 to 06:30,1350,480,Inside,,https://www.itv.com/news/westcountry/2026-12-02/somerset-jeweller-left-to-rebuild-livelihood-after-robbery
+DEV-06,Primary,14:00 to 10:30 two days later,840,2670,Full day or longer,watch,https://www.creditoncourier.co.uk/news/999/mid-devon-couples-home-burgled-ps110000-stolen-974491
+DEV-05,Primary,Around 23:15,1395,0,Inside,watch,https://news.devon-cornwall.police.uk/news-article/18fc81a1-f6dc-f111-9da2-6045bdd24049
+DOR-14,Primary,Evening,,,No single clock interval,window,https://news.dorset.police.uk/news-article/3657f055-e1d9-f111-9da2-6045bdd24049
+HAM-07,Broad only,About 22:20,1340,0,Inside,,https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/october/appeal-for-witnesses-and-information-following-business-burglary-in-eastleigh/
+DOR-11,Primary,,,,No single clock interval,watch,https://news.dorset.police.uk/news-article/1f48d414-ccd2-f111-9da2-6045bdd24049
+DOR-10,Primary,,,,No single clock interval,,https://news.dorset.police.uk/news-article/1f48d414-ccd2-f111-9da2-6045bdd24049
+DOR-09,Primary,Around 05:00,300,0,Inside,watch,https://news.dorset.police.uk/news-article/db8af1e8-1eb8-f111-9da0-6045bdd24049
+WIL-03,Broad only,Approx. 12:25,745,0,Outside,,https://salisburyandavon.co.uk/thousands-stolen-from-salisbury-post-office-safe/
+DOR-08,Primary,,,,No single clock interval,,https://news.dorset.police.uk/news-article/3e767f35-0ea2-f111-9d9d-6045bdd24049
+DOR-07,Broad only,09:00 on first date to 11:00 on last,540,31800,Full day or longer,grinder,https://www.dorsetalert.co.uk/Alerts/A/491865/Local-Crime-Update---Penn-Hill
+WIL-02,Primary,Approx. 22:45,1365,0,Inside,medal,https://www.wiltshire999s.co.uk/wedding-ring-stolen-brinkworth-burglary/
+DOR-06,Broad only,23:45 to 03:21 next day,1425,216,Inside,,https://www.dorsetalert.co.uk/Alerts/A/473308/Local-Crime-Update---Canford-Heath-East
+DOR-05,Primary,While occupants slept,,,No single clock interval,watch,https://live.bournemouthone.com/site/news/7880
+WIL-01,Primary,Early hours,,,No single clock interval,,https://salisburyandavon.co.uk/man-sentenced-after-break-in-at-salisbury-nightclub/
+HAM-06,Primary,,,,No single clock interval,watch,https://www.hampshire.police.uk/news/hampshire/news/news/2026/june/man-46-charged-with-burglary-in-basingstoke/
+SOM-03,Broad only,Around 02:00 BST,120,0,Inside,,https://www.bbc.co.uk/news/articles/cx21550qdv9o
+SOM-02,Broad only,,,,No single clock interval,,https://www.avonandsomerset.police.uk/news/2026/06/appeal-after-silverware-stolen-in-north-somerset-church-burglary/
+DOR-04,Primary,Evening,,,No single clock interval,watch,https://dorsetgazette.co.uk/story/383/burglar-jailed-following-investigation-by-forces-neighbourhood-crime-team
+DOR-03,Context,Evening,,,No single clock interval,,https://dorsetgazette.co.uk/story/383/burglar-jailed-following-investigation-by-forces-neighbourhood-crime-team
+DOR-02,Primary,,,,No single clock interval,,https://blackmorevale.net/jewellery-and-safe-taken-in-thornford-burglary/
+DEV-02,Broad only,Around 22:00,1320,0,Inside,watch,https://burglaries.uk/2026/06/30/burglary-at-an-auction-house-in-plymouth/
+DOR-01,Context,Afternoon,,,No single clock interval,,https://dorsetgazette.co.uk/story/383/burglar-jailed-following-investigation-by-forces-neighbourhood-crime-team
+HAM-05,Primary,18:30–08:00,1110,810,Inside,window,https://www.portsmouth.co.uk/news/crime/waterlooville-vets-window-smashed-and-ps200-stolen-5500100
+DEV-01,Broad only,Around 01:00,60,0,Inside,,https://news.devon-cornwall.police.uk/news-article/65ffe397-3980-f111-9d99-6045bdd24049
+HAM-03,Primary,22:40–22:55,1360,15,Inside,,https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/january/appeal-for-witnesses-and-cctv-following-horton-heath-burglary/
+HAM-02,Broad only,17:24–19:50,1044,146,Inside,,https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/january/appeal-for-witnesses-and-information-following-business-burglary-in-eastleigh/
+DOR-H18,Primary,,,,No single clock interval,medal | watch,https://news.dorset.police.uk/news-article/55b640fe-47ea-f011-9d8a-6045bdd24049
+DEV-H10,Primary,Around 20:30,1230,0,Inside,,https://www.middevonadvertiser.co.uk/news/safe-stolen-from-pub-as-police-seek-witnesses-854353
+DEV-H08,Primary,11:00–14:00,660,180,Outside,medal | watch,https://www.hellorayo.co.uk/greatest-hits/plymouth/news/police-appeal-after-high-value-burglary-in-plymouth
+HAM-H33,Primary,,,,No single clock interval,watch,https://www.hampshire.police.uk/news/hampshire/news/news/2026/june/burglar-63-jailed-for-stealing-jewellery-watches-and-cash-from-homes-in-farnborough/
+HAM-H32,Primary,,,,No single clock interval,watch,https://www.hampshire.police.uk/news/hampshire/news/news/2026/june/burglar-63-jailed-for-stealing-jewellery-watches-and-cash-from-homes-in-farnborough/
+HAM-H31,Broad only,,,,No single clock interval,watch,https://www.hampshire.police.uk/news/hampshire/news/appeals/2025/november/appeal-following-series-of-burglaries-in-horndean-and-waterlooville/
+HAM-H30,Primary,,,,No single clock interval,watch,https://www.hampshire.police.uk/news/hampshire/news/news/2025/october-2025/man-charged-and-stolen-property-recovered-following-burglary-in-southampton/
+DEV-H07,Primary,Reported around 05:00,,,No single clock interval,watch,https://news.devon-cornwall.police.uk/news-article/145518ec-c48f-f011-9d82-6045bdd24049
+SOM-H06,Primary,19:30–19:45 next day,1170,1455,Full day or longer,watch,https://www.hellorayo.co.uk/hits-radio/bristol/news/pocket-watch-stolen-north-petherton
+WIL-H12,Broad only,Early hours,,,No single clock interval,,https://www.salisburyradio.co.uk/news/local-news/burglar-who-broke-into-house-and-attacked-victim-whilst-he-slept-is-jailed/
+DOR-H17,Primary,13:00 to 12:00 two days later,780,2820,Full day or longer,medal,https://blackmorevale.net/more-than-1000-raised-after-blandford-rbl-branch-broken-into/
+DOR-H16,Primary,20:00 to 12:00 next day,1200,960,Partial,watch,https://news.dorset.police.uk/news-article/6aba2d42-4a41-f011-9d7b-6045bdd24049
+WIL-H11,Primary,About 16:00,960,0,Inside,medal,https://www.hellorayo.co.uk/greatest-hits/salisbury/news/sporting-medals-stolen-coombe-bissett-burglary
+WIL-H10,Primary,15:15–16:30,915,75,Partial,watch,https://www.calnenews.com/local-news/police-appeal-for-witnesses-after-high-value-burglaries-in-chippenham-and-corsham
+WIL-H09,Broad only,Evening to around 07:00 next day,,,No single clock interval,,https://www.hellorayo.co.uk/greatest-hits/salisbury/news/police-appeal-after-burglary-in-sherston
+DOR-H15,Primary,21:30 to 22:25 next day,1290,1495,Full day or longer,watch,https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/police-appeal-residential-burglary-weymouth
+DEV-H06,Primary,17:30–19:00 and around 22:00,,,No single clock interval,watch,https://news.devon-cornwall.police.uk/news-article/687f61a2-91ef-ef11-9d75-6045bdd24049
+SOM-H05,Broad only,,,,No single clock interval,watch,https://www.mnrjournal.co.uk/news/shaun-sheldon-frome-burglar-crown-court-suspended-prison-sentence-stole-stuffed-barn-own-african-carved-statue-shepton-mallet-bizarre-list-items-theft-sentenced-964777
+HAM-H29,Broad only,About 01:00,60,0,Inside,,https://www.hampshire.police.uk/news/hampshire/news/appeals/2025/january/police-appeal-after-southampton-restaurant-broken-into/
+SOM-H03,Primary,Around 20:30,1230,0,Inside,,https://www.itv.com/news/westcountry/2024-12-30/moment-two-masked-men-steal-safe-from-taunton-business
+HAM-H28,Primary,20:00–07:00,1200,660,Inside,medal,https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/november/appeal-after-war-medals-and-jewellery-stolen-in-lee-on-the-solent-burglary/
+HAM-H27,Primary,18:15–21:50,1095,215,Inside,watch,https://www.hampshire.police.uk/news/hampshire/news/news/2024/november/hart-and-rushmoor-residents-urged-to-be-on-their-guard-following-recent-burglary-reports/
+HAM-H26,Primary,09:45–10:00,585,15,Inside,watch,https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/october-2024/appeal-after-man-forces-into-southsea-home-and-steals-jewellery-and-watches/
+DEV-H05,Primary,Overnight,,,No single clock interval,grinder,https://www.itv.com/news/westcountry/2024-09-07/wildlife-park-launches-appeal-after-thieves-steal-thousands-in-overnight-raid
+HAM-H25,Primary,16:00–18:00,960,120,Inside,watch,https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/july/appeal-following-petersfield-burglaries/
+DEV-H04,Primary,Overnight,,,No single clock interval,grinder,https://www.creditoncourier.co.uk/news/999/rural-thefts-continue-in-mid-devon-707524
+HAM-H24,Primary,00:30–06:30,30,360,Inside,watch,https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/june/doorbell-camera-footage-released-after-burglary-in-portsmouth/
+HAM-H01,Primary,,,,No single clock interval,watch,https://www.hampshire.police.uk/news/hampshire/news/news/2024/august/burglar-41-jailed-for-five-years-after-he-stole-jewellery-in-hampshire-and-dorset2/
+DOR-H14,Context,,,,No single clock interval,,https://www.hampshire.police.uk/news/hampshire/news/news/2024/august/burglar-41-jailed-for-five-years-after-he-stole-jewellery-in-hampshire-and-dorset2/
+DOR-H13,Context,,,,No single clock interval,,https://www.hampshire.police.uk/news/hampshire/news/news/2024/august/burglar-41-jailed-for-five-years-after-he-stole-jewellery-in-hampshire-and-dorset2/
+DOR-H12,Primary,11:00–21:30,660,630,Partial,watch,https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/jewellery-stolen-poole-burglary-2
+HAM-H23,Primary,08:00–16:30,480,510,Partial,watch,https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/february/hart-and-rushmoor-residents-warned-to-be-on-their-guard-following-recent-burglary-reports/
+HAM-H22,Primary,01:15–01:30,75,15,Inside,,https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/february/witness-appeal-after-equine-equipment-stolen-in-oakley-burglary/
+HAM-H21,Primary,08:00–18:45,480,645,Partial,watch,https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/january/witness-appeal-and-crime-prevention-advice-given-following-two-burglaries-on-same-farnborough-street/
+WIL-H08,Primary,,,,No single clock interval,watch,https://www.hellorayo.co.uk/greatest-hits/salisbury/news/safe-stolen-salisbury-burglary-2
+DEV-H03,Primary,Early hours,,,No single clock interval,watch,https://news.devon-cornwall.police.uk/news-article/9a7b9879-c37f-ee11-9d5c-6045bdd24049
+HAM-H20,Primary,17:00 to midnight on 6 November,,,No single clock interval,,https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/november/residents-urged-to-be-on-their-guard-following-recent-burglary-reports-in-basingstoke/
+HAM-H19,Primary,23:00–07:30,1380,510,Inside,,https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/october/appeal-for-information-following-business-burglaries-in-new-forest/
+WIL-H07,Primary,,,,No single clock interval,watch,https://swindonlink.com/news/steele-stratford/
+HAM-H17,Primary,About 18:30,1110,0,Inside,watch,https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/october/image-released-as-officers-investigate-whitchurch-burglary/
+HAM-H18,Primary,19:00–23:20,1140,260,Inside,,https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/september-2023/appeal-for-information-following-burglaries-in-alton-and-four-marks/
+DOR-H11,Primary,,,,No single clock interval,watch,https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/rare-watch-stolen-blandford
+WIL-H06,Primary,22:30–12:00 next day,1350,810,Partial,,https://www.hellorayo.co.uk/greatest-hits/salisbury/news/boscombe-working-mens-club-burglary
+DOR-H10,Broad only,Around noon,,,No single clock interval,,https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/elderly-woman-burgled-bournemouth
+DEV-H02,Primary,,,,No single clock interval,watch,https://www.middevonadvertiser.co.uk/news/gang-members-jailed-for-masked-raid-which-stole-shotgun-and-rifles-643029
+DOR-H09,Primary,,,,No single clock interval,watch,https://news.dorset.police.uk/news-article/f80c4804-e831-ee11-9d59-6045bdd24049
+HAM-H16,Primary,09:30–16:30,570,420,Partial,watch,https://www.hampshire.police.uk/news/hampshire/news/news/2023/november/second-man-charged-in-connection-with-house-burglary-in-southampton/
+WIL-H05,Primary,,,,No single clock interval,watch,https://www.wiltshire.police.uk/news/wiltshire/news/2024/january-2024/man-pleads-guilty-to-trowbridge-burglaries/
+DOR-H08,Primary,"Around 12:50, reported at 13:43",770,0,Outside,watch,https://news.dorset.police.uk/news-article/b8fcb5df-17b4-ed11-9d53-6045bdd24049
+HAM-H15,Primary,Alarm response shortly before 02:00,,,No single clock interval,,https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/february/witness-appeal-following-aldershot-burglary/
+SOM-H02,Broad only,Around 20:45,1245,0,Inside,,https://www.burnham-on-sea.com/news/police-issue-appeal-for-information-after-a-safe-is-stolen-from-a-property/
+DOR-H07,Broad only,07:45–18:00,465,615,Partial,,https://dorsetview.co.uk/safe-stolen-from-property-in-poole/
+HAM-H14,Primary,"Afternoon, police called around 13:30",,,No single clock interval,,https://www.hampshire.police.uk/news/hampshire/news/appeals/2023/january/witness-appeal-after-burglary-in-totton/
+DOR-H06,Primary,18:00–18:10,1080,10,Inside,,https://news.dorset.police.uk/news-article/d5c450fd-8d92-ed11-9d52-6045bdd24049
+HAM-H12,Primary,19:10–19:20,1150,10,Inside,watch,https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/december/appeal-for-information-following-burglary-in-hill-head/
+DOR-H05,Primary,19:05–19:25,1145,20,Inside,,https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/expensive-jewellery-stolen-poole
+HAM-H11,Primary,About 04:10,250,0,Inside,watch,https://www.hampshire.police.uk/news/hampshire/news/news/2023/may/man-jailed-for-more-than-three-years-after-southampton-burglary/
+DOR-H04,Primary,16:00 to 14:00 the next day,960,1320,Partial,watch,https://purbeckgazette.co.uk/news/watch-and-jewellery-among-items-stolen-in-poole-burglary/
+HAM-H10,Primary,17:30–18:00,1050,30,Inside,watch,https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/november/cctv-released-following-burglary-in-warsash/
+HAM-H09,Primary,,,,No single clock interval,watch,https://www.hampshire.police.uk/news/hampshire/news/news/2023/march/man-jailed-for-over-two-years-for-basingstoke-burglaries/
+WIL-H04,Broad only,Police called shortly after 17:45,,,No single clock interval,,https://www.wiltshire.police.uk/news/wiltshire/news/2022/november-2022/two-arrested-following-high-value-burglary-in-swindon/
+HAM-H08,Primary,21:00–22:00,1260,60,Inside,watch,https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/november/witness-appeal-following-report-of-a-burglary-in-durley/
+HAM-H07,Primary,About 02:15,135,0,Inside,window,https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/october/appeal-for-information-after-safe-stolen-from-pub/
+DEV-H01,Broad only,Around 03:00,180,0,Inside,,https://www.creditoncourier.co.uk/news/intruders-jailed-for-angle-grinder-horror-attack-619437
+DEV-H11,Primary,,,,No single clock interval,watch,https://eastdevonnews.co.uk/2023/01/10/sidmouth-photos-stolen-jewellery-sidbury/
+DOR-H02,Primary,,,,No single clock interval,watch,https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/burglar-jailed-jewellery-stolen-poole
+WIL-H03,Primary,Around midday,,,No single clock interval,,https://swindonlink.com/news/purton-burglary/
+HAM-H06,Primary,About 02:00,120,0,Inside,,https://www.hampshire.police.uk/news/hampshire/news/news/2022/november/man-jailed-for-business-burglaries-in-horndean-havant-and-rowlands-castle/
+HAM-H05,Broad only,06:30–13:30,390,420,Partial,,https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/june/appeal-for-information-following-fareham-residential-burglaries/
+WIL-H02,Primary,,,,No single clock interval,watch,https://www.wiltshire.police.uk/news/wiltshire/news/2023/may-2023/two-men-jailed-and-a-third-wanted-following-chippenham-burglary/
+DOR-H01,Primary,14:30 to 19:30 the next day,870,1740,Full day or longer,watch,https://dorseteye.com/burglary-in-gillingham/
+HAM-H04,Primary,07:00–11:15,420,255,Partial,,https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/march/appeal-for-witnesses-following-house-burglary-on-hartley-road-portsmouth/
+SOM-H01,Primary,18:13–18:26,1093,13,Inside,watch,https://www.nailseanhw.org.uk/index/policealerts.html
+HAM-H03,Primary,,,,No single clock interval,watch,https://www.hampshire.police.uk/news/hampshire/news/news/2023/april/second-man-jailed-for-ringwood-burglary/
+HAM-H02,Primary,09:45–11:45,585,120,Partial,,https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/february/appeal-for-witnesses-following-burglary-at-an-address-in-fareham/
+WIL-H01,Primary,About 14:15,855,0,Outside,,https://www.wiltshire.police.uk/news/wiltshire/news/2022/february-2022/distraction-burglary-in-calne---appeal-for-witnesses/

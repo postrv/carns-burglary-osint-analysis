@@ -1,0 +1,4989 @@
+{
+  "metadata": {
+    "schema_version": "1.0",
+    "generated_utc": "2026-12-24",
+    "crs": "WGS84 (EPSG:4326)",
+    "privacy_guardrail": "Town-centre and suburb-centroid coordinates ONLY. Zero residential streets or addresses.",
+    "reference_origin": {
+      "label": "Poole town centre (Dorset)",
+      "lat": 50.71667,
+      "lon": -1.98333,
+      "reference_incident_id": "DOR-15"
+    },
+    "distance_methodology": {
+      "straight_line": "WGS84 Haversine great-circle distance from Poole town centre (km).",
+      "road_network": "OpenStreetMap OSRM driving route table (router.project-osrm.org) from Poole town centre to each town centre (km, miles, and free-flow driving minutes).",
+      "grid_comparison": "Compares verified town-centre WGS84 coordinates against the 10 km quantized grid used in frozen observations.json."
+    },
+    "counts": {
+      "frozen_observations_rows": 115,
+      "frozen_unique_county_town_labels": 77,
+      "frozen_labels_covered": 77,
+      "total_locality_entries": 99,
+      "multi_place_series_entries": 3,
+      "extra_component_and_expansion_localities": 22
+    }
+  },
+  "by_county_town": {
+    "Cornwall::Callington": {
+      "county": "Cornwall",
+      "town": "Callington",
+      "precision": "town_centre",
+      "lat": 50.50257,
+      "lon": -4.31336,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 166.12,
+      "road_distance_km_from_poole": 215.14,
+      "road_distance_miles_from_poole": 133.7,
+      "drive_minutes_from_poole": 170.4,
+      "primary_corridor_label": "M5 / A38 / A35",
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ],
+      "corridor_notes": "East Cornwall town on A388/A390 ~22 km NW of Plymouth / A38",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Cornwall::St Ann’s Chapel": {
+      "county": "Cornwall",
+      "town": "St Ann’s Chapel",
+      "precision": "town_centre",
+      "lat": 50.5171,
+      "lon": -4.24107,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 160.82,
+      "road_distance_km_from_poole": 203.2,
+      "road_distance_miles_from_poole": 126.3,
+      "drive_minutes_from_poole": 169.1,
+      "primary_corridor_label": "M5 / A38 / A35",
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ],
+      "corridor_notes": "East Cornwall village on A390 immediately east of Callington near Devon border",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Devon::Combe Martin": {
+      "county": "Devon",
+      "town": "Combe Martin",
+      "precision": "town_centre",
+      "lat": 51.20538,
+      "lon": -4.03496,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.2,
+        -4.04
+      ],
+      "frozen_10km_grid": [
+        30,
+        110
+      ],
+      "frozen_grid_offset_km": 3.0,
+      "straight_line_km_from_poole": 153.61,
+      "road_distance_km_from_poole": 200.79,
+      "road_distance_miles_from_poole": 124.8,
+      "drive_minutes_from_poole": 166.4,
+      "primary_corridor_label": "M5 / A303",
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ],
+      "corridor_notes": "North Devon coastal village on A399 via A361 to M5 J27",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DEV-H05"
+      ]
+    },
+    "Devon::Dawlish": {
+      "county": "Devon",
+      "town": "Dawlish",
+      "precision": "town_centre",
+      "lat": 50.57974,
+      "lon": -3.46893,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.58,
+        -3.47
+      ],
+      "frozen_10km_grid": [
+        70,
+        40
+      ],
+      "frozen_grid_offset_km": 3.08,
+      "straight_line_km_from_poole": 105.84,
+      "road_distance_km_from_poole": 150.44,
+      "road_distance_miles_from_poole": 93.5,
+      "drive_minutes_from_poole": 127.4,
+      "primary_corridor_label": "M5 / A35",
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ],
+      "corridor_notes": "South Devon coastal town on A379 south of M5 J30-J31",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DEV-05"
+      ]
+    },
+    "Devon::Exeter": {
+      "county": "Devon",
+      "town": "Exeter",
+      "precision": "town_centre",
+      "lat": 50.72561,
+      "lon": -3.52692,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.72,
+        -3.53
+      ],
+      "frozen_10km_grid": [
+        70,
+        60
+      ],
+      "frozen_grid_offset_km": 2.52,
+      "straight_line_km_from_poole": 108.67,
+      "road_distance_km_from_poole": 127.05,
+      "road_distance_miles_from_poole": 78.9,
+      "drive_minutes_from_poole": 111.8,
+      "primary_corridor_label": "A35 / A303 / M5",
+      "arterial_corridors": [
+        "A35",
+        "A303",
+        "M5"
+      ],
+      "corridor_notes": "Devon hub at M5 J29-J31 / A30 / A35 western convergence",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DEV-H07",
+        "DEV-H03"
+      ]
+    },
+    "Devon::Exeter and Kennford": {
+      "county": "Devon",
+      "town": "Exeter and Kennford",
+      "precision": "multi_place_series_components",
+      "lat": 50.69605,
+      "lon": -3.53118,
+      "centroid_note": "Mean of component town centres; use component coordinates for point-level spatial analyses.",
+      "is_multi_place": true,
+      "components": [
+        {
+          "county": "Devon",
+          "town": "Exeter",
+          "lat": 50.72561,
+          "lon": -3.52692,
+          "straight_line_km_from_poole": 108.67,
+          "road_distance_km_from_poole": 127.05,
+          "drive_minutes_from_poole": 111.8,
+          "arterial_corridors": [
+            "A35",
+            "A303",
+            "M5"
+          ]
+        },
+        {
+          "county": "Devon",
+          "town": "Kennford",
+          "lat": 50.66649,
+          "lon": -3.53544,
+          "straight_line_km_from_poole": 109.47,
+          "road_distance_km_from_poole": 133.04,
+          "drive_minutes_from_poole": 111.4,
+          "arterial_corridors": [
+            "M5",
+            "A35",
+            "A303"
+          ]
+        }
+      ],
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 109.02,
+      "min_road_distance_km_from_poole": 127.05,
+      "max_road_distance_km_from_poole": 133.04,
+      "road_distance_km_from_poole": 130.04,
+      "road_distance_miles_from_poole": 80.8,
+      "drive_minutes_from_poole": 111.6,
+      "primary_corridor_label": "A303 / A35 / M5",
+      "arterial_corridors": [
+        "A303",
+        "A35",
+        "M5"
+      ],
+      "corridor_notes": "Multi-locality series spanning 2 towns; distances given for centroid and min/max across components.",
+      "geocode_source": "Derived from verified component towns",
+      "obs_ids": [
+        "DEV-03"
+      ]
+    },
+    "Devon::Kennford": {
+      "county": "Devon",
+      "town": "Kennford",
+      "precision": "town_centre",
+      "lat": 50.66649,
+      "lon": -3.53544,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 109.47,
+      "road_distance_km_from_poole": 133.04,
+      "road_distance_miles_from_poole": 82.7,
+      "drive_minutes_from_poole": 111.4,
+      "primary_corridor_label": "M5 / A35",
+      "arterial_corridors": [
+        "M5",
+        "A35",
+        "A303"
+      ],
+      "corridor_notes": "Directly at M5 J31 / A38 / A380 interchange south of Exeter",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Devon::Kingskerswell": {
+      "county": "Devon",
+      "town": "Kingskerswell",
+      "precision": "town_centre",
+      "lat": 50.50121,
+      "lon": -3.58202,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.5,
+        -3.58
+      ],
+      "frozen_10km_grid": [
+        60,
+        30
+      ],
+      "frozen_grid_offset_km": 5.51,
+      "straight_line_km_from_poole": 115.33,
+      "road_distance_km_from_poole": 152.87,
+      "road_distance_miles_from_poole": 95.0,
+      "drive_minutes_from_poole": 125.7,
+      "primary_corridor_label": "M5 / A35",
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ],
+      "corridor_notes": "Directly on A380 dual carriageway south of M5 J31 into Torbay",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DEV-H10"
+      ]
+    },
+    "Devon::Northam": {
+      "county": "Devon",
+      "town": "Northam",
+      "precision": "town_centre",
+      "lat": 51.04011,
+      "lon": -4.2136,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.04,
+        -4.22
+      ],
+      "frozen_10km_grid": [
+        20,
+        90
+      ],
+      "frozen_grid_offset_km": 3.26,
+      "straight_line_km_from_poole": 160.55,
+      "road_distance_km_from_poole": 202.07,
+      "road_distance_miles_from_poole": 125.6,
+      "drive_minutes_from_poole": 165.1,
+      "primary_corridor_label": "M5 / A303",
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ],
+      "corridor_notes": "North Devon coastal town via A39/A361 Link Road to M5 J27",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DEV-H01"
+      ]
+    },
+    "Devon::Paignton area": {
+      "county": "Devon",
+      "town": "Paignton area",
+      "precision": "town_centre",
+      "lat": 50.43528,
+      "lon": -3.5625,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.44,
+        -3.57
+      ],
+      "frozen_10km_grid": [
+        70,
+        30
+      ],
+      "frozen_grid_offset_km": 5.89,
+      "straight_line_km_from_poole": 115.82,
+      "road_distance_km_from_poole": 162.35,
+      "road_distance_miles_from_poole": 100.9,
+      "drive_minutes_from_poole": 135.5,
+      "primary_corridor_label": "M5 / A35",
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ],
+      "corridor_notes": "Torbay coastal town south of Torquay via A380 -> M5 J31",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "DEV-H02"
+      ]
+    },
+    "Devon::Plymouth": {
+      "county": "Devon",
+      "town": "Plymouth",
+      "precision": "town_centre",
+      "lat": 50.37139,
+      "lon": -4.14222,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.38,
+        -4.14
+      ],
+      "frozen_10km_grid": [
+        30,
+        20
+      ],
+      "frozen_grid_offset_km": 5.11,
+      "straight_line_km_from_poole": 157.3,
+      "road_distance_km_from_poole": 195.45,
+      "road_distance_miles_from_poole": 121.4,
+      "drive_minutes_from_poole": 157.9,
+      "primary_corridor_label": "M5 / A35 / A38",
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ],
+      "corridor_notes": "Major South West city on A38 Devon Expressway linking to M5 J31",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "DEV-04",
+        "DEV-02",
+        "DEV-H09",
+        "DEV-H08",
+        "DEV-H06"
+      ]
+    },
+    "Devon::Puddington": {
+      "county": "Devon",
+      "town": "Puddington",
+      "precision": "town_centre",
+      "lat": 50.89001,
+      "lon": -3.65751,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.89,
+        -3.67
+      ],
+      "frozen_10km_grid": [
+        60,
+        80
+      ],
+      "frozen_grid_offset_km": 3.57,
+      "straight_line_km_from_poole": 119.22,
+      "road_distance_km_from_poole": 156.63,
+      "road_distance_miles_from_poole": 97.3,
+      "drive_minutes_from_poole": 138.7,
+      "primary_corridor_label": "M5 / A303",
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ],
+      "corridor_notes": "Rural Mid Devon village west of M5 J27 (via A361/B3042)",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DEV-H04"
+      ]
+    },
+    "Devon::Sidbury": {
+      "county": "Devon",
+      "town": "Sidbury",
+      "precision": "town_centre",
+      "lat": 50.71961,
+      "lon": -3.22022,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.72,
+        -3.22
+      ],
+      "frozen_10km_grid": [
+        90,
+        60
+      ],
+      "frozen_grid_offset_km": 2.36,
+      "straight_line_km_from_poole": 87.08,
+      "road_distance_km_from_poole": 106.75,
+      "road_distance_miles_from_poole": 66.3,
+      "drive_minutes_from_poole": 97.0,
+      "primary_corridor_label": "A35 / A303",
+      "arterial_corridors": [
+        "A35",
+        "A303"
+      ],
+      "corridor_notes": "East Devon village just south of A3052/A35 corridor",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DEV-H11"
+      ]
+    },
+    "Devon::Torquay": {
+      "county": "Devon",
+      "town": "Torquay",
+      "precision": "town_centre",
+      "lat": 50.47,
+      "lon": -3.53,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.46,
+        -3.53
+      ],
+      "frozen_10km_grid": [
+        70,
+        30
+      ],
+      "frozen_grid_offset_km": 2.12,
+      "straight_line_km_from_poole": 112.57,
+      "road_distance_km_from_poole": 159.27,
+      "road_distance_miles_from_poole": 99.0,
+      "drive_minutes_from_poole": 133.9,
+      "primary_corridor_label": "M5 / A35",
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ],
+      "corridor_notes": "Torbay coastal town at terminus of A380 south of M5 J31",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "DEV-01"
+      ]
+    },
+    "Devon::Uffculme": {
+      "county": "Devon",
+      "town": "Uffculme",
+      "precision": "town_centre",
+      "lat": 50.90636,
+      "lon": -3.32653,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.91,
+        -3.33
+      ],
+      "frozen_10km_grid": [
+        80,
+        80
+      ],
+      "frozen_grid_offset_km": 2.68,
+      "straight_line_km_from_poole": 96.7,
+      "road_distance_km_from_poole": 119.25,
+      "road_distance_miles_from_poole": 74.1,
+      "drive_minutes_from_poole": 114.9,
+      "primary_corridor_label": "M5 / A303",
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ],
+      "corridor_notes": "Mid Devon village 3 km east of M5 J27",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DEV-06"
+      ]
+    },
+    "Dorset::Blandford Forum": {
+      "county": "Dorset",
+      "town": "Blandford Forum",
+      "precision": "town_centre",
+      "lat": 50.856,
+      "lon": -2.16518,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.85,
+        -2.16
+      ],
+      "frozen_10km_grid": [
+        160,
+        70
+      ],
+      "frozen_grid_offset_km": 4.45,
+      "straight_line_km_from_poole": 20.09,
+      "road_distance_km_from_poole": 23.88,
+      "road_distance_miles_from_poole": 14.8,
+      "drive_minutes_from_poole": 27.1,
+      "primary_corridor_label": "A350 / A354",
+      "arterial_corridors": [
+        "A350",
+        "A354"
+      ],
+      "corridor_notes": "Primary North Dorset hub directly on A350 north from Poole (and A354 to Salisbury)",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DOR-H17"
+      ]
+    },
+    "Dorset::Bournemouth": {
+      "county": "Dorset",
+      "town": "Bournemouth",
+      "precision": "town_centre",
+      "lat": 50.72,
+      "lon": -1.88,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.72,
+        -1.88
+      ],
+      "frozen_10km_grid": [
+        180,
+        60
+      ],
+      "frozen_grid_offset_km": 4.11,
+      "straight_line_km_from_poole": 7.28,
+      "road_distance_km_from_poole": 9.53,
+      "road_distance_miles_from_poole": 5.9,
+      "drive_minutes_from_poole": 16.2,
+      "primary_corridor_label": "A338 / A35 / A31",
+      "arterial_corridors": [
+        "A338",
+        "A35",
+        "A31"
+      ],
+      "corridor_notes": "Adjacent BCP conurbation via A35 and A338 Wessex Way -> A31",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "DOR-05",
+        "DOR-H16",
+        "DOR-H13",
+        "DOR-H10",
+        "DOR-H03"
+      ]
+    },
+    "Dorset::Bridport": {
+      "county": "Dorset",
+      "town": "Bridport",
+      "precision": "town_centre",
+      "lat": 50.73378,
+      "lon": -2.7589,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 54.63,
+      "road_distance_km_from_poole": 64.04,
+      "road_distance_miles_from_poole": 39.8,
+      "drive_minutes_from_poole": 55.8,
+      "primary_corridor_label": "A35",
+      "arterial_corridors": [
+        "A35"
+      ],
+      "corridor_notes": "West Dorset market town directly on A35 coastal trunk road",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Dorset::Christchurch": {
+      "county": "Dorset",
+      "town": "Christchurch",
+      "precision": "town_centre",
+      "lat": 50.73837,
+      "lon": -1.78473,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.74,
+        -1.78
+      ],
+      "frozen_10km_grid": [
+        190,
+        60
+      ],
+      "frozen_grid_offset_km": 0.25,
+      "straight_line_km_from_poole": 14.19,
+      "road_distance_km_from_poole": 18.05,
+      "road_distance_miles_from_poole": 11.2,
+      "drive_minutes_from_poole": 26.7,
+      "primary_corridor_label": "A35 / A338 / A31",
+      "arterial_corridors": [
+        "A35",
+        "A338",
+        "A31"
+      ],
+      "corridor_notes": "East BCP coastal town on A35, linked north via A338 to A31",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DOR-H09"
+      ]
+    },
+    "Dorset::Colehill": {
+      "county": "Dorset",
+      "town": "Colehill",
+      "precision": "town_centre",
+      "lat": 50.808,
+      "lon": -1.96244,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.81,
+        -1.95
+      ],
+      "frozen_10km_grid": [
+        180,
+        70
+      ],
+      "frozen_grid_offset_km": 3.46,
+      "straight_line_km_from_poole": 10.26,
+      "road_distance_km_from_poole": 13.2,
+      "road_distance_miles_from_poole": 8.2,
+      "drive_minutes_from_poole": 19.9,
+      "primary_corridor_label": "A31",
+      "arterial_corridors": [
+        "A31"
+      ],
+      "corridor_notes": "Immediately east of Wimborne on A31 corridor",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DOR-H14"
+      ]
+    },
+    "Dorset::Ferndown": {
+      "county": "Dorset",
+      "town": "Ferndown",
+      "precision": "town_centre",
+      "lat": 50.80224,
+      "lon": -1.89059,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 11.54,
+      "road_distance_km_from_poole": 15.72,
+      "road_distance_miles_from_poole": 9.8,
+      "drive_minutes_from_poole": 20.1,
+      "primary_corridor_label": "A31",
+      "arterial_corridors": [
+        "A31"
+      ],
+      "corridor_notes": "Directly on A31 east of Wimborne toward Ringwood/M27",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Dorset::Gillingham": {
+      "county": "Dorset",
+      "town": "Gillingham",
+      "precision": "town_centre",
+      "lat": 51.03854,
+      "lon": -2.27668,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.04,
+        -2.28
+      ],
+      "frozen_10km_grid": [
+        160,
+        90
+      ],
+      "frozen_grid_offset_km": 5.34,
+      "straight_line_km_from_poole": 41.29,
+      "road_distance_km_from_poole": 49.16,
+      "road_distance_miles_from_poole": 30.5,
+      "drive_minutes_from_poole": 53.8,
+      "primary_corridor_label": "A350 / A303",
+      "arterial_corridors": [
+        "A350",
+        "A303"
+      ],
+      "corridor_notes": "North Dorset town via A350 -> B3081, 6 km south of A303",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DOR-H01"
+      ]
+    },
+    "Dorset::Poole": {
+      "county": "Dorset",
+      "town": "Poole",
+      "precision": "town_centre",
+      "lat": 50.71667,
+      "lon": -1.98333,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.72,
+        -1.98
+      ],
+      "frozen_10km_grid": [
+        180,
+        60
+      ],
+      "frozen_grid_offset_km": 4.68,
+      "straight_line_km_from_poole": 0.0,
+      "road_distance_km_from_poole": 0.0,
+      "road_distance_miles_from_poole": 0.0,
+      "drive_minutes_from_poole": 0.0,
+      "primary_corridor_label": "A35 / A31 / A350 / A338",
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "A350",
+        "A338"
+      ],
+      "corridor_notes": "Origin hub (Poole/BCP conurbation; A35 east-west, A350 north, A31/M27 east)",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "DOR-04",
+        "DOR-03",
+        "DOR-01",
+        "DOR-H12",
+        "DOR-H08",
+        "DOR-H07",
+        "DOR-H05",
+        "DOR-H04",
+        "DOR-H02"
+      ]
+    },
+    "Dorset::Poole area": {
+      "county": "Dorset",
+      "town": "Poole area",
+      "precision": "area_centroid_town_level_only",
+      "lat": 50.71667,
+      "lon": -1.98333,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": [
+        50.72,
+        -1.98
+      ],
+      "frozen_10km_grid": [
+        180,
+        60
+      ],
+      "frozen_grid_offset_km": 4.68,
+      "straight_line_km_from_poole": 0.0,
+      "road_distance_km_from_poole": 0.0,
+      "road_distance_miles_from_poole": 0.0,
+      "drive_minutes_from_poole": 0.0,
+      "primary_corridor_label": "A35 / A31 / A350 / A338",
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "A350",
+        "A338"
+      ],
+      "corridor_notes": "Reference incident locality (DOR-15, Poole area; exact town-level centroid only, no street-level data).",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "DOR-15"
+      ]
+    },
+    "Dorset::Poole · Branksome West": {
+      "county": "Dorset",
+      "town": "Poole · Branksome West",
+      "precision": "suburb_centroid",
+      "lat": 50.72703,
+      "lon": -1.91937,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 4.65,
+      "road_distance_km_from_poole": 6.12,
+      "road_distance_miles_from_poole": 3.8,
+      "drive_minutes_from_poole": 10.9,
+      "primary_corridor_label": "A35 / A338",
+      "arterial_corridors": [
+        "A35",
+        "A338"
+      ],
+      "corridor_notes": "East Poole suburb directly on A35 corridor",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Dorset::Poole · Canford Cliffs": {
+      "county": "Dorset",
+      "town": "Poole · Canford Cliffs",
+      "precision": "suburb_centroid",
+      "lat": 50.70495,
+      "lon": -1.92134,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 4.56,
+      "road_distance_km_from_poole": 7.28,
+      "road_distance_miles_from_poole": 4.5,
+      "drive_minutes_from_poole": 12.6,
+      "primary_corridor_label": "A35 / A338",
+      "arterial_corridors": [
+        "A35",
+        "A338"
+      ],
+      "corridor_notes": "Coastal affluent Poole suburb south of A35 between Poole and Bournemouth",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Dorset::Poole · Canford Heath East": {
+      "county": "Dorset",
+      "town": "Poole · Canford Heath East",
+      "precision": "suburb_centroid",
+      "lat": 50.75131,
+      "lon": -1.96807,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 4.0,
+      "road_distance_km_from_poole": 7.2,
+      "road_distance_miles_from_poole": 4.5,
+      "drive_minutes_from_poole": 10.9,
+      "primary_corridor_label": "A31 / A35 / A350",
+      "arterial_corridors": [
+        "A31",
+        "A35",
+        "A350"
+      ],
+      "corridor_notes": "North Poole suburb adjacent to A3049/A349 linking A35 and A31",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DOR-06"
+      ]
+    },
+    "Dorset::Poole · Penn Hill": {
+      "county": "Dorset",
+      "town": "Poole · Penn Hill",
+      "precision": "suburb_centroid",
+      "lat": 50.72241,
+      "lon": -1.92728,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 4.0,
+      "road_distance_km_from_poole": 5.65,
+      "road_distance_miles_from_poole": 3.5,
+      "drive_minutes_from_poole": 10.0,
+      "primary_corridor_label": "A35 / A338",
+      "arterial_corridors": [
+        "A35",
+        "A338"
+      ],
+      "corridor_notes": "East Poole suburb along A35 corridor toward Bournemouth",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DOR-07"
+      ]
+    },
+    "Dorset::Poole · Sandbanks": {
+      "county": "Dorset",
+      "town": "Poole · Sandbanks",
+      "precision": "suburb_centroid",
+      "lat": 50.68536,
+      "lon": -1.94619,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 4.35,
+      "road_distance_km_from_poole": 8.72,
+      "road_distance_miles_from_poole": 5.4,
+      "drive_minutes_from_poole": 14.9,
+      "primary_corridor_label": "A35 / A338",
+      "arterial_corridors": [
+        "A35",
+        "A338"
+      ],
+      "corridor_notes": "Affluent Poole Harbour peninsula south of Canford Cliffs / A35",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Dorset::Sherborne": {
+      "county": "Dorset",
+      "town": "Sherborne",
+      "precision": "town_centre",
+      "lat": 50.95027,
+      "lon": -2.51792,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 45.65,
+      "road_distance_km_from_poole": 62.97,
+      "road_distance_miles_from_poole": 39.1,
+      "drive_minutes_from_poole": 57.1,
+      "primary_corridor_label": "A350 / A30 / A303",
+      "arterial_corridors": [
+        "A350",
+        "A303"
+      ],
+      "corridor_notes": "North-West Dorset town on A30 immediately west of Stalbridge, ~11 km south of A303",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Dorset::Stalbridge": {
+      "county": "Dorset",
+      "town": "Stalbridge",
+      "precision": "town_centre",
+      "lat": 50.9594,
+      "lon": -2.3784,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.96,
+        -2.38
+      ],
+      "frozen_10km_grid": [
+        150,
+        80
+      ],
+      "frozen_grid_offset_km": 4.55,
+      "straight_line_km_from_poole": 38.71,
+      "road_distance_km_from_poole": 47.85,
+      "road_distance_miles_from_poole": 29.7,
+      "drive_minutes_from_poole": 51.6,
+      "primary_corridor_label": "A350 / A357 / A303",
+      "arterial_corridors": [
+        "A350",
+        "A303"
+      ],
+      "corridor_notes": "North Dorset market town via A350 -> A357 (10 km south of A303/A30 corridor)",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "DOR-14",
+        "DOR-08",
+        "DOR-H18"
+      ]
+    },
+    "Dorset::Thornford": {
+      "county": "Dorset",
+      "town": "Thornford",
+      "precision": "town_centre",
+      "lat": 50.91764,
+      "lon": -2.56317,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.91,
+        -2.56
+      ],
+      "frozen_10km_grid": [
+        140,
+        80
+      ],
+      "frozen_grid_offset_km": 4.44,
+      "straight_line_km_from_poole": 46.46,
+      "road_distance_km_from_poole": 64.86,
+      "road_distance_miles_from_poole": 40.3,
+      "drive_minutes_from_poole": 60.1,
+      "primary_corridor_label": "A350 / A35 / A303",
+      "arterial_corridors": [
+        "A350",
+        "A35",
+        "A303"
+      ],
+      "corridor_notes": "West-North Dorset village south of Sherborne (A30/A37 connector to A303 & A35)",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DOR-02"
+      ]
+    },
+    "Dorset::West Moors": {
+      "county": "Dorset",
+      "town": "West Moors",
+      "precision": "town_centre",
+      "lat": 50.82499,
+      "lon": -1.88842,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.82,
+        -1.88
+      ],
+      "frozen_10km_grid": [
+        180,
+        70
+      ],
+      "frozen_grid_offset_km": 2.89,
+      "straight_line_km_from_poole": 13.77,
+      "road_distance_km_from_poole": 18.11,
+      "road_distance_miles_from_poole": 11.3,
+      "drive_minutes_from_poole": 21.6,
+      "primary_corridor_label": "A31",
+      "arterial_corridors": [
+        "A31"
+      ],
+      "corridor_notes": "Immediately north of A31 at Palmersford/Ferndown, ~4 km west of Ringwood",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DOR-13",
+        "DOR-12",
+        "DOR-11",
+        "DOR-10"
+      ]
+    },
+    "Dorset::Weymouth": {
+      "county": "Dorset",
+      "town": "Weymouth",
+      "precision": "town_centre",
+      "lat": 50.60963,
+      "lon": -2.45434,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.61,
+        -2.45
+      ],
+      "frozen_10km_grid": [
+        140,
+        50
+      ],
+      "frozen_grid_offset_km": 5.57,
+      "straight_line_km_from_poole": 35.27,
+      "road_distance_km_from_poole": 52.13,
+      "road_distance_miles_from_poole": 32.4,
+      "drive_minutes_from_poole": 46.3,
+      "primary_corridor_label": "A35 / A354",
+      "arterial_corridors": [
+        "A35",
+        "A354"
+      ],
+      "corridor_notes": "South Dorset coastal town via A35 west to Dorchester then A354 south",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DOR-09",
+        "DOR-H15"
+      ]
+    },
+    "Dorset::Wimborne": {
+      "county": "Dorset",
+      "town": "Wimborne",
+      "precision": "town_centre",
+      "lat": 50.804,
+      "lon": -1.978,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.8,
+        -1.99
+      ],
+      "frozen_10km_grid": [
+        180,
+        70
+      ],
+      "frozen_grid_offset_km": 4.56,
+      "straight_line_km_from_poole": 9.72,
+      "road_distance_km_from_poole": 11.83,
+      "road_distance_miles_from_poole": 7.4,
+      "drive_minutes_from_poole": 17.6,
+      "primary_corridor_label": "A31 / A350",
+      "arterial_corridors": [
+        "A31",
+        "A350"
+      ],
+      "corridor_notes": "Directly on A31 trunk road north of Poole (via A349)",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "DOR-H06"
+      ]
+    },
+    "Dorset::Winterborne Houghton": {
+      "county": "Dorset",
+      "town": "Winterborne Houghton",
+      "precision": "town_centre",
+      "lat": 50.84321,
+      "lon": -2.27289,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.83,
+        -2.28
+      ],
+      "frozen_10km_grid": [
+        160,
+        70
+      ],
+      "frozen_grid_offset_km": 4.35,
+      "straight_line_km_from_poole": 24.75,
+      "road_distance_km_from_poole": 32.34,
+      "road_distance_miles_from_poole": 20.1,
+      "drive_minutes_from_poole": 45.1,
+      "primary_corridor_label": "A350 / A354",
+      "arterial_corridors": [
+        "A350",
+        "A354"
+      ],
+      "corridor_notes": "Rural North Dorset village west of A350/A354 near Blandford Forum",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "DOR-H11"
+      ]
+    },
+    "Hampshire::Aldershot": {
+      "county": "Hampshire",
+      "town": "Aldershot",
+      "precision": "town_centre",
+      "lat": 51.24942,
+      "lon": -0.76301,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.25,
+        -0.76
+      ],
+      "frozen_10km_grid": [
+        260,
+        120
+      ],
+      "frozen_grid_offset_km": 3.86,
+      "straight_line_km_from_poole": 103.95,
+      "road_distance_km_from_poole": 124.17,
+      "road_distance_miles_from_poole": 77.2,
+      "drive_minutes_from_poole": 98.7,
+      "primary_corridor_label": "M3 / A31",
+      "arterial_corridors": [
+        "M3",
+        "A31",
+        "M27"
+      ],
+      "corridor_notes": "Directly off A331/M3 J4 and A31 Hog's Back corridor",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H15",
+        "HAM-H13"
+      ]
+    },
+    "Hampshire::Basingstoke": {
+      "county": "Hampshire",
+      "town": "Basingstoke",
+      "precision": "town_centre",
+      "lat": 51.26283,
+      "lon": -1.0862,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.27,
+        -1.09
+      ],
+      "frozen_10km_grid": [
+        240,
+        120
+      ],
+      "frozen_grid_offset_km": 2.27,
+      "straight_line_km_from_poole": 87.35,
+      "road_distance_km_from_poole": 102.49,
+      "road_distance_miles_from_poole": 63.7,
+      "drive_minutes_from_poole": 78.9,
+      "primary_corridor_label": "M3 / A303",
+      "arterial_corridors": [
+        "M3",
+        "A303",
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Major North Hampshire hub on M3 J6-J7 (and A33 north to M4)",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-06",
+        "HAM-H20",
+        "HAM-H09"
+      ]
+    },
+    "Hampshire::Bishop’s Waltham": {
+      "county": "Hampshire",
+      "town": "Bishop’s Waltham",
+      "precision": "town_centre",
+      "lat": 50.95495,
+      "lon": -1.21399,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.95,
+        -1.21
+      ],
+      "frozen_10km_grid": [
+        230,
+        80
+      ],
+      "frozen_grid_offset_km": 3.81,
+      "straight_line_km_from_poole": 60.17,
+      "road_distance_km_from_poole": 76.07,
+      "road_distance_miles_from_poole": 47.3,
+      "drive_minutes_from_poole": 64.9,
+      "primary_corridor_label": "M27 / M3",
+      "arterial_corridors": [
+        "M27",
+        "M3",
+        "A31"
+      ],
+      "corridor_notes": "Market town on B2177/B3035 north of M27 J7-J9",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H01"
+      ]
+    },
+    "Hampshire::Blackwater": {
+      "county": "Hampshire",
+      "town": "Blackwater",
+      "precision": "town_centre",
+      "lat": 51.33056,
+      "lon": -0.77884,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.33,
+        -0.78
+      ],
+      "frozen_10km_grid": [
+        260,
+        130
+      ],
+      "frozen_grid_offset_km": 4.54,
+      "straight_line_km_from_poole": 108.43,
+      "road_distance_km_from_poole": 125.2,
+      "road_distance_miles_from_poole": 77.8,
+      "drive_minutes_from_poole": 94.5,
+      "primary_corridor_label": "M3",
+      "arterial_corridors": [
+        "M3",
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Directly on A30/A331 adjacent to M3 J4 on Hampshire/Surrey/Berkshire tri-border",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H23"
+      ]
+    },
+    "Hampshire::Bransgore": {
+      "county": "Hampshire",
+      "town": "Bransgore",
+      "precision": "town_centre",
+      "lat": 50.78283,
+      "lon": -1.73946,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 18.67,
+      "road_distance_km_from_poole": 24.6,
+      "road_distance_miles_from_poole": 15.3,
+      "drive_minutes_from_poole": 33.6,
+      "primary_corridor_label": "A35 / A31 / A338",
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "A338"
+      ],
+      "corridor_notes": "New Forest border village immediately NE of Christchurch and south of Ringwood/A31",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Hampshire::Chandler’s Ford": {
+      "county": "Hampshire",
+      "town": "Chandler’s Ford",
+      "precision": "town_centre",
+      "lat": 50.98284,
+      "lon": -1.38331,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 51.48,
+      "road_distance_km_from_poole": 61.48,
+      "road_distance_miles_from_poole": 38.2,
+      "drive_minutes_from_poole": 52.4,
+      "primary_corridor_label": "M3 / M27",
+      "arterial_corridors": [
+        "M3",
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Directly adjacent to M3 J12-J13 north of M27",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Hampshire::Durley": {
+      "county": "Hampshire",
+      "town": "Durley",
+      "precision": "town_centre",
+      "lat": 50.94701,
+      "lon": -1.26725,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.95,
+        -1.27
+      ],
+      "frozen_10km_grid": [
+        230,
+        80
+      ],
+      "frozen_grid_offset_km": 4.72,
+      "straight_line_km_from_poole": 56.44,
+      "road_distance_km_from_poole": 71.47,
+      "road_distance_miles_from_poole": 44.4,
+      "drive_minutes_from_poole": 60.5,
+      "primary_corridor_label": "M27 / M3",
+      "arterial_corridors": [
+        "M27",
+        "M3",
+        "A31"
+      ],
+      "corridor_notes": "Rural Meon Valley village north of M27 J7-J8",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H08"
+      ]
+    },
+    "Hampshire::Eastleigh": {
+      "county": "Hampshire",
+      "town": "Eastleigh",
+      "precision": "town_centre",
+      "lat": 50.96917,
+      "lon": -1.35173,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.97,
+        -1.35
+      ],
+      "frozen_10km_grid": [
+        220,
+        90
+      ],
+      "frozen_grid_offset_km": 4.65,
+      "straight_line_km_from_poole": 52.49,
+      "road_distance_km_from_poole": 62.02,
+      "road_distance_miles_from_poole": 38.5,
+      "drive_minutes_from_poole": 53.3,
+      "primary_corridor_label": "M27 / M3",
+      "arterial_corridors": [
+        "M27",
+        "M3",
+        "A31"
+      ],
+      "corridor_notes": "Directly at M27 J5 / M3 J13 interchange north of Southampton",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-07",
+        "HAM-02"
+      ]
+    },
+    "Hampshire::Fareham": {
+      "county": "Hampshire",
+      "town": "Fareham",
+      "precision": "town_centre",
+      "lat": 50.85,
+      "lon": -1.18,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.85,
+        -1.18
+      ],
+      "frozen_10km_grid": [
+        230,
+        70
+      ],
+      "frozen_grid_offset_km": 3.23,
+      "straight_line_km_from_poole": 58.39,
+      "road_distance_km_from_poole": 83.35,
+      "road_distance_miles_from_poole": 51.8,
+      "drive_minutes_from_poole": 67.2,
+      "primary_corridor_label": "M27",
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Directly on M27 J9-J11 corridor",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "HAM-H02"
+      ]
+    },
+    "Hampshire::Farnborough": {
+      "county": "Hampshire",
+      "town": "Farnborough",
+      "precision": "town_centre",
+      "lat": 51.29187,
+      "lon": -0.75398,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.29,
+        -0.75
+      ],
+      "frozen_10km_grid": [
+        260,
+        120
+      ],
+      "frozen_grid_offset_km": 2.51,
+      "straight_line_km_from_poole": 107.19,
+      "road_distance_km_from_poole": 126.44,
+      "road_distance_miles_from_poole": 78.6,
+      "drive_minutes_from_poole": 95.9,
+      "primary_corridor_label": "M3",
+      "arterial_corridors": [
+        "M3",
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Directly on M3 J4 on Hampshire/Surrey border",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H33",
+        "HAM-H32",
+        "HAM-H21"
+      ]
+    },
+    "Hampshire::Fleet": {
+      "county": "Hampshire",
+      "town": "Fleet",
+      "precision": "town_centre",
+      "lat": 51.2834,
+      "lon": -0.8456,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.28,
+        -0.84
+      ],
+      "frozen_10km_grid": [
+        260,
+        120
+      ],
+      "frozen_grid_offset_km": 4.17,
+      "straight_line_km_from_poole": 101.54,
+      "road_distance_km_from_poole": 118.84,
+      "road_distance_miles_from_poole": 73.8,
+      "drive_minutes_from_poole": 92.0,
+      "primary_corridor_label": "M3",
+      "arterial_corridors": [
+        "M3",
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Directly on M3 J4a in North-East Hampshire",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "HAM-H27"
+      ]
+    },
+    "Hampshire::Four Marks": {
+      "county": "Hampshire",
+      "town": "Four Marks",
+      "precision": "town_centre",
+      "lat": 51.11099,
+      "lon": -1.04582,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.11,
+        -1.05
+      ],
+      "frozen_10km_grid": [
+        240,
+        100
+      ],
+      "frozen_grid_offset_km": 2.11,
+      "straight_line_km_from_poole": 79.01,
+      "road_distance_km_from_poole": 91.32,
+      "road_distance_miles_from_poole": 56.7,
+      "drive_minutes_from_poole": 73.8,
+      "primary_corridor_label": "A31 / M3",
+      "arterial_corridors": [
+        "A31",
+        "M3",
+        "M27"
+      ],
+      "corridor_notes": "Directly on A31 between Winchester (M3 J9-J10) and Alton",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H18"
+      ]
+    },
+    "Hampshire::Havant": {
+      "county": "Hampshire",
+      "town": "Havant",
+      "precision": "town_centre",
+      "lat": 50.85167,
+      "lon": -0.98417,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.85,
+        -0.98
+      ],
+      "frozen_10km_grid": [
+        250,
+        70
+      ],
+      "frozen_grid_offset_km": 4.55,
+      "straight_line_km_from_poole": 71.83,
+      "road_distance_km_from_poole": 94.1,
+      "road_distance_miles_from_poole": 58.5,
+      "drive_minutes_from_poole": 72.9,
+      "primary_corridor_label": "M27",
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Directly on A27/M27 eastern continuation at A3(M) junction",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "HAM-H07",
+        "HAM-H06"
+      ]
+    },
+    "Hampshire::Hill Head": {
+      "county": "Hampshire",
+      "town": "Hill Head",
+      "precision": "town_centre",
+      "lat": 50.81828,
+      "lon": -1.23276,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.82,
+        -1.24
+      ],
+      "frozen_10km_grid": [
+        230,
+        70
+      ],
+      "frozen_grid_offset_km": 1.89,
+      "straight_line_km_from_poole": 53.98,
+      "road_distance_km_from_poole": 82.18,
+      "road_distance_miles_from_poole": 51.1,
+      "drive_minutes_from_poole": 70.5,
+      "primary_corridor_label": "M27",
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Solent coastal suburb south of Fareham / M27 J9-J10",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H12"
+      ]
+    },
+    "Hampshire::Hook": {
+      "county": "Hampshire",
+      "town": "Hook",
+      "precision": "town_centre",
+      "lat": 51.28307,
+      "lon": -0.95936,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 95.4,
+      "road_distance_km_from_poole": 108.91,
+      "road_distance_miles_from_poole": 67.7,
+      "drive_minutes_from_poole": 82.9,
+      "primary_corridor_label": "M3",
+      "arterial_corridors": [
+        "M3",
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Directly on M3 J5 east of Basingstoke",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Hampshire::Horndean": {
+      "county": "Hampshire",
+      "town": "Horndean",
+      "precision": "town_centre",
+      "lat": 50.92245,
+      "lon": -1.00224,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.92,
+        -1.0
+      ],
+      "frozen_10km_grid": [
+        240,
+        80
+      ],
+      "frozen_grid_offset_km": 4.85,
+      "straight_line_km_from_poole": 72.62,
+      "road_distance_km_from_poole": 101.21,
+      "road_distance_miles_from_poole": 62.9,
+      "drive_minutes_from_poole": 80.6,
+      "primary_corridor_label": "M27 / A3(M)",
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Directly on A3(M) north of Waterlooville/M27",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H31"
+      ]
+    },
+    "Hampshire::Horton Heath": {
+      "county": "Hampshire",
+      "town": "Horton Heath",
+      "precision": "town_centre",
+      "lat": 50.95391,
+      "lon": -1.29441,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.95,
+        -1.3
+      ],
+      "frozen_10km_grid": [
+        220,
+        80
+      ],
+      "frozen_grid_offset_km": 5.74,
+      "straight_line_km_from_poole": 55.1,
+      "road_distance_km_from_poole": 70.86,
+      "road_distance_miles_from_poole": 44.0,
+      "drive_minutes_from_poole": 59.8,
+      "primary_corridor_label": "M27 / M3",
+      "arterial_corridors": [
+        "M27",
+        "M3",
+        "A31"
+      ],
+      "corridor_notes": "East of Eastleigh/M27 J5-J7",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-03"
+      ]
+    },
+    "Hampshire::Kingsclere": {
+      "county": "Hampshire",
+      "town": "Kingsclere",
+      "precision": "town_centre",
+      "lat": 51.32662,
+      "lon": -1.24081,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 85.42,
+      "road_distance_km_from_poole": 110.85,
+      "road_distance_miles_from_poole": 68.9,
+      "drive_minutes_from_poole": 86.4,
+      "primary_corridor_label": "M3 / M4 / A303",
+      "arterial_corridors": [
+        "M3",
+        "M4",
+        "A303"
+      ],
+      "corridor_notes": "North Hampshire village on A339 between Basingstoke (M3) and Newbury (M4/A34)",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Hampshire::Lee-on-the-Solent": {
+      "county": "Hampshire",
+      "town": "Lee-on-the-Solent",
+      "precision": "town_centre",
+      "lat": 50.80158,
+      "lon": -1.19639,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.8,
+        -1.2
+      ],
+      "frozen_10km_grid": [
+        230,
+        70
+      ],
+      "frozen_grid_offset_km": 3.47,
+      "straight_line_km_from_poole": 56.15,
+      "road_distance_km_from_poole": 83.83,
+      "road_distance_miles_from_poole": 52.1,
+      "drive_minutes_from_poole": 74.0,
+      "primary_corridor_label": "M27",
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Solent coastal town south of Fareham / M27 J10-J11",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H28"
+      ]
+    },
+    "Hampshire::Lymington": {
+      "county": "Hampshire",
+      "town": "Lymington",
+      "precision": "town_centre",
+      "lat": 50.75838,
+      "lon": -1.54269,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.76,
+        -1.54
+      ],
+      "frozen_10km_grid": [
+        210,
+        60
+      ],
+      "frozen_grid_offset_km": 3.6,
+      "straight_line_km_from_poole": 31.35,
+      "road_distance_km_from_poole": 38.23,
+      "road_distance_miles_from_poole": 23.8,
+      "drive_minutes_from_poole": 50.0,
+      "primary_corridor_label": "A35 / A31 / M27",
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "M27"
+      ],
+      "corridor_notes": "New Forest coast town via A35/A337 south of A31/M27 corridor",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H19"
+      ]
+    },
+    "Hampshire::Oakley": {
+      "county": "Hampshire",
+      "town": "Oakley",
+      "precision": "town_centre",
+      "lat": 51.24836,
+      "lon": -1.18092,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.25,
+        -1.18
+      ],
+      "frozen_10km_grid": [
+        230,
+        120
+      ],
+      "frozen_grid_offset_km": 4.32,
+      "straight_line_km_from_poole": 81.55,
+      "road_distance_km_from_poole": 97.16,
+      "road_distance_miles_from_poole": 60.4,
+      "drive_minutes_from_poole": 75.4,
+      "primary_corridor_label": "M3 / A303",
+      "arterial_corridors": [
+        "M3",
+        "A303",
+        "A31"
+      ],
+      "corridor_notes": "West of Basingstoke near M3 J7 and A303",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H22"
+      ]
+    },
+    "Hampshire::Petersfield": {
+      "county": "Hampshire",
+      "town": "Petersfield",
+      "precision": "town_centre",
+      "lat": 51.00249,
+      "lon": -0.9392,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.0,
+        -0.94
+      ],
+      "frozen_10km_grid": [
+        250,
+        90
+      ],
+      "frozen_grid_offset_km": 1.19,
+      "straight_line_km_from_poole": 79.88,
+      "road_distance_km_from_poole": 111.35,
+      "road_distance_miles_from_poole": 69.2,
+      "drive_minutes_from_poole": 86.4,
+      "primary_corridor_label": "M27 / A3",
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Directly on A3 corridor north of M27/A3(M) toward Guildford/Surrey",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H25"
+      ]
+    },
+    "Hampshire::Portsmouth": {
+      "county": "Hampshire",
+      "town": "Portsmouth",
+      "precision": "town_centre",
+      "lat": 50.80583,
+      "lon": -1.08722,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.8,
+        -1.09
+      ],
+      "frozen_10km_grid": [
+        240,
+        70
+      ],
+      "frozen_grid_offset_km": 2.97,
+      "straight_line_km_from_poole": 63.8,
+      "road_distance_km_from_poole": 90.12,
+      "road_distance_miles_from_poole": 56.0,
+      "drive_minutes_from_poole": 70.4,
+      "primary_corridor_label": "M27",
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Major coastal city at M27/M275 terminus (and A3(M) south)",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "HAM-H24",
+        "HAM-H04"
+      ]
+    },
+    "Hampshire::Ringwood": {
+      "county": "Hampshire",
+      "town": "Ringwood",
+      "precision": "town_centre",
+      "lat": 50.84693,
+      "lon": -1.79142,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.85,
+        -1.79
+      ],
+      "frozen_10km_grid": [
+        190,
+        70
+      ],
+      "frozen_grid_offset_km": 1.86,
+      "straight_line_km_from_poole": 19.79,
+      "road_distance_km_from_poole": 26.09,
+      "road_distance_miles_from_poole": 16.2,
+      "drive_minutes_from_poole": 27.5,
+      "primary_corridor_label": "A31 / A338 / M27",
+      "arterial_corridors": [
+        "A31",
+        "A338",
+        "M27"
+      ],
+      "corridor_notes": "Gateway town directly on A31 at A338 junction, leading east to M27",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H03"
+      ]
+    },
+    "Hampshire::Southampton": {
+      "county": "Hampshire",
+      "town": "Southampton",
+      "precision": "town_centre",
+      "lat": 50.90253,
+      "lon": -1.40419,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.91,
+        -1.4
+      ],
+      "frozen_10km_grid": [
+        220,
+        80
+      ],
+      "frozen_grid_offset_km": 3.87,
+      "straight_line_km_from_poole": 45.64,
+      "road_distance_km_from_poole": 59.82,
+      "road_distance_miles_from_poole": 37.2,
+      "drive_minutes_from_poole": 54.0,
+      "primary_corridor_label": "A31 / M27 / M3",
+      "arterial_corridors": [
+        "A31",
+        "M27",
+        "M3"
+      ],
+      "corridor_notes": "Major Hampshire city at M27/M3 interchange via A31 east",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-04",
+        "HAM-H30",
+        "HAM-H29",
+        "HAM-H16",
+        "HAM-H11"
+      ]
+    },
+    "Hampshire::Southampton and Exeter (Devon)": {
+      "county": "Hampshire",
+      "town": "Southampton and Exeter (Devon)",
+      "precision": "multi_place_series_components",
+      "lat": 50.81407,
+      "lon": -2.46556,
+      "centroid_note": "Mean of component town centres; use component coordinates for point-level spatial analyses.",
+      "is_multi_place": true,
+      "components": [
+        {
+          "county": "Hampshire",
+          "town": "Southampton",
+          "lat": 50.90253,
+          "lon": -1.40419,
+          "straight_line_km_from_poole": 45.64,
+          "road_distance_km_from_poole": 59.82,
+          "drive_minutes_from_poole": 54.0,
+          "arterial_corridors": [
+            "A31",
+            "M27",
+            "M3"
+          ]
+        },
+        {
+          "county": "Devon",
+          "town": "Exeter",
+          "lat": 50.72561,
+          "lon": -3.52692,
+          "straight_line_km_from_poole": 108.67,
+          "road_distance_km_from_poole": 127.05,
+          "drive_minutes_from_poole": 111.8,
+          "arterial_corridors": [
+            "A35",
+            "A303",
+            "M5"
+          ]
+        }
+      ],
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 35.6,
+      "min_road_distance_km_from_poole": 59.82,
+      "max_road_distance_km_from_poole": 127.05,
+      "road_distance_km_from_poole": 93.44,
+      "road_distance_miles_from_poole": 58.1,
+      "drive_minutes_from_poole": 82.9,
+      "primary_corridor_label": "A303 / A31 / A35 / M27 / M3 / M5",
+      "arterial_corridors": [
+        "A303",
+        "A31",
+        "A35",
+        "M27",
+        "M3",
+        "M5"
+      ],
+      "corridor_notes": "Multi-locality series spanning 2 towns; distances given for centroid and min/max across components.",
+      "geocode_source": "Derived from verified component towns",
+      "obs_ids": [
+        "HAM-01"
+      ]
+    },
+    "Hampshire::Southsea": {
+      "county": "Hampshire",
+      "town": "Southsea",
+      "precision": "town_centre",
+      "lat": 50.785,
+      "lon": -1.07,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.78,
+        -1.08
+      ],
+      "frozen_10km_grid": [
+        240,
+        60
+      ],
+      "frozen_grid_offset_km": 4.94,
+      "straight_line_km_from_poole": 64.7,
+      "road_distance_km_from_poole": 93.33,
+      "road_distance_miles_from_poole": 58.0,
+      "drive_minutes_from_poole": 76.1,
+      "primary_corridor_label": "M27",
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Southern coastal district of Portsmouth via M27/M275",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "HAM-H26"
+      ]
+    },
+    "Hampshire::Titchfield": {
+      "county": "Hampshire",
+      "town": "Titchfield",
+      "precision": "town_centre",
+      "lat": 50.84903,
+      "lon": -1.23543,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.85,
+        -1.23
+      ],
+      "frozen_10km_grid": [
+        230,
+        70
+      ],
+      "frozen_grid_offset_km": 2.53,
+      "straight_line_km_from_poole": 54.6,
+      "road_distance_km_from_poole": 76.98,
+      "road_distance_miles_from_poole": 47.8,
+      "drive_minutes_from_poole": 63.6,
+      "primary_corridor_label": "M27",
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Directly on A27 immediately south of M27 J9",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H05"
+      ]
+    },
+    "Hampshire::Totton": {
+      "county": "Hampshire",
+      "town": "Totton",
+      "precision": "town_centre",
+      "lat": 50.91964,
+      "lon": -1.48946,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.92,
+        -1.49
+      ],
+      "frozen_10km_grid": [
+        210,
+        80
+      ],
+      "frozen_grid_offset_km": 0.75,
+      "straight_line_km_from_poole": 41.39,
+      "road_distance_km_from_poole": 52.38,
+      "road_distance_miles_from_poole": 32.5,
+      "drive_minutes_from_poole": 46.8,
+      "primary_corridor_label": "A31 / M27 / A35",
+      "arterial_corridors": [
+        "A31",
+        "M27",
+        "A35"
+      ],
+      "corridor_notes": "Directly at western terminus of M27 (J1-J2) where A31 meets A35/A36",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H14"
+      ]
+    },
+    "Hampshire::Warsash": {
+      "county": "Hampshire",
+      "town": "Warsash",
+      "precision": "town_centre",
+      "lat": 50.85468,
+      "lon": -1.29889,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.85,
+        -1.3
+      ],
+      "frozen_10km_grid": [
+        220,
+        70
+      ],
+      "frozen_grid_offset_km": 4.89,
+      "straight_line_km_from_poole": 50.5,
+      "road_distance_km_from_poole": 74.55,
+      "road_distance_miles_from_poole": 46.3,
+      "drive_minutes_from_poole": 64.3,
+      "primary_corridor_label": "M27",
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Solent suburb south of M27 J9",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H10"
+      ]
+    },
+    "Hampshire::Waterlooville": {
+      "county": "Hampshire",
+      "town": "Waterlooville",
+      "precision": "town_centre",
+      "lat": 50.88,
+      "lon": -1.03,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        50.88,
+        -1.03
+      ],
+      "frozen_10km_grid": [
+        240,
+        80
+      ],
+      "frozen_grid_offset_km": 5.38,
+      "straight_line_km_from_poole": 69.42,
+      "road_distance_km_from_poole": 96.44,
+      "road_distance_miles_from_poole": 59.9,
+      "drive_minutes_from_poole": 75.0,
+      "primary_corridor_label": "M27 / A3(M)",
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Directly on A3(M) immediately north of M27/A27",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "HAM-05"
+      ]
+    },
+    "Hampshire::Whitchurch": {
+      "county": "Hampshire",
+      "town": "Whitchurch",
+      "precision": "town_centre",
+      "lat": 51.2299,
+      "lon": -1.33843,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.23,
+        -1.34
+      ],
+      "frozen_10km_grid": [
+        220,
+        110
+      ],
+      "frozen_grid_offset_km": 4.52,
+      "straight_line_km_from_poole": 72.77,
+      "road_distance_km_from_poole": 92.72,
+      "road_distance_miles_from_poole": 57.6,
+      "drive_minutes_from_poole": 73.1,
+      "primary_corridor_label": "A303 / M3",
+      "arterial_corridors": [
+        "A303",
+        "M3",
+        "A31"
+      ],
+      "corridor_notes": "Directly on A34 just north of A303 and west of M3 J7-J8",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "HAM-H17"
+      ]
+    },
+    "Oxfordshire::Broadwell": {
+      "county": "Oxfordshire",
+      "town": "Broadwell",
+      "precision": "town_centre",
+      "lat": 51.73463,
+      "lon": -1.63585,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 115.75,
+      "road_distance_km_from_poole": 177.95,
+      "road_distance_miles_from_poole": 110.6,
+      "drive_minutes_from_poole": 138.7,
+      "primary_corridor_label": "M4 / A338",
+      "arterial_corridors": [
+        "M4",
+        "A338"
+      ],
+      "corridor_notes": "West Oxfordshire village near Carterton/A40, north of Swindon/M4 J15 via A419/A361",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Somerset::Bath": {
+      "county": "Somerset",
+      "town": "Bath",
+      "precision": "town_centre",
+      "lat": 51.38139,
+      "lon": -2.3597,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.38,
+        -2.36
+      ],
+      "frozen_10km_grid": [
+        150,
+        130
+      ],
+      "frozen_grid_offset_km": 1.15,
+      "straight_line_km_from_poole": 78.46,
+      "road_distance_km_from_poole": 93.12,
+      "road_distance_miles_from_poole": 57.9,
+      "drive_minutes_from_poole": 92.8,
+      "primary_corridor_label": "A350 / A36 / M4",
+      "arterial_corridors": [
+        "A350",
+        "M4",
+        "A303"
+      ],
+      "corridor_notes": "Directly south of M4 J18 via A46, linked south via A36/A350",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "SOM-H04"
+      ]
+    },
+    "Somerset::Bridgwater": {
+      "county": "Somerset",
+      "town": "Bridgwater",
+      "precision": "town_centre",
+      "lat": 51.12806,
+      "lon": -3.00417,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 84.93,
+      "road_distance_km_from_poole": 121.76,
+      "road_distance_miles_from_poole": 75.7,
+      "drive_minutes_from_poole": 106.0,
+      "primary_corridor_label": "M5 / A303",
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ],
+      "corridor_notes": "Directly on M5 J23-J24",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": []
+    },
+    "Somerset::Bridgwater, Yeovil, Somerton and Glastonbury": {
+      "county": "Somerset",
+      "town": "Bridgwater, Yeovil, Somerton and Glastonbury",
+      "precision": "multi_place_series_components",
+      "lat": 51.06783,
+      "lon": -2.77127,
+      "centroid_note": "Mean of component town centres; use component coordinates for point-level spatial analyses.",
+      "is_multi_place": true,
+      "components": [
+        {
+          "county": "Somerset",
+          "town": "Bridgwater",
+          "lat": 51.12806,
+          "lon": -3.00417,
+          "straight_line_km_from_poole": 84.93,
+          "road_distance_km_from_poole": 121.76,
+          "drive_minutes_from_poole": 106.0,
+          "arterial_corridors": [
+            "M5",
+            "A303"
+          ]
+        },
+        {
+          "county": "Somerset",
+          "town": "Yeovil",
+          "lat": 50.94205,
+          "lon": -2.63186,
+          "straight_line_km_from_poole": 51.99,
+          "road_distance_km_from_poole": 71.14,
+          "drive_minutes_from_poole": 64.1,
+          "arterial_corridors": [
+            "A303",
+            "A350",
+            "A35"
+          ]
+        },
+        {
+          "county": "Somerset",
+          "town": "Somerton",
+          "lat": 51.05371,
+          "lon": -2.73155,
+          "straight_line_km_from_poole": 64.49,
+          "road_distance_km_from_poole": 85.92,
+          "drive_minutes_from_poole": 79.7,
+          "arterial_corridors": [
+            "A303",
+            "M5"
+          ]
+        },
+        {
+          "county": "Somerset",
+          "town": "Glastonbury",
+          "lat": 51.1475,
+          "lon": -2.7175,
+          "straight_line_km_from_poole": 70.3,
+          "road_distance_km_from_poole": 98.95,
+          "drive_minutes_from_poole": 94.5,
+          "arterial_corridors": [
+            "A303",
+            "M5"
+          ]
+        }
+      ],
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 67.67,
+      "min_road_distance_km_from_poole": 71.14,
+      "max_road_distance_km_from_poole": 121.76,
+      "road_distance_km_from_poole": 94.44,
+      "road_distance_miles_from_poole": 58.7,
+      "drive_minutes_from_poole": 86.1,
+      "primary_corridor_label": "A303 / A35 / A350 / M5",
+      "arterial_corridors": [
+        "A303",
+        "A35",
+        "A350",
+        "M5"
+      ],
+      "corridor_notes": "Multi-locality series spanning 4 towns; distances given for centroid and min/max across components.",
+      "geocode_source": "Derived from verified component towns",
+      "obs_ids": [
+        "SOM-01"
+      ]
+    },
+    "Somerset::Cheddar": {
+      "county": "Somerset",
+      "town": "Cheddar",
+      "precision": "town_centre",
+      "lat": 51.27534,
+      "lon": -2.77665,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.28,
+        -2.78
+      ],
+      "frozen_10km_grid": [
+        120,
+        120
+      ],
+      "frozen_grid_offset_km": 0.9,
+      "straight_line_km_from_poole": 83.31,
+      "road_distance_km_from_poole": 115.25,
+      "road_distance_miles_from_poole": 71.6,
+      "drive_minutes_from_poole": 106.4,
+      "primary_corridor_label": "M5",
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ],
+      "corridor_notes": "Mendip village east of M5 J21-J22",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "SOM-H02"
+      ]
+    },
+    "Somerset::Clevedon": {
+      "county": "Somerset",
+      "town": "Clevedon",
+      "precision": "town_centre",
+      "lat": 51.43606,
+      "lon": -2.85265,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.44,
+        -2.86
+      ],
+      "frozen_10km_grid": [
+        110,
+        140
+      ],
+      "frozen_grid_offset_km": 5.96,
+      "straight_line_km_from_poole": 100.43,
+      "road_distance_km_from_poole": 132.8,
+      "road_distance_miles_from_poole": 82.5,
+      "drive_minutes_from_poole": 128.3,
+      "primary_corridor_label": "M5",
+      "arterial_corridors": [
+        "M5",
+        "M4"
+      ],
+      "corridor_notes": "North Somerset coastal town directly at M5 J20",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "SOM-03"
+      ]
+    },
+    "Somerset::Glastonbury": {
+      "county": "Somerset",
+      "town": "Glastonbury",
+      "precision": "town_centre",
+      "lat": 51.1475,
+      "lon": -2.7175,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 70.3,
+      "road_distance_km_from_poole": 98.95,
+      "road_distance_miles_from_poole": 61.5,
+      "drive_minutes_from_poole": 94.5,
+      "primary_corridor_label": "A303 / M5",
+      "arterial_corridors": [
+        "A303",
+        "M5"
+      ],
+      "corridor_notes": "Central Somerset town on A39 between A303 and M5 J23",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": []
+    },
+    "Somerset::Langford Budville": {
+      "county": "Somerset",
+      "town": "Langford Budville",
+      "precision": "town_centre",
+      "lat": 50.99856,
+      "lon": -3.26751,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.0,
+        -3.27
+      ],
+      "frozen_10km_grid": [
+        90,
+        90
+      ],
+      "frozen_grid_offset_km": 3.97,
+      "straight_line_km_from_poole": 95.43,
+      "road_distance_km_from_poole": 126.46,
+      "road_distance_miles_from_poole": 78.6,
+      "drive_minutes_from_poole": 110.9,
+      "primary_corridor_label": "M5 / A303",
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ],
+      "corridor_notes": "West Somerset village near Wellington / M5 J26",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "SOM-04"
+      ]
+    },
+    "Somerset::Nailsea": {
+      "county": "Somerset",
+      "town": "Nailsea",
+      "precision": "town_centre",
+      "lat": 51.43342,
+      "lon": -2.75851,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.43,
+        -2.76
+      ],
+      "frozen_10km_grid": [
+        120,
+        140
+      ],
+      "frozen_grid_offset_km": 3.62,
+      "straight_line_km_from_poole": 96.36,
+      "road_distance_km_from_poole": 133.94,
+      "road_distance_miles_from_poole": 83.2,
+      "drive_minutes_from_poole": 130.1,
+      "primary_corridor_label": "M5",
+      "arterial_corridors": [
+        "M5",
+        "M4"
+      ],
+      "corridor_notes": "North Somerset town west of Bristol near M5 J19-J20",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "SOM-H01"
+      ]
+    },
+    "Somerset::North Petherton": {
+      "county": "Somerset",
+      "town": "North Petherton",
+      "precision": "town_centre",
+      "lat": 51.09235,
+      "lon": -3.01511,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.09,
+        -3.02
+      ],
+      "frozen_10km_grid": [
+        100,
+        100
+      ],
+      "frozen_grid_offset_km": 4.05,
+      "straight_line_km_from_poole": 83.54,
+      "road_distance_km_from_poole": 116.9,
+      "road_distance_miles_from_poole": 72.6,
+      "drive_minutes_from_poole": 103.5,
+      "primary_corridor_label": "M5 / A303",
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ],
+      "corridor_notes": "Directly on A38 adjacent to M5 J24",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "SOM-H06"
+      ]
+    },
+    "Somerset::Shepton Mallet": {
+      "county": "Somerset",
+      "town": "Shepton Mallet",
+      "precision": "town_centre",
+      "lat": 51.193,
+      "lon": -2.546,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.19,
+        -2.55
+      ],
+      "frozen_10km_grid": [
+        140,
+        110
+      ],
+      "frozen_grid_offset_km": 3.21,
+      "straight_line_km_from_poole": 66.02,
+      "road_distance_km_from_poole": 93.97,
+      "road_distance_miles_from_poole": 58.4,
+      "drive_minutes_from_poole": 90.2,
+      "primary_corridor_label": "A303 / A350",
+      "arterial_corridors": [
+        "A303",
+        "A350"
+      ],
+      "corridor_notes": "Central Somerset hub on A37/A361 north of A303",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "SOM-H05"
+      ]
+    },
+    "Somerset::Somerton": {
+      "county": "Somerset",
+      "town": "Somerton",
+      "precision": "town_centre",
+      "lat": 51.05371,
+      "lon": -2.73155,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 64.49,
+      "road_distance_km_from_poole": 85.92,
+      "road_distance_miles_from_poole": 53.4,
+      "drive_minutes_from_poole": 79.7,
+      "primary_corridor_label": "A303 / M5",
+      "arterial_corridors": [
+        "A303",
+        "M5"
+      ],
+      "corridor_notes": "South Somerset town immediately north of A303 Podimore",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Somerset::Taunton": {
+      "county": "Somerset",
+      "town": "Taunton",
+      "precision": "town_centre",
+      "lat": 51.01472,
+      "lon": -3.10306,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.02,
+        -3.1
+      ],
+      "frozen_10km_grid": [
+        100,
+        90
+      ],
+      "frozen_grid_offset_km": 2.26,
+      "straight_line_km_from_poole": 85.28,
+      "road_distance_km_from_poole": 110.73,
+      "road_distance_miles_from_poole": 68.8,
+      "drive_minutes_from_poole": 98.4,
+      "primary_corridor_label": "M5 / A303",
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ],
+      "corridor_notes": "Somerset county town at M5 J25 and A358 link to A303",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "SOM-H03"
+      ]
+    },
+    "Somerset::Walton-in-Gordano": {
+      "county": "Somerset",
+      "town": "Walton-in-Gordano",
+      "precision": "town_centre",
+      "lat": 51.45398,
+      "lon": -2.82652,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.46,
+        -2.83
+      ],
+      "frozen_10km_grid": [
+        120,
+        140
+      ],
+      "frozen_grid_offset_km": 2.94,
+      "straight_line_km_from_poole": 100.95,
+      "road_distance_km_from_poole": 150.18,
+      "road_distance_miles_from_poole": 93.3,
+      "drive_minutes_from_poole": 132.7,
+      "primary_corridor_label": "M5",
+      "arterial_corridors": [
+        "M5",
+        "M4"
+      ],
+      "corridor_notes": "North Somerset coastal village between M5 J19 and J20",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "SOM-02"
+      ]
+    },
+    "Somerset::Yeovil": {
+      "county": "Somerset",
+      "town": "Yeovil",
+      "precision": "town_centre",
+      "lat": 50.94205,
+      "lon": -2.63186,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 51.99,
+      "road_distance_km_from_poole": 71.14,
+      "road_distance_miles_from_poole": 44.2,
+      "drive_minutes_from_poole": 64.1,
+      "primary_corridor_label": "A303 / A350",
+      "arterial_corridors": [
+        "A303",
+        "A350",
+        "A35"
+      ],
+      "corridor_notes": "South Somerset town on A30/A37 just south of A303 (via A350/A357 from Poole)",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Surrey::Epsom": {
+      "county": "Surrey",
+      "town": "Epsom",
+      "precision": "town_centre",
+      "lat": 51.33261,
+      "lon": -0.26782,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 138.15,
+      "road_distance_km_from_poole": 168.65,
+      "road_distance_miles_from_poole": 104.8,
+      "drive_minutes_from_poole": 126.2,
+      "primary_corridor_label": "M3 / A3",
+      "arterial_corridors": [
+        "M3",
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Affluent Surrey town near M25 J9 / A3, linked SW via M3/A31",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Surrey::Esher": {
+      "county": "Surrey",
+      "town": "Esher",
+      "precision": "town_centre",
+      "lat": 51.36939,
+      "lon": -0.36541,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 134.39,
+      "road_distance_km_from_poole": 162.15,
+      "road_distance_miles_from_poole": 100.8,
+      "drive_minutes_from_poole": 119.9,
+      "primary_corridor_label": "M3 / A3",
+      "arterial_corridors": [
+        "M3",
+        "M27",
+        "A31"
+      ],
+      "corridor_notes": "Affluent Surrey town directly on A3 inside M25, linked SW via M3/A31",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "West Sussex::East Grinstead": {
+      "county": "West Sussex",
+      "town": "East Grinstead",
+      "precision": "town_centre",
+      "lat": 51.12856,
+      "lon": -0.0143,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 145.41,
+      "road_distance_km_from_poole": 200.23,
+      "road_distance_miles_from_poole": 124.4,
+      "drive_minutes_from_poole": 149.8,
+      "primary_corridor_label": "M27 / M3 / M25",
+      "arterial_corridors": [
+        "M27",
+        "M3"
+      ],
+      "corridor_notes": "Sussex/Surrey border town on A22 east of M23/M25",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    },
+    "Wiltshire::Boscombe (near Amesbury)": {
+      "county": "Wiltshire",
+      "town": "Boscombe (near Amesbury)",
+      "precision": "town_centre",
+      "lat": 51.1471,
+      "lon": -1.71285,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.16,
+        -1.7
+      ],
+      "frozen_10km_grid": [
+        200,
+        110
+      ],
+      "frozen_grid_offset_km": 6.9,
+      "straight_line_km_from_poole": 51.48,
+      "road_distance_km_from_poole": 64.61,
+      "road_distance_miles_from_poole": 40.1,
+      "drive_minutes_from_poole": 67.2,
+      "primary_corridor_label": "A303 / A338",
+      "arterial_corridors": [
+        "A303",
+        "A338"
+      ],
+      "corridor_notes": "Bourne Valley village on A338 just 4 km south of A303 Amesbury",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "WIL-H06"
+      ]
+    },
+    "Wiltshire::Brinkworth": {
+      "county": "Wiltshire",
+      "town": "Brinkworth",
+      "precision": "town_centre",
+      "lat": 51.55976,
+      "lon": -1.97827,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.56,
+        -1.98
+      ],
+      "frozen_10km_grid": [
+        180,
+        150
+      ],
+      "frozen_grid_offset_km": 3.56,
+      "straight_line_km_from_poole": 93.75,
+      "road_distance_km_from_poole": 120.31,
+      "road_distance_miles_from_poole": 74.8,
+      "drive_minutes_from_poole": 117.8,
+      "primary_corridor_label": "M4 / A350",
+      "arterial_corridors": [
+        "M4",
+        "A350"
+      ],
+      "corridor_notes": "North Wiltshire village on B4042 directly north of M4 J16-J17",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "WIL-02"
+      ]
+    },
+    "Wiltshire::Calne": {
+      "county": "Wiltshire",
+      "town": "Calne",
+      "precision": "town_centre",
+      "lat": 51.43886,
+      "lon": -2.00132,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.44,
+        -2.0
+      ],
+      "frozen_10km_grid": [
+        180,
+        140
+      ],
+      "frozen_grid_offset_km": 5.62,
+      "straight_line_km_from_poole": 80.31,
+      "road_distance_km_from_poole": 102.65,
+      "road_distance_miles_from_poole": 63.8,
+      "drive_minutes_from_poole": 101.3,
+      "primary_corridor_label": "M4 / A350",
+      "arterial_corridors": [
+        "M4",
+        "A350"
+      ],
+      "corridor_notes": "On A4 east of Chippenham / A350 and south of M4 J16-J17",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "WIL-H01"
+      ]
+    },
+    "Wiltshire::Chippenham": {
+      "county": "Wiltshire",
+      "town": "Chippenham",
+      "precision": "town_centre",
+      "lat": 51.45876,
+      "lon": -2.1159,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.46,
+        -2.12
+      ],
+      "frozen_10km_grid": [
+        170,
+        140
+      ],
+      "frozen_grid_offset_km": 3.09,
+      "straight_line_km_from_poole": 83.03,
+      "road_distance_km_from_poole": 99.85,
+      "road_distance_miles_from_poole": 62.0,
+      "drive_minutes_from_poole": 98.7,
+      "primary_corridor_label": "M4 / A350",
+      "arterial_corridors": [
+        "M4",
+        "A350"
+      ],
+      "corridor_notes": "Directly on A350 just south of M4 J17",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "WIL-H02"
+      ]
+    },
+    "Wiltshire::Coombe Bissett": {
+      "county": "Wiltshire",
+      "town": "Coombe Bissett",
+      "precision": "town_centre",
+      "lat": 51.03492,
+      "lon": -1.84408,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.04,
+        -1.85
+      ],
+      "frozen_10km_grid": [
+        190,
+        90
+      ],
+      "frozen_grid_offset_km": 4.88,
+      "straight_line_km_from_poole": 36.71,
+      "road_distance_km_from_poole": 47.4,
+      "road_distance_miles_from_poole": 29.5,
+      "drive_minutes_from_poole": 46.7,
+      "primary_corridor_label": "A354 / A338",
+      "arterial_corridors": [
+        "A338",
+        "A31"
+      ],
+      "corridor_notes": "Village directly on A354 southwest of Salisbury toward Blandford/Poole",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "WIL-H11"
+      ]
+    },
+    "Wiltshire::Nettleton": {
+      "county": "Wiltshire",
+      "town": "Nettleton",
+      "precision": "town_centre",
+      "lat": 51.49977,
+      "lon": -2.26066,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.5,
+        -2.26
+      ],
+      "frozen_10km_grid": [
+        160,
+        140
+      ],
+      "frozen_grid_offset_km": 5.35,
+      "straight_line_km_from_poole": 89.2,
+      "road_distance_km_from_poole": 111.86,
+      "road_distance_miles_from_poole": 69.5,
+      "drive_minutes_from_poole": 114.4,
+      "primary_corridor_label": "M4 / A350",
+      "arterial_corridors": [
+        "M4",
+        "A350"
+      ],
+      "corridor_notes": "West Wiltshire village on A46/B4039 near M4 J17-J18",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "WIL-H10"
+      ]
+    },
+    "Wiltshire::Purton": {
+      "county": "Wiltshire",
+      "town": "Purton",
+      "precision": "town_centre",
+      "lat": 51.58838,
+      "lon": -1.86638,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.59,
+        -1.87
+      ],
+      "frozen_10km_grid": [
+        180,
+        150
+      ],
+      "frozen_grid_offset_km": 5.95,
+      "straight_line_km_from_poole": 97.27,
+      "road_distance_km_from_poole": 124.86,
+      "road_distance_miles_from_poole": 77.6,
+      "drive_minutes_from_poole": 124.3,
+      "primary_corridor_label": "M4 / A350",
+      "arterial_corridors": [
+        "M4",
+        "A350"
+      ],
+      "corridor_notes": "North Wiltshire village northwest of Swindon / M4 J16",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "WIL-H03"
+      ]
+    },
+    "Wiltshire::Salisbury": {
+      "county": "Wiltshire",
+      "town": "Salisbury",
+      "precision": "town_centre",
+      "lat": 51.06972,
+      "lon": -1.795,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.07,
+        -1.8
+      ],
+      "frozen_10km_grid": [
+        190,
+        100
+      ],
+      "frozen_grid_offset_km": 3.53,
+      "straight_line_km_from_poole": 41.42,
+      "road_distance_km_from_poole": 53.43,
+      "road_distance_miles_from_poole": 33.2,
+      "drive_minutes_from_poole": 55.0,
+      "primary_corridor_label": "A338 / A303 / A354",
+      "arterial_corridors": [
+        "A338",
+        "A303",
+        "A31"
+      ],
+      "corridor_notes": "South Wiltshire cathedral city directly north via A338/A354, 13 km south of A303",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "WIL-03",
+        "WIL-01",
+        "WIL-H12",
+        "WIL-H08"
+      ]
+    },
+    "Wiltshire::Sherston": {
+      "county": "Wiltshire",
+      "town": "Sherston",
+      "precision": "town_centre",
+      "lat": 51.57155,
+      "lon": -2.21235,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.57,
+        -2.21
+      ],
+      "frozen_10km_grid": [
+        160,
+        150
+      ],
+      "frozen_grid_offset_km": 2.25,
+      "straight_line_km_from_poole": 96.39,
+      "road_distance_km_from_poole": 116.44,
+      "road_distance_miles_from_poole": 72.4,
+      "drive_minutes_from_poole": 116.5,
+      "primary_corridor_label": "M4 / A350",
+      "arterial_corridors": [
+        "M4",
+        "A350"
+      ],
+      "corridor_notes": "North-West Wiltshire village north of M4 J17-J18 near Gloucestershire border",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "WIL-H09"
+      ]
+    },
+    "Wiltshire::Stratton St Margaret (Swindon)": {
+      "county": "Wiltshire",
+      "town": "Stratton St Margaret (Swindon)",
+      "precision": "town_centre",
+      "lat": 51.58441,
+      "lon": -1.74923,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.58,
+        -1.76
+      ],
+      "frozen_10km_grid": [
+        190,
+        150
+      ],
+      "frozen_grid_offset_km": 4.46,
+      "straight_line_km_from_poole": 97.86,
+      "road_distance_km_from_poole": 153.08,
+      "road_distance_miles_from_poole": 95.1,
+      "drive_minutes_from_poole": 116.6,
+      "primary_corridor_label": "M4 / A338",
+      "arterial_corridors": [
+        "M4",
+        "A338"
+      ],
+      "corridor_notes": "Northeast Swindon suburb adjacent to A419 and M4 J15",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": [
+        "WIL-H07"
+      ]
+    },
+    "Wiltshire::Swindon": {
+      "county": "Wiltshire",
+      "town": "Swindon",
+      "precision": "town_centre",
+      "lat": 51.56,
+      "lon": -1.78,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.56,
+        -1.78
+      ],
+      "frozen_10km_grid": [
+        190,
+        150
+      ],
+      "frozen_grid_offset_km": 1.04,
+      "straight_line_km_from_poole": 94.84,
+      "road_distance_km_from_poole": 152.83,
+      "road_distance_miles_from_poole": 95.0,
+      "drive_minutes_from_poole": 119.2,
+      "primary_corridor_label": "M4 / A338 / A303",
+      "arterial_corridors": [
+        "M4",
+        "A338",
+        "A303"
+      ],
+      "corridor_notes": "Major North Wiltshire hub directly on M4 J15-J16",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "WIL-H04"
+      ]
+    },
+    "Wiltshire::Trowbridge": {
+      "county": "Wiltshire",
+      "town": "Trowbridge",
+      "precision": "town_centre",
+      "lat": 51.32,
+      "lon": -2.208,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": true,
+      "towns_txt_latlon": [
+        51.32,
+        -2.21
+      ],
+      "frozen_10km_grid": [
+        160,
+        120
+      ],
+      "frozen_grid_offset_km": 4.35,
+      "straight_line_km_from_poole": 68.9,
+      "road_distance_km_from_poole": 82.83,
+      "road_distance_miles_from_poole": 51.5,
+      "drive_minutes_from_poole": 83.1,
+      "primary_corridor_label": "A350 / A303 / M4",
+      "arterial_corridors": [
+        "A350",
+        "A303",
+        "M4"
+      ],
+      "corridor_notes": "Wiltshire county town directly west of A350 between A303 and M4 J17",
+      "geocode_source": "Wikipedia/OSGB",
+      "obs_ids": [
+        "WIL-H05"
+      ]
+    },
+    "Wiltshire::Westbury": {
+      "county": "Wiltshire",
+      "town": "Westbury",
+      "precision": "town_centre",
+      "lat": 51.26108,
+      "lon": -2.18365,
+      "is_multi_place": false,
+      "in_frozen_towns_txt": false,
+      "towns_txt_latlon": null,
+      "frozen_10km_grid": null,
+      "frozen_grid_offset_km": null,
+      "straight_line_km_from_poole": 62.14,
+      "road_distance_km_from_poole": 73.86,
+      "road_distance_miles_from_poole": 45.9,
+      "drive_minutes_from_poole": 72.7,
+      "primary_corridor_label": "A350 / A303",
+      "arterial_corridors": [
+        "A350",
+        "A303"
+      ],
+      "corridor_notes": "West Wiltshire town directly on A350 north of Warminster / A303",
+      "geocode_source": "OSM Nominatim",
+      "obs_ids": []
+    }
+  },
+  "by_observation_id": {
+    "DOR-15": {
+      "county": "Dorset",
+      "town": "Poole area",
+      "lookup_key": "Dorset::Poole area",
+      "lat": 50.71667,
+      "lon": -1.98333,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 0.0,
+      "road_distance_km_from_poole": 0.0,
+      "drive_minutes_from_poole": 0.0,
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "A350",
+        "A338"
+      ]
+    },
+    "SOM-04": {
+      "county": "Somerset",
+      "town": "Langford Budville",
+      "lookup_key": "Somerset::Langford Budville",
+      "lat": 50.99856,
+      "lon": -3.26751,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 95.43,
+      "road_distance_km_from_poole": 126.46,
+      "drive_minutes_from_poole": 110.9,
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ]
+    },
+    "DEV-06": {
+      "county": "Devon",
+      "town": "Uffculme",
+      "lookup_key": "Devon::Uffculme",
+      "lat": 50.90636,
+      "lon": -3.32653,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 96.7,
+      "road_distance_km_from_poole": 119.25,
+      "drive_minutes_from_poole": 114.9,
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ]
+    },
+    "DEV-05": {
+      "county": "Devon",
+      "town": "Dawlish",
+      "lookup_key": "Devon::Dawlish",
+      "lat": 50.57974,
+      "lon": -3.46893,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 105.84,
+      "road_distance_km_from_poole": 150.44,
+      "drive_minutes_from_poole": 127.4,
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ]
+    },
+    "DOR-14": {
+      "county": "Dorset",
+      "town": "Stalbridge",
+      "lookup_key": "Dorset::Stalbridge",
+      "lat": 50.9594,
+      "lon": -2.3784,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 38.71,
+      "road_distance_km_from_poole": 47.85,
+      "drive_minutes_from_poole": 51.6,
+      "arterial_corridors": [
+        "A350",
+        "A303"
+      ]
+    },
+    "HAM-07": {
+      "county": "Hampshire",
+      "town": "Eastleigh",
+      "lookup_key": "Hampshire::Eastleigh",
+      "lat": 50.96917,
+      "lon": -1.35173,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 52.49,
+      "road_distance_km_from_poole": 62.02,
+      "drive_minutes_from_poole": 53.3,
+      "arterial_corridors": [
+        "M27",
+        "M3",
+        "A31"
+      ]
+    },
+    "DOR-13": {
+      "county": "Dorset",
+      "town": "West Moors",
+      "lookup_key": "Dorset::West Moors",
+      "lat": 50.82499,
+      "lon": -1.88842,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 13.77,
+      "road_distance_km_from_poole": 18.11,
+      "drive_minutes_from_poole": 21.6,
+      "arterial_corridors": [
+        "A31"
+      ]
+    },
+    "DOR-12": {
+      "county": "Dorset",
+      "town": "West Moors",
+      "lookup_key": "Dorset::West Moors",
+      "lat": 50.82499,
+      "lon": -1.88842,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 13.77,
+      "road_distance_km_from_poole": 18.11,
+      "drive_minutes_from_poole": 21.6,
+      "arterial_corridors": [
+        "A31"
+      ]
+    },
+    "DOR-11": {
+      "county": "Dorset",
+      "town": "West Moors",
+      "lookup_key": "Dorset::West Moors",
+      "lat": 50.82499,
+      "lon": -1.88842,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 13.77,
+      "road_distance_km_from_poole": 18.11,
+      "drive_minutes_from_poole": 21.6,
+      "arterial_corridors": [
+        "A31"
+      ]
+    },
+    "DOR-10": {
+      "county": "Dorset",
+      "town": "West Moors",
+      "lookup_key": "Dorset::West Moors",
+      "lat": 50.82499,
+      "lon": -1.88842,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 13.77,
+      "road_distance_km_from_poole": 18.11,
+      "drive_minutes_from_poole": 21.6,
+      "arterial_corridors": [
+        "A31"
+      ]
+    },
+    "DOR-09": {
+      "county": "Dorset",
+      "town": "Weymouth",
+      "lookup_key": "Dorset::Weymouth",
+      "lat": 50.60963,
+      "lon": -2.45434,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 35.27,
+      "road_distance_km_from_poole": 52.13,
+      "drive_minutes_from_poole": 46.3,
+      "arterial_corridors": [
+        "A35",
+        "A354"
+      ]
+    },
+    "WIL-03": {
+      "county": "Wiltshire",
+      "town": "Salisbury",
+      "lookup_key": "Wiltshire::Salisbury",
+      "lat": 51.06972,
+      "lon": -1.795,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 41.42,
+      "road_distance_km_from_poole": 53.43,
+      "drive_minutes_from_poole": 55.0,
+      "arterial_corridors": [
+        "A338",
+        "A303",
+        "A31"
+      ]
+    },
+    "DOR-08": {
+      "county": "Dorset",
+      "town": "Stalbridge",
+      "lookup_key": "Dorset::Stalbridge",
+      "lat": 50.9594,
+      "lon": -2.3784,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 38.71,
+      "road_distance_km_from_poole": 47.85,
+      "drive_minutes_from_poole": 51.6,
+      "arterial_corridors": [
+        "A350",
+        "A303"
+      ]
+    },
+    "DOR-07": {
+      "county": "Dorset",
+      "town": "Poole · Penn Hill",
+      "lookup_key": "Dorset::Poole · Penn Hill",
+      "lat": 50.72241,
+      "lon": -1.92728,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 4.0,
+      "road_distance_km_from_poole": 5.65,
+      "drive_minutes_from_poole": 10.0,
+      "arterial_corridors": [
+        "A35",
+        "A338"
+      ]
+    },
+    "WIL-02": {
+      "county": "Wiltshire",
+      "town": "Brinkworth",
+      "lookup_key": "Wiltshire::Brinkworth",
+      "lat": 51.55976,
+      "lon": -1.97827,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 93.75,
+      "road_distance_km_from_poole": 120.31,
+      "drive_minutes_from_poole": 117.8,
+      "arterial_corridors": [
+        "M4",
+        "A350"
+      ]
+    },
+    "DOR-06": {
+      "county": "Dorset",
+      "town": "Poole · Canford Heath East",
+      "lookup_key": "Dorset::Poole · Canford Heath East",
+      "lat": 50.75131,
+      "lon": -1.96807,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 4.0,
+      "road_distance_km_from_poole": 7.2,
+      "drive_minutes_from_poole": 10.9,
+      "arterial_corridors": [
+        "A31",
+        "A35",
+        "A350"
+      ]
+    },
+    "DOR-05": {
+      "county": "Dorset",
+      "town": "Bournemouth",
+      "lookup_key": "Dorset::Bournemouth",
+      "lat": 50.72,
+      "lon": -1.88,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 7.28,
+      "road_distance_km_from_poole": 9.53,
+      "drive_minutes_from_poole": 16.2,
+      "arterial_corridors": [
+        "A338",
+        "A35",
+        "A31"
+      ]
+    },
+    "WIL-01": {
+      "county": "Wiltshire",
+      "town": "Salisbury",
+      "lookup_key": "Wiltshire::Salisbury",
+      "lat": 51.06972,
+      "lon": -1.795,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 41.42,
+      "road_distance_km_from_poole": 53.43,
+      "drive_minutes_from_poole": 55.0,
+      "arterial_corridors": [
+        "A338",
+        "A303",
+        "A31"
+      ]
+    },
+    "HAM-06": {
+      "county": "Hampshire",
+      "town": "Basingstoke",
+      "lookup_key": "Hampshire::Basingstoke",
+      "lat": 51.26283,
+      "lon": -1.0862,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 87.35,
+      "road_distance_km_from_poole": 102.49,
+      "drive_minutes_from_poole": 78.9,
+      "arterial_corridors": [
+        "M3",
+        "A303",
+        "M27",
+        "A31"
+      ]
+    },
+    "DEV-04": {
+      "county": "Devon",
+      "town": "Plymouth",
+      "lookup_key": "Devon::Plymouth",
+      "lat": 50.37139,
+      "lon": -4.14222,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 157.3,
+      "road_distance_km_from_poole": 195.45,
+      "drive_minutes_from_poole": 157.9,
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ]
+    },
+    "SOM-03": {
+      "county": "Somerset",
+      "town": "Clevedon",
+      "lookup_key": "Somerset::Clevedon",
+      "lat": 51.43606,
+      "lon": -2.85265,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 100.43,
+      "road_distance_km_from_poole": 132.8,
+      "drive_minutes_from_poole": 128.3,
+      "arterial_corridors": [
+        "M5",
+        "M4"
+      ]
+    },
+    "SOM-02": {
+      "county": "Somerset",
+      "town": "Walton-in-Gordano",
+      "lookup_key": "Somerset::Walton-in-Gordano",
+      "lat": 51.45398,
+      "lon": -2.82652,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 100.95,
+      "road_distance_km_from_poole": 150.18,
+      "drive_minutes_from_poole": 132.7,
+      "arterial_corridors": [
+        "M5",
+        "M4"
+      ]
+    },
+    "DEV-03": {
+      "county": "Devon",
+      "town": "Exeter and Kennford",
+      "lookup_key": "Devon::Exeter and Kennford",
+      "lat": 50.69605,
+      "lon": -3.53118,
+      "is_multi_place": true,
+      "straight_line_km_from_poole": 109.02,
+      "road_distance_km_from_poole": 130.04,
+      "drive_minutes_from_poole": 111.6,
+      "arterial_corridors": [
+        "A303",
+        "A35",
+        "M5"
+      ]
+    },
+    "DOR-04": {
+      "county": "Dorset",
+      "town": "Poole",
+      "lookup_key": "Dorset::Poole",
+      "lat": 50.71667,
+      "lon": -1.98333,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 0.0,
+      "road_distance_km_from_poole": 0.0,
+      "drive_minutes_from_poole": 0.0,
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "A350",
+        "A338"
+      ]
+    },
+    "DOR-03": {
+      "county": "Dorset",
+      "town": "Poole",
+      "lookup_key": "Dorset::Poole",
+      "lat": 50.71667,
+      "lon": -1.98333,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 0.0,
+      "road_distance_km_from_poole": 0.0,
+      "drive_minutes_from_poole": 0.0,
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "A350",
+        "A338"
+      ]
+    },
+    "DOR-02": {
+      "county": "Dorset",
+      "town": "Thornford",
+      "lookup_key": "Dorset::Thornford",
+      "lat": 50.91764,
+      "lon": -2.56317,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 46.46,
+      "road_distance_km_from_poole": 64.86,
+      "drive_minutes_from_poole": 60.1,
+      "arterial_corridors": [
+        "A350",
+        "A35",
+        "A303"
+      ]
+    },
+    "DEV-02": {
+      "county": "Devon",
+      "town": "Plymouth",
+      "lookup_key": "Devon::Plymouth",
+      "lat": 50.37139,
+      "lon": -4.14222,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 157.3,
+      "road_distance_km_from_poole": 195.45,
+      "drive_minutes_from_poole": 157.9,
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ]
+    },
+    "SOM-01": {
+      "county": "Somerset",
+      "town": "Bridgwater, Yeovil, Somerton and Glastonbury",
+      "lookup_key": "Somerset::Bridgwater, Yeovil, Somerton and Glastonbury",
+      "lat": 51.06783,
+      "lon": -2.77127,
+      "is_multi_place": true,
+      "straight_line_km_from_poole": 67.67,
+      "road_distance_km_from_poole": 94.44,
+      "drive_minutes_from_poole": 86.1,
+      "arterial_corridors": [
+        "A303",
+        "A35",
+        "A350",
+        "M5"
+      ]
+    },
+    "DOR-01": {
+      "county": "Dorset",
+      "town": "Poole",
+      "lookup_key": "Dorset::Poole",
+      "lat": 50.71667,
+      "lon": -1.98333,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 0.0,
+      "road_distance_km_from_poole": 0.0,
+      "drive_minutes_from_poole": 0.0,
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "A350",
+        "A338"
+      ]
+    },
+    "HAM-05": {
+      "county": "Hampshire",
+      "town": "Waterlooville",
+      "lookup_key": "Hampshire::Waterlooville",
+      "lat": 50.88,
+      "lon": -1.03,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 69.42,
+      "road_distance_km_from_poole": 96.44,
+      "drive_minutes_from_poole": 75.0,
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ]
+    },
+    "DEV-01": {
+      "county": "Devon",
+      "town": "Torquay",
+      "lookup_key": "Devon::Torquay",
+      "lat": 50.47,
+      "lon": -3.53,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 112.57,
+      "road_distance_km_from_poole": 159.27,
+      "drive_minutes_from_poole": 133.9,
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ]
+    },
+    "HAM-04": {
+      "county": "Hampshire",
+      "town": "Southampton",
+      "lookup_key": "Hampshire::Southampton",
+      "lat": 50.90253,
+      "lon": -1.40419,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 45.64,
+      "road_distance_km_from_poole": 59.82,
+      "drive_minutes_from_poole": 54.0,
+      "arterial_corridors": [
+        "A31",
+        "M27",
+        "M3"
+      ]
+    },
+    "HAM-03": {
+      "county": "Hampshire",
+      "town": "Horton Heath",
+      "lookup_key": "Hampshire::Horton Heath",
+      "lat": 50.95391,
+      "lon": -1.29441,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 55.1,
+      "road_distance_km_from_poole": 70.86,
+      "drive_minutes_from_poole": 59.8,
+      "arterial_corridors": [
+        "M27",
+        "M3",
+        "A31"
+      ]
+    },
+    "HAM-02": {
+      "county": "Hampshire",
+      "town": "Eastleigh",
+      "lookup_key": "Hampshire::Eastleigh",
+      "lat": 50.96917,
+      "lon": -1.35173,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 52.49,
+      "road_distance_km_from_poole": 62.02,
+      "drive_minutes_from_poole": 53.3,
+      "arterial_corridors": [
+        "M27",
+        "M3",
+        "A31"
+      ]
+    },
+    "HAM-01": {
+      "county": "Hampshire",
+      "town": "Southampton and Exeter (Devon)",
+      "lookup_key": "Hampshire::Southampton and Exeter (Devon)",
+      "lat": 50.81407,
+      "lon": -2.46556,
+      "is_multi_place": true,
+      "straight_line_km_from_poole": 35.6,
+      "road_distance_km_from_poole": 93.44,
+      "drive_minutes_from_poole": 82.9,
+      "arterial_corridors": [
+        "A303",
+        "A31",
+        "A35",
+        "M27",
+        "M3",
+        "M5"
+      ]
+    },
+    "DOR-H18": {
+      "county": "Dorset",
+      "town": "Stalbridge",
+      "lookup_key": "Dorset::Stalbridge",
+      "lat": 50.9594,
+      "lon": -2.3784,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 38.71,
+      "road_distance_km_from_poole": 47.85,
+      "drive_minutes_from_poole": 51.6,
+      "arterial_corridors": [
+        "A350",
+        "A303"
+      ]
+    },
+    "DEV-H10": {
+      "county": "Devon",
+      "town": "Kingskerswell",
+      "lookup_key": "Devon::Kingskerswell",
+      "lat": 50.50121,
+      "lon": -3.58202,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 115.33,
+      "road_distance_km_from_poole": 152.87,
+      "drive_minutes_from_poole": 125.7,
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ]
+    },
+    "DEV-H09": {
+      "county": "Devon",
+      "town": "Plymouth",
+      "lookup_key": "Devon::Plymouth",
+      "lat": 50.37139,
+      "lon": -4.14222,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 157.3,
+      "road_distance_km_from_poole": 195.45,
+      "drive_minutes_from_poole": 157.9,
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ]
+    },
+    "DEV-H08": {
+      "county": "Devon",
+      "town": "Plymouth",
+      "lookup_key": "Devon::Plymouth",
+      "lat": 50.37139,
+      "lon": -4.14222,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 157.3,
+      "road_distance_km_from_poole": 195.45,
+      "drive_minutes_from_poole": 157.9,
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ]
+    },
+    "HAM-H33": {
+      "county": "Hampshire",
+      "town": "Farnborough",
+      "lookup_key": "Hampshire::Farnborough",
+      "lat": 51.29187,
+      "lon": -0.75398,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 107.19,
+      "road_distance_km_from_poole": 126.44,
+      "drive_minutes_from_poole": 95.9,
+      "arterial_corridors": [
+        "M3",
+        "M27",
+        "A31"
+      ]
+    },
+    "HAM-H32": {
+      "county": "Hampshire",
+      "town": "Farnborough",
+      "lookup_key": "Hampshire::Farnborough",
+      "lat": 51.29187,
+      "lon": -0.75398,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 107.19,
+      "road_distance_km_from_poole": 126.44,
+      "drive_minutes_from_poole": 95.9,
+      "arterial_corridors": [
+        "M3",
+        "M27",
+        "A31"
+      ]
+    },
+    "HAM-H31": {
+      "county": "Hampshire",
+      "town": "Horndean",
+      "lookup_key": "Hampshire::Horndean",
+      "lat": 50.92245,
+      "lon": -1.00224,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 72.62,
+      "road_distance_km_from_poole": 101.21,
+      "drive_minutes_from_poole": 80.6,
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ]
+    },
+    "HAM-H30": {
+      "county": "Hampshire",
+      "town": "Southampton",
+      "lookup_key": "Hampshire::Southampton",
+      "lat": 50.90253,
+      "lon": -1.40419,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 45.64,
+      "road_distance_km_from_poole": 59.82,
+      "drive_minutes_from_poole": 54.0,
+      "arterial_corridors": [
+        "A31",
+        "M27",
+        "M3"
+      ]
+    },
+    "DEV-H07": {
+      "county": "Devon",
+      "town": "Exeter",
+      "lookup_key": "Devon::Exeter",
+      "lat": 50.72561,
+      "lon": -3.52692,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 108.67,
+      "road_distance_km_from_poole": 127.05,
+      "drive_minutes_from_poole": 111.8,
+      "arterial_corridors": [
+        "A35",
+        "A303",
+        "M5"
+      ]
+    },
+    "SOM-H06": {
+      "county": "Somerset",
+      "town": "North Petherton",
+      "lookup_key": "Somerset::North Petherton",
+      "lat": 51.09235,
+      "lon": -3.01511,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 83.54,
+      "road_distance_km_from_poole": 116.9,
+      "drive_minutes_from_poole": 103.5,
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ]
+    },
+    "WIL-H12": {
+      "county": "Wiltshire",
+      "town": "Salisbury",
+      "lookup_key": "Wiltshire::Salisbury",
+      "lat": 51.06972,
+      "lon": -1.795,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 41.42,
+      "road_distance_km_from_poole": 53.43,
+      "drive_minutes_from_poole": 55.0,
+      "arterial_corridors": [
+        "A338",
+        "A303",
+        "A31"
+      ]
+    },
+    "DOR-H17": {
+      "county": "Dorset",
+      "town": "Blandford Forum",
+      "lookup_key": "Dorset::Blandford Forum",
+      "lat": 50.856,
+      "lon": -2.16518,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 20.09,
+      "road_distance_km_from_poole": 23.88,
+      "drive_minutes_from_poole": 27.1,
+      "arterial_corridors": [
+        "A350",
+        "A354"
+      ]
+    },
+    "DOR-H16": {
+      "county": "Dorset",
+      "town": "Bournemouth",
+      "lookup_key": "Dorset::Bournemouth",
+      "lat": 50.72,
+      "lon": -1.88,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 7.28,
+      "road_distance_km_from_poole": 9.53,
+      "drive_minutes_from_poole": 16.2,
+      "arterial_corridors": [
+        "A338",
+        "A35",
+        "A31"
+      ]
+    },
+    "WIL-H11": {
+      "county": "Wiltshire",
+      "town": "Coombe Bissett",
+      "lookup_key": "Wiltshire::Coombe Bissett",
+      "lat": 51.03492,
+      "lon": -1.84408,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 36.71,
+      "road_distance_km_from_poole": 47.4,
+      "drive_minutes_from_poole": 46.7,
+      "arterial_corridors": [
+        "A338",
+        "A31"
+      ]
+    },
+    "WIL-H10": {
+      "county": "Wiltshire",
+      "town": "Nettleton",
+      "lookup_key": "Wiltshire::Nettleton",
+      "lat": 51.49977,
+      "lon": -2.26066,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 89.2,
+      "road_distance_km_from_poole": 111.86,
+      "drive_minutes_from_poole": 114.4,
+      "arterial_corridors": [
+        "M4",
+        "A350"
+      ]
+    },
+    "WIL-H09": {
+      "county": "Wiltshire",
+      "town": "Sherston",
+      "lookup_key": "Wiltshire::Sherston",
+      "lat": 51.57155,
+      "lon": -2.21235,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 96.39,
+      "road_distance_km_from_poole": 116.44,
+      "drive_minutes_from_poole": 116.5,
+      "arterial_corridors": [
+        "M4",
+        "A350"
+      ]
+    },
+    "DOR-H15": {
+      "county": "Dorset",
+      "town": "Weymouth",
+      "lookup_key": "Dorset::Weymouth",
+      "lat": 50.60963,
+      "lon": -2.45434,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 35.27,
+      "road_distance_km_from_poole": 52.13,
+      "drive_minutes_from_poole": 46.3,
+      "arterial_corridors": [
+        "A35",
+        "A354"
+      ]
+    },
+    "DEV-H06": {
+      "county": "Devon",
+      "town": "Plymouth",
+      "lookup_key": "Devon::Plymouth",
+      "lat": 50.37139,
+      "lon": -4.14222,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 157.3,
+      "road_distance_km_from_poole": 195.45,
+      "drive_minutes_from_poole": 157.9,
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ]
+    },
+    "SOM-H05": {
+      "county": "Somerset",
+      "town": "Shepton Mallet",
+      "lookup_key": "Somerset::Shepton Mallet",
+      "lat": 51.193,
+      "lon": -2.546,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 66.02,
+      "road_distance_km_from_poole": 93.97,
+      "drive_minutes_from_poole": 90.2,
+      "arterial_corridors": [
+        "A303",
+        "A350"
+      ]
+    },
+    "HAM-H29": {
+      "county": "Hampshire",
+      "town": "Southampton",
+      "lookup_key": "Hampshire::Southampton",
+      "lat": 50.90253,
+      "lon": -1.40419,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 45.64,
+      "road_distance_km_from_poole": 59.82,
+      "drive_minutes_from_poole": 54.0,
+      "arterial_corridors": [
+        "A31",
+        "M27",
+        "M3"
+      ]
+    },
+    "SOM-H04": {
+      "county": "Somerset",
+      "town": "Bath",
+      "lookup_key": "Somerset::Bath",
+      "lat": 51.38139,
+      "lon": -2.3597,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 78.46,
+      "road_distance_km_from_poole": 93.12,
+      "drive_minutes_from_poole": 92.8,
+      "arterial_corridors": [
+        "A350",
+        "M4",
+        "A303"
+      ]
+    },
+    "SOM-H03": {
+      "county": "Somerset",
+      "town": "Taunton",
+      "lookup_key": "Somerset::Taunton",
+      "lat": 51.01472,
+      "lon": -3.10306,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 85.28,
+      "road_distance_km_from_poole": 110.73,
+      "drive_minutes_from_poole": 98.4,
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ]
+    },
+    "HAM-H28": {
+      "county": "Hampshire",
+      "town": "Lee-on-the-Solent",
+      "lookup_key": "Hampshire::Lee-on-the-Solent",
+      "lat": 50.80158,
+      "lon": -1.19639,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 56.15,
+      "road_distance_km_from_poole": 83.83,
+      "drive_minutes_from_poole": 74.0,
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ]
+    },
+    "HAM-H27": {
+      "county": "Hampshire",
+      "town": "Fleet",
+      "lookup_key": "Hampshire::Fleet",
+      "lat": 51.2834,
+      "lon": -0.8456,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 101.54,
+      "road_distance_km_from_poole": 118.84,
+      "drive_minutes_from_poole": 92.0,
+      "arterial_corridors": [
+        "M3",
+        "M27",
+        "A31"
+      ]
+    },
+    "HAM-H26": {
+      "county": "Hampshire",
+      "town": "Southsea",
+      "lookup_key": "Hampshire::Southsea",
+      "lat": 50.785,
+      "lon": -1.07,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 64.7,
+      "road_distance_km_from_poole": 93.33,
+      "drive_minutes_from_poole": 76.1,
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ]
+    },
+    "DEV-H05": {
+      "county": "Devon",
+      "town": "Combe Martin",
+      "lookup_key": "Devon::Combe Martin",
+      "lat": 51.20538,
+      "lon": -4.03496,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 153.61,
+      "road_distance_km_from_poole": 200.79,
+      "drive_minutes_from_poole": 166.4,
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ]
+    },
+    "HAM-H25": {
+      "county": "Hampshire",
+      "town": "Petersfield",
+      "lookup_key": "Hampshire::Petersfield",
+      "lat": 51.00249,
+      "lon": -0.9392,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 79.88,
+      "road_distance_km_from_poole": 111.35,
+      "drive_minutes_from_poole": 86.4,
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ]
+    },
+    "DEV-H04": {
+      "county": "Devon",
+      "town": "Puddington",
+      "lookup_key": "Devon::Puddington",
+      "lat": 50.89001,
+      "lon": -3.65751,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 119.22,
+      "road_distance_km_from_poole": 156.63,
+      "drive_minutes_from_poole": 138.7,
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ]
+    },
+    "HAM-H24": {
+      "county": "Hampshire",
+      "town": "Portsmouth",
+      "lookup_key": "Hampshire::Portsmouth",
+      "lat": 50.80583,
+      "lon": -1.08722,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 63.8,
+      "road_distance_km_from_poole": 90.12,
+      "drive_minutes_from_poole": 70.4,
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ]
+    },
+    "HAM-H01": {
+      "county": "Hampshire",
+      "town": "Bishop’s Waltham",
+      "lookup_key": "Hampshire::Bishop’s Waltham",
+      "lat": 50.95495,
+      "lon": -1.21399,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 60.17,
+      "road_distance_km_from_poole": 76.07,
+      "drive_minutes_from_poole": 64.9,
+      "arterial_corridors": [
+        "M27",
+        "M3",
+        "A31"
+      ]
+    },
+    "DOR-H14": {
+      "county": "Dorset",
+      "town": "Colehill",
+      "lookup_key": "Dorset::Colehill",
+      "lat": 50.808,
+      "lon": -1.96244,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 10.26,
+      "road_distance_km_from_poole": 13.2,
+      "drive_minutes_from_poole": 19.9,
+      "arterial_corridors": [
+        "A31"
+      ]
+    },
+    "DOR-H13": {
+      "county": "Dorset",
+      "town": "Bournemouth",
+      "lookup_key": "Dorset::Bournemouth",
+      "lat": 50.72,
+      "lon": -1.88,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 7.28,
+      "road_distance_km_from_poole": 9.53,
+      "drive_minutes_from_poole": 16.2,
+      "arterial_corridors": [
+        "A338",
+        "A35",
+        "A31"
+      ]
+    },
+    "DOR-H12": {
+      "county": "Dorset",
+      "town": "Poole",
+      "lookup_key": "Dorset::Poole",
+      "lat": 50.71667,
+      "lon": -1.98333,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 0.0,
+      "road_distance_km_from_poole": 0.0,
+      "drive_minutes_from_poole": 0.0,
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "A350",
+        "A338"
+      ]
+    },
+    "HAM-H23": {
+      "county": "Hampshire",
+      "town": "Blackwater",
+      "lookup_key": "Hampshire::Blackwater",
+      "lat": 51.33056,
+      "lon": -0.77884,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 108.43,
+      "road_distance_km_from_poole": 125.2,
+      "drive_minutes_from_poole": 94.5,
+      "arterial_corridors": [
+        "M3",
+        "M27",
+        "A31"
+      ]
+    },
+    "HAM-H22": {
+      "county": "Hampshire",
+      "town": "Oakley",
+      "lookup_key": "Hampshire::Oakley",
+      "lat": 51.24836,
+      "lon": -1.18092,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 81.55,
+      "road_distance_km_from_poole": 97.16,
+      "drive_minutes_from_poole": 75.4,
+      "arterial_corridors": [
+        "M3",
+        "A303",
+        "A31"
+      ]
+    },
+    "HAM-H21": {
+      "county": "Hampshire",
+      "town": "Farnborough",
+      "lookup_key": "Hampshire::Farnborough",
+      "lat": 51.29187,
+      "lon": -0.75398,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 107.19,
+      "road_distance_km_from_poole": 126.44,
+      "drive_minutes_from_poole": 95.9,
+      "arterial_corridors": [
+        "M3",
+        "M27",
+        "A31"
+      ]
+    },
+    "WIL-H08": {
+      "county": "Wiltshire",
+      "town": "Salisbury",
+      "lookup_key": "Wiltshire::Salisbury",
+      "lat": 51.06972,
+      "lon": -1.795,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 41.42,
+      "road_distance_km_from_poole": 53.43,
+      "drive_minutes_from_poole": 55.0,
+      "arterial_corridors": [
+        "A338",
+        "A303",
+        "A31"
+      ]
+    },
+    "DEV-H03": {
+      "county": "Devon",
+      "town": "Exeter",
+      "lookup_key": "Devon::Exeter",
+      "lat": 50.72561,
+      "lon": -3.52692,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 108.67,
+      "road_distance_km_from_poole": 127.05,
+      "drive_minutes_from_poole": 111.8,
+      "arterial_corridors": [
+        "A35",
+        "A303",
+        "M5"
+      ]
+    },
+    "HAM-H20": {
+      "county": "Hampshire",
+      "town": "Basingstoke",
+      "lookup_key": "Hampshire::Basingstoke",
+      "lat": 51.26283,
+      "lon": -1.0862,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 87.35,
+      "road_distance_km_from_poole": 102.49,
+      "drive_minutes_from_poole": 78.9,
+      "arterial_corridors": [
+        "M3",
+        "A303",
+        "M27",
+        "A31"
+      ]
+    },
+    "HAM-H19": {
+      "county": "Hampshire",
+      "town": "Lymington",
+      "lookup_key": "Hampshire::Lymington",
+      "lat": 50.75838,
+      "lon": -1.54269,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 31.35,
+      "road_distance_km_from_poole": 38.23,
+      "drive_minutes_from_poole": 50.0,
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "M27"
+      ]
+    },
+    "WIL-H07": {
+      "county": "Wiltshire",
+      "town": "Stratton St Margaret (Swindon)",
+      "lookup_key": "Wiltshire::Stratton St Margaret (Swindon)",
+      "lat": 51.58441,
+      "lon": -1.74923,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 97.86,
+      "road_distance_km_from_poole": 153.08,
+      "drive_minutes_from_poole": 116.6,
+      "arterial_corridors": [
+        "M4",
+        "A338"
+      ]
+    },
+    "HAM-H17": {
+      "county": "Hampshire",
+      "town": "Whitchurch",
+      "lookup_key": "Hampshire::Whitchurch",
+      "lat": 51.2299,
+      "lon": -1.33843,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 72.77,
+      "road_distance_km_from_poole": 92.72,
+      "drive_minutes_from_poole": 73.1,
+      "arterial_corridors": [
+        "A303",
+        "M3",
+        "A31"
+      ]
+    },
+    "HAM-H18": {
+      "county": "Hampshire",
+      "town": "Four Marks",
+      "lookup_key": "Hampshire::Four Marks",
+      "lat": 51.11099,
+      "lon": -1.04582,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 79.01,
+      "road_distance_km_from_poole": 91.32,
+      "drive_minutes_from_poole": 73.8,
+      "arterial_corridors": [
+        "A31",
+        "M3",
+        "M27"
+      ]
+    },
+    "DOR-H11": {
+      "county": "Dorset",
+      "town": "Winterborne Houghton",
+      "lookup_key": "Dorset::Winterborne Houghton",
+      "lat": 50.84321,
+      "lon": -2.27289,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 24.75,
+      "road_distance_km_from_poole": 32.34,
+      "drive_minutes_from_poole": 45.1,
+      "arterial_corridors": [
+        "A350",
+        "A354"
+      ]
+    },
+    "WIL-H06": {
+      "county": "Wiltshire",
+      "town": "Boscombe (near Amesbury)",
+      "lookup_key": "Wiltshire::Boscombe (near Amesbury)",
+      "lat": 51.1471,
+      "lon": -1.71285,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 51.48,
+      "road_distance_km_from_poole": 64.61,
+      "drive_minutes_from_poole": 67.2,
+      "arterial_corridors": [
+        "A303",
+        "A338"
+      ]
+    },
+    "DOR-H10": {
+      "county": "Dorset",
+      "town": "Bournemouth",
+      "lookup_key": "Dorset::Bournemouth",
+      "lat": 50.72,
+      "lon": -1.88,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 7.28,
+      "road_distance_km_from_poole": 9.53,
+      "drive_minutes_from_poole": 16.2,
+      "arterial_corridors": [
+        "A338",
+        "A35",
+        "A31"
+      ]
+    },
+    "DEV-H02": {
+      "county": "Devon",
+      "town": "Paignton area",
+      "lookup_key": "Devon::Paignton area",
+      "lat": 50.43528,
+      "lon": -3.5625,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 115.82,
+      "road_distance_km_from_poole": 162.35,
+      "drive_minutes_from_poole": 135.5,
+      "arterial_corridors": [
+        "M5",
+        "A35"
+      ]
+    },
+    "DOR-H09": {
+      "county": "Dorset",
+      "town": "Christchurch",
+      "lookup_key": "Dorset::Christchurch",
+      "lat": 50.73837,
+      "lon": -1.78473,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 14.19,
+      "road_distance_km_from_poole": 18.05,
+      "drive_minutes_from_poole": 26.7,
+      "arterial_corridors": [
+        "A35",
+        "A338",
+        "A31"
+      ]
+    },
+    "HAM-H16": {
+      "county": "Hampshire",
+      "town": "Southampton",
+      "lookup_key": "Hampshire::Southampton",
+      "lat": 50.90253,
+      "lon": -1.40419,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 45.64,
+      "road_distance_km_from_poole": 59.82,
+      "drive_minutes_from_poole": 54.0,
+      "arterial_corridors": [
+        "A31",
+        "M27",
+        "M3"
+      ]
+    },
+    "WIL-H05": {
+      "county": "Wiltshire",
+      "town": "Trowbridge",
+      "lookup_key": "Wiltshire::Trowbridge",
+      "lat": 51.32,
+      "lon": -2.208,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 68.9,
+      "road_distance_km_from_poole": 82.83,
+      "drive_minutes_from_poole": 83.1,
+      "arterial_corridors": [
+        "A350",
+        "A303",
+        "M4"
+      ]
+    },
+    "DOR-H08": {
+      "county": "Dorset",
+      "town": "Poole",
+      "lookup_key": "Dorset::Poole",
+      "lat": 50.71667,
+      "lon": -1.98333,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 0.0,
+      "road_distance_km_from_poole": 0.0,
+      "drive_minutes_from_poole": 0.0,
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "A350",
+        "A338"
+      ]
+    },
+    "HAM-H15": {
+      "county": "Hampshire",
+      "town": "Aldershot",
+      "lookup_key": "Hampshire::Aldershot",
+      "lat": 51.24942,
+      "lon": -0.76301,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 103.95,
+      "road_distance_km_from_poole": 124.17,
+      "drive_minutes_from_poole": 98.7,
+      "arterial_corridors": [
+        "M3",
+        "A31",
+        "M27"
+      ]
+    },
+    "SOM-H02": {
+      "county": "Somerset",
+      "town": "Cheddar",
+      "lookup_key": "Somerset::Cheddar",
+      "lat": 51.27534,
+      "lon": -2.77665,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 83.31,
+      "road_distance_km_from_poole": 115.25,
+      "drive_minutes_from_poole": 106.4,
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ]
+    },
+    "DOR-H07": {
+      "county": "Dorset",
+      "town": "Poole",
+      "lookup_key": "Dorset::Poole",
+      "lat": 50.71667,
+      "lon": -1.98333,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 0.0,
+      "road_distance_km_from_poole": 0.0,
+      "drive_minutes_from_poole": 0.0,
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "A350",
+        "A338"
+      ]
+    },
+    "HAM-H14": {
+      "county": "Hampshire",
+      "town": "Totton",
+      "lookup_key": "Hampshire::Totton",
+      "lat": 50.91964,
+      "lon": -1.48946,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 41.39,
+      "road_distance_km_from_poole": 52.38,
+      "drive_minutes_from_poole": 46.8,
+      "arterial_corridors": [
+        "A31",
+        "M27",
+        "A35"
+      ]
+    },
+    "DOR-H06": {
+      "county": "Dorset",
+      "town": "Wimborne",
+      "lookup_key": "Dorset::Wimborne",
+      "lat": 50.804,
+      "lon": -1.978,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 9.72,
+      "road_distance_km_from_poole": 11.83,
+      "drive_minutes_from_poole": 17.6,
+      "arterial_corridors": [
+        "A31",
+        "A350"
+      ]
+    },
+    "HAM-H13": {
+      "county": "Hampshire",
+      "town": "Aldershot",
+      "lookup_key": "Hampshire::Aldershot",
+      "lat": 51.24942,
+      "lon": -0.76301,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 103.95,
+      "road_distance_km_from_poole": 124.17,
+      "drive_minutes_from_poole": 98.7,
+      "arterial_corridors": [
+        "M3",
+        "A31",
+        "M27"
+      ]
+    },
+    "HAM-H12": {
+      "county": "Hampshire",
+      "town": "Hill Head",
+      "lookup_key": "Hampshire::Hill Head",
+      "lat": 50.81828,
+      "lon": -1.23276,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 53.98,
+      "road_distance_km_from_poole": 82.18,
+      "drive_minutes_from_poole": 70.5,
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ]
+    },
+    "DOR-H05": {
+      "county": "Dorset",
+      "town": "Poole",
+      "lookup_key": "Dorset::Poole",
+      "lat": 50.71667,
+      "lon": -1.98333,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 0.0,
+      "road_distance_km_from_poole": 0.0,
+      "drive_minutes_from_poole": 0.0,
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "A350",
+        "A338"
+      ]
+    },
+    "HAM-H11": {
+      "county": "Hampshire",
+      "town": "Southampton",
+      "lookup_key": "Hampshire::Southampton",
+      "lat": 50.90253,
+      "lon": -1.40419,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 45.64,
+      "road_distance_km_from_poole": 59.82,
+      "drive_minutes_from_poole": 54.0,
+      "arterial_corridors": [
+        "A31",
+        "M27",
+        "M3"
+      ]
+    },
+    "DOR-H04": {
+      "county": "Dorset",
+      "town": "Poole",
+      "lookup_key": "Dorset::Poole",
+      "lat": 50.71667,
+      "lon": -1.98333,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 0.0,
+      "road_distance_km_from_poole": 0.0,
+      "drive_minutes_from_poole": 0.0,
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "A350",
+        "A338"
+      ]
+    },
+    "HAM-H10": {
+      "county": "Hampshire",
+      "town": "Warsash",
+      "lookup_key": "Hampshire::Warsash",
+      "lat": 50.85468,
+      "lon": -1.29889,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 50.5,
+      "road_distance_km_from_poole": 74.55,
+      "drive_minutes_from_poole": 64.3,
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ]
+    },
+    "HAM-H09": {
+      "county": "Hampshire",
+      "town": "Basingstoke",
+      "lookup_key": "Hampshire::Basingstoke",
+      "lat": 51.26283,
+      "lon": -1.0862,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 87.35,
+      "road_distance_km_from_poole": 102.49,
+      "drive_minutes_from_poole": 78.9,
+      "arterial_corridors": [
+        "M3",
+        "A303",
+        "M27",
+        "A31"
+      ]
+    },
+    "WIL-H04": {
+      "county": "Wiltshire",
+      "town": "Swindon",
+      "lookup_key": "Wiltshire::Swindon",
+      "lat": 51.56,
+      "lon": -1.78,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 94.84,
+      "road_distance_km_from_poole": 152.83,
+      "drive_minutes_from_poole": 119.2,
+      "arterial_corridors": [
+        "M4",
+        "A338",
+        "A303"
+      ]
+    },
+    "HAM-H08": {
+      "county": "Hampshire",
+      "town": "Durley",
+      "lookup_key": "Hampshire::Durley",
+      "lat": 50.94701,
+      "lon": -1.26725,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 56.44,
+      "road_distance_km_from_poole": 71.47,
+      "drive_minutes_from_poole": 60.5,
+      "arterial_corridors": [
+        "M27",
+        "M3",
+        "A31"
+      ]
+    },
+    "HAM-H07": {
+      "county": "Hampshire",
+      "town": "Havant",
+      "lookup_key": "Hampshire::Havant",
+      "lat": 50.85167,
+      "lon": -0.98417,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 71.83,
+      "road_distance_km_from_poole": 94.1,
+      "drive_minutes_from_poole": 72.9,
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ]
+    },
+    "DOR-H03": {
+      "county": "Dorset",
+      "town": "Bournemouth",
+      "lookup_key": "Dorset::Bournemouth",
+      "lat": 50.72,
+      "lon": -1.88,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 7.28,
+      "road_distance_km_from_poole": 9.53,
+      "drive_minutes_from_poole": 16.2,
+      "arterial_corridors": [
+        "A338",
+        "A35",
+        "A31"
+      ]
+    },
+    "DEV-H01": {
+      "county": "Devon",
+      "town": "Northam",
+      "lookup_key": "Devon::Northam",
+      "lat": 51.04011,
+      "lon": -4.2136,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 160.55,
+      "road_distance_km_from_poole": 202.07,
+      "drive_minutes_from_poole": 165.1,
+      "arterial_corridors": [
+        "M5",
+        "A303"
+      ]
+    },
+    "DEV-H11": {
+      "county": "Devon",
+      "town": "Sidbury",
+      "lookup_key": "Devon::Sidbury",
+      "lat": 50.71961,
+      "lon": -3.22022,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 87.08,
+      "road_distance_km_from_poole": 106.75,
+      "drive_minutes_from_poole": 97.0,
+      "arterial_corridors": [
+        "A35",
+        "A303"
+      ]
+    },
+    "DOR-H02": {
+      "county": "Dorset",
+      "town": "Poole",
+      "lookup_key": "Dorset::Poole",
+      "lat": 50.71667,
+      "lon": -1.98333,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 0.0,
+      "road_distance_km_from_poole": 0.0,
+      "drive_minutes_from_poole": 0.0,
+      "arterial_corridors": [
+        "A35",
+        "A31",
+        "A350",
+        "A338"
+      ]
+    },
+    "WIL-H03": {
+      "county": "Wiltshire",
+      "town": "Purton",
+      "lookup_key": "Wiltshire::Purton",
+      "lat": 51.58838,
+      "lon": -1.86638,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 97.27,
+      "road_distance_km_from_poole": 124.86,
+      "drive_minutes_from_poole": 124.3,
+      "arterial_corridors": [
+        "M4",
+        "A350"
+      ]
+    },
+    "HAM-H06": {
+      "county": "Hampshire",
+      "town": "Havant",
+      "lookup_key": "Hampshire::Havant",
+      "lat": 50.85167,
+      "lon": -0.98417,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 71.83,
+      "road_distance_km_from_poole": 94.1,
+      "drive_minutes_from_poole": 72.9,
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ]
+    },
+    "HAM-H05": {
+      "county": "Hampshire",
+      "town": "Titchfield",
+      "lookup_key": "Hampshire::Titchfield",
+      "lat": 50.84903,
+      "lon": -1.23543,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 54.6,
+      "road_distance_km_from_poole": 76.98,
+      "drive_minutes_from_poole": 63.6,
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ]
+    },
+    "WIL-H02": {
+      "county": "Wiltshire",
+      "town": "Chippenham",
+      "lookup_key": "Wiltshire::Chippenham",
+      "lat": 51.45876,
+      "lon": -2.1159,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 83.03,
+      "road_distance_km_from_poole": 99.85,
+      "drive_minutes_from_poole": 98.7,
+      "arterial_corridors": [
+        "M4",
+        "A350"
+      ]
+    },
+    "DOR-H01": {
+      "county": "Dorset",
+      "town": "Gillingham",
+      "lookup_key": "Dorset::Gillingham",
+      "lat": 51.03854,
+      "lon": -2.27668,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 41.29,
+      "road_distance_km_from_poole": 49.16,
+      "drive_minutes_from_poole": 53.8,
+      "arterial_corridors": [
+        "A350",
+        "A303"
+      ]
+    },
+    "HAM-H04": {
+      "county": "Hampshire",
+      "town": "Portsmouth",
+      "lookup_key": "Hampshire::Portsmouth",
+      "lat": 50.80583,
+      "lon": -1.08722,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 63.8,
+      "road_distance_km_from_poole": 90.12,
+      "drive_minutes_from_poole": 70.4,
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ]
+    },
+    "SOM-H01": {
+      "county": "Somerset",
+      "town": "Nailsea",
+      "lookup_key": "Somerset::Nailsea",
+      "lat": 51.43342,
+      "lon": -2.75851,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 96.36,
+      "road_distance_km_from_poole": 133.94,
+      "drive_minutes_from_poole": 130.1,
+      "arterial_corridors": [
+        "M5",
+        "M4"
+      ]
+    },
+    "HAM-H03": {
+      "county": "Hampshire",
+      "town": "Ringwood",
+      "lookup_key": "Hampshire::Ringwood",
+      "lat": 50.84693,
+      "lon": -1.79142,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 19.79,
+      "road_distance_km_from_poole": 26.09,
+      "drive_minutes_from_poole": 27.5,
+      "arterial_corridors": [
+        "A31",
+        "A338",
+        "M27"
+      ]
+    },
+    "HAM-H02": {
+      "county": "Hampshire",
+      "town": "Fareham",
+      "lookup_key": "Hampshire::Fareham",
+      "lat": 50.85,
+      "lon": -1.18,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 58.39,
+      "road_distance_km_from_poole": 83.35,
+      "drive_minutes_from_poole": 67.2,
+      "arterial_corridors": [
+        "M27",
+        "A31"
+      ]
+    },
+    "WIL-H01": {
+      "county": "Wiltshire",
+      "town": "Calne",
+      "lookup_key": "Wiltshire::Calne",
+      "lat": 51.43886,
+      "lon": -2.00132,
+      "is_multi_place": false,
+      "straight_line_km_from_poole": 80.31,
+      "road_distance_km_from_poole": 102.65,
+      "drive_minutes_from_poole": 101.3,
+      "arterial_corridors": [
+        "M4",
+        "A350"
+      ]
+    }
+  }
+}

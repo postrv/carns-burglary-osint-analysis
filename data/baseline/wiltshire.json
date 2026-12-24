@@ -1,0 +1,11 @@
+[
+  {
+    "county":"Wiltshire","town":"Salisbury","start":"2026-06-02","end":"2026-06-02","time":"Early hours","site":"Business","event":"Burglary","tags":["safe"],"entry":"Unreported","detail":"Nightclub burglary. An attempt to open a safe and theft of alcohol were reported from CCTV. No contents of the safe were reported taken. Incident year from the report published the next day.","ref":"","outcome":"Arrest at scene, guilty plea to burglary with intent to steal and community order.","source":"Salisbury & Avon Gazette","pub":"2026-06-03","url":"https://salisburyandavon.co.uk/man-sentenced-after-break-in-at-salisbury-nightclub/","level":"Media"
+  },
+  {
+    "county":"Wiltshire","town":"Brinkworth","start":"2026-07-26","end":"2026-07-26","time":"Approx. 22:45","site":"Home","event":"Burglary","tags":["medal"],"entry":"Entry through rear door reported","detail":"Medals and a wedding ring reportedly taken during a house search. The report does not identify the medals as military. Year inferred from the appeal date and weekday.","ref":"","outcome":"Police were checking a possible link to discarded property nearby. No confirmed recovery stated.","source":"Wiltshire 999s","pub":"2026-08-01","url":"https://www.wiltshire999s.co.uk/wedding-ring-stolen-brinkworth-burglary/","level":"Media"
+  },
+  {
+    "county":"Wiltshire","town":"Salisbury","start":"2026-09-09","end":"2026-09-09","time":"Approx. 12:25","site":"Business","event":"Burglary","tags":["safe"],"entry":"Unreported","detail":"Cash in the thousands of pounds taken from a shop and post office safe. The local report calls it a burglary. The force appeal describes theft from the safe without specifying an offence classification. Year inferred from both publication dates.","ref":"54260109483","outcome":"","source":"Salisbury & Avon Gazette","pub":"2026-09-13","url":"https://salisburyandavon.co.uk/thousands-stolen-from-salisbury-post-office-safe/","level":"Media"
+  }
+]

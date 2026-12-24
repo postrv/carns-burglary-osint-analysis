@@ -1,0 +1,1058 @@
+{
+  "metadata": {
+    "schema_version": "2.0.0-public-sanitized",
+    "revision_note": "Phase 2 law-enforcement handover revision incorporating independent peer-review calibration: strict separation of directly photographed vs. provisional/expected marks, calibrated CIIIR DSO rarity caveat, explicit personal-identifier restriction on service number, explicit no-assay/conditional-reward caveats, matcher gap coverage, and hold-quiet photo dispositions.",
+    "generated_utc": "2026-12-24T17:10:00Z",
+    "case_reference": "DOR-20261223-0165",
+    "police_force": "Dorset Police",
+    "incident_locality": "Poole area, Dorset",
+    "incident_window_utc": {
+      "start": "2026-12-22T16:00:00Z",
+      "end": "2026-12-23T10:15:00Z"
+    },
+    "crimestoppers_reward": {
+      "maximum_gbp": 50000,
+      "is_guaranteed_payout": false,
+      "conditions_summary": "Up to GBP 50,000 funded by Lord Ashcroft via Crimestoppers UK (0800 555 111), strictly subject to Crimestoppers terms: information must be passed directly to Crimestoppers with a reward code requested at first contact and must lead to safe recovery. Reports made directly to police are ineligible. Maximum reward figure cannot establish or predict offender behavior."
+    },
+    "personal_identifier_handling": {
+      "policy": "RESTRICTED_LAW_ENFORCEMENT_AND_PRIVATE_REGISTRIES_ONLY",
+      "restricted_fields": [
+        "officer_service_number_le_only",
+        "watch_individual_serial_if_later_supplied",
+        "watch_individual_edition_if_later_supplied"
+      ],
+      "public_posting_rule": "Do NOT publish personal service numbers or individual watch serial/edition numbers in public web guides, public monitoring pages, or social media appeals."
+    },
+    "illustrative_metal_benchmarks_dec_2026_gbp_per_g": {
+      "disclaimer": "No physical weights, XRF scans, or metallurgical assays of Al Carns' specific stolen specimens exist. All gram and value figures below are standard-specification reference estimates only.",
+      "silver_999_fine": 1.06,
+      "silver_925_sterling": 0.99,
+      "gold_24k_999": 91.65,
+      "illustrative_scrap_dealer_payout_fraction_range": [
+        0.65,
+        0.8
+      ]
+    },
+    "primary_sources": {
+      "jsp_761_feb_2026": "https://assets.publishing.service.gov.uk/media/69f49db995de5140ec7eefbb/JSP_761_-_Honours_and_Awards_in_the_Armed_Forces.pdf",
+      "mod_medals_guidance": "https://www.gov.uk/guidance/medals-campaigns-descriptions-and-eligibility",
+      "forces_news_ciii_dso": "https://www.forcesnews.com/services/royal-marines/first-distinguished-service-order-bearing-kings-cypher-awarded-veterans",
+      "noonans_lot_316_comparable_omega": "https://www.noonans.co.uk/archive/lot-archive/results/396080/",
+      "crimestoppers_appeal": "https://crimestoppers-uk.org/news-media/news/2026/dec/reward-of-up-to-50-000-offered-for-safe-return-of-war-veteran-al-carns%E2%80%99-stolen-medals",
+      "victim_x_appeal": "https://x.com/AlistairCarns/status/2135732215027802299",
+      "reference_guide": "https://find-carns-medals.pages.dev/",
+      "guardian_23_dec": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
+      "guardian_24_dec": "https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals"
+    },
+    "public_sanitization_note": "Public-release sanitized copy: personal officer service number redacted/withheld (Law-Enforcement / Private Trade-Registry use only), third-party marketplace listing IDs and seller handles removed, and local filesystem paths replaced with public reference URLs (https://find-carns-medals.pages.dev/)."
+  },
+  "recipient_profile": {
+    "full_name": "Alistair Scott Carns",
+    "common_name": "Al Carns",
+    "final_military_rank": "Colonel",
+    "post_nominals": [
+      "DSO",
+      "OBE",
+      "MC",
+      "MP"
+    ],
+    "branch": "Royal Marines",
+    "service_abbreviation": "RM",
+    "special_unit_publicly_reported": "Special Boat Service (SBS)",
+    "enlistment_year_press": 1999,
+    "initial_commission_date": "2002-09-04",
+    "trained_strength_date": "2003-09-29",
+    "retirement_year": 2024,
+    "gazette_audit": [
+      {
+        "date": "2004-10-26",
+        "issue": "57447",
+        "supplement_page": "13487",
+        "type": "commission",
+        "rank_recorded": "Captain",
+        "entry": "Initially Commissioned 4 Sep 2002, Trained Strength 29 Sep 2003: A. S. Carns (RM)",
+        "url": "https://www.thegazette.co.uk/London/issue/57447/supplement/13487",
+        "verification_tier": "PRIMARY_OFFICIAL_RECORD"
+      },
+      {
+        "date": "2007-07-19",
+        "issue": "58396",
+        "supplement_page": "10412",
+        "type": "award_mid",
+        "rank_recorded": "Captain",
+        "qualifying_period": "2006-10-01 to 2007-03-31 (Afghanistan)",
+        "entry": "Mention in Despatches: Captain Alistair Scott Carns, Royal Marines",
+        "url": "https://www.thegazette.co.uk/London/issue/58396/supplement/10412",
+        "verification_tier": "PRIMARY_OFFICIAL_RECORD"
+      },
+      {
+        "date": "2010-11-02",
+        "issue": "59593",
+        "supplement_page": "21039",
+        "type": "promotion",
+        "rank_recorded": "Major (eff. 2010-10-01)",
+        "entry": "Captain to Major: Carns, Alistair S.",
+        "url": "https://www.thegazette.co.uk/London/issue/59593/supplement/21039",
+        "verification_tier": "PRIMARY_OFFICIAL_RECORD"
+      },
+      {
+        "date": "2011-09-30",
+        "issue": "59924",
+        "supplement_page": "18714",
+        "type": "award_mc",
+        "rank_recorded": "Captain",
+        "qualifying_period": "2010-10-01 to 2011-03-31 (Afghanistan)",
+        "entry": "Military Cross (MC): Captain Alistair Scott Carns, Royal Marines",
+        "url": "https://www.thegazette.co.uk/London/issue/59924/supplement/18714",
+        "verification_tier": "PRIMARY_OFFICIAL_RECORD"
+      },
+      {
+        "date": "2016-08-02",
+        "issue": "61662",
+        "supplement_page": "16581",
+        "type": "promotion",
+        "rank_recorded": "Lieutenant Colonel (eff. 2016-06-30)",
+        "entry": "Major to Lieutenant Colonel: CARNS MC, Alistair S.",
+        "url": "https://www.thegazette.co.uk/London/issue/61662/supplement/16581",
+        "verification_tier": "PRIMARY_OFFICIAL_RECORD"
+      },
+      {
+        "date": "2020-03-17",
+        "issue": "62947",
+        "supplement_page": "5502",
+        "type": "award_lsgc",
+        "rank_recorded": "Major",
+        "qualifying_period": "15 years Regular Forces service (retrospective officer eligibility eff. 2014/2016)",
+        "entry": "Naval Long Service and Good Conduct Medal: MAJ, A. S. CARNS, MC, RM",
+        "url": "https://www.thegazette.co.uk/London/issue/62947/supplement/5502",
+        "verification_tier": "PRIMARY_OFFICIAL_RECORD"
+      },
+      {
+        "date": "2021-09-21",
+        "issue": "63476",
+        "supplement_page": "16628",
+        "type": "promotion",
+        "rank_recorded": "Colonel (eff. 2021-07-26)",
+        "entry": "Lieutenant Colonel to Colonel: CARNS MC, Alistair S.",
+        "url": "https://www.thegazette.co.uk/London/issue/63476/supplement/16628",
+        "verification_tier": "PRIMARY_OFFICIAL_RECORD"
+      },
+      {
+        "date": "2022-06-02",
+        "issue": "63714",
+        "supplement_page": "B6",
+        "type": "award_obe",
+        "rank_recorded": "Colonel",
+        "qualifying_period": "Queen's Birthday Honours 2022",
+        "entry": "Officer of the Military Division of the Order of the British Empire (OBE): Colonel Alistair Scott CARNS, M.C., Royal Marines",
+        "url": "https://www.thegazette.co.uk/London/issue/63714/supplement/B6",
+        "verification_tier": "PRIMARY_OFFICIAL_RECORD"
+      },
+      {
+        "date": "2024-12-31",
+        "issue": "64608",
+        "supplement_page": "N42",
+        "type": "award_dso",
+        "rank_recorded": "Colonel",
+        "qualifying_period": "2023-10-01 to 2024-03-31 (In the field)",
+        "entry": "Companion of the Distinguished Service Order (DSO): Colonel Alistair Scott CARNS, O.B.E., M.C., Royal Marines",
+        "url": "https://www.thegazette.co.uk/London/issue/64608/supplement/N42",
+        "verification_tier": "PRIMARY_OFFICIAL_RECORD"
+      }
+    ],
+    "officer_service_number_public_status": "WITHHELD_FOR_LAW_ENFORCEMENT_AND_PRIVATE_REGISTRIES_ONLY"
+  },
+  "summary_material_and_rarity_reference": {
+    "total_stolen_core_artifacts": 13,
+    "medals_count": 11,
+    "watches_count": 2,
+    "standard_spec_silver_or_silver_gilt_medals_count": 8,
+    "standard_spec_base_metal_medals_count": 3,
+    "standard_spec_stainless_steel_watches_count": 2,
+    "standard_spec_solid_gold_items_count": 0,
+    "physical_assays_or_weights_measured_on_stolen_items": false,
+    "standard_spec_estimated_fine_silver_g_range": [
+      221,
+      252
+    ],
+    "standard_spec_estimated_gold_plating_g_max": 0.07,
+    "illustrative_spot_bullion_gbp_range_dec_2026": [
+      240,
+      273
+    ],
+    "illustrative_scrap_payout_gbp_range_65_to_80pct": [
+      159,
+      217
+    ],
+    "crimestoppers_conditional_reward_ceiling_gbp": 50000,
+    "reward_behavioral_disclaimer": "The Crimestoppers ceiling (up to GBP 50,000, conditional) is not a guaranteed payout and cannot predict whether offenders or handlers will retain, return, dump, fence, or destroy stolen property.",
+    "ciii_dso_gazetted_appointments_found_2022_09_08_to_2026_12_24": 1,
+    "ciii_dso_rarity_statement": "Carns' 31 Dec 2024 award (64608/N42, split '20 24' on the lower suspension bar) is the ONLY publicly gazetted King Charles III (CIIIR, Tudor Crown) DSO in the entire reign to date (8 Sep 2022 – 24 Dec 2026), corroborated by Forces News as the first awarded with the King's cypher (exclusive to the UK Crown).",
+    "ciii_dso_rarity_caveat": "Public Gazette records alone cannot formally exclude undisclosed/non-gazetted UKSF operational awards, unissued Central Chancery/Mint/manufacturer pattern stock, or replicas, and cannot guarantee automatic detection.",
+    "ciii_dso_operational_escalation_rule": "Any genuine CIIIR DSO (and especially one dated '20 24') surfacing on the market is an immediate priority escalation trigger for Dorset Police (DOR-20261223-0165) and trade alerts."
+  },
+  "stolen_medals": [
+    {
+      "id": "MEDAL-01",
+      "rack_position": 1,
+      "official_name": "Distinguished Service Order (Companion)",
+      "short_name": "DSO (CIIIR, split 20 24 date)",
+      "gazette_ref": "London Gazette 64608, Supp. 2, p. N42 (31 Dec 2024); presented Jul 2025",
+      "gazette_url": "https://www.thegazette.co.uk/London/issue/64608/supplement/N42",
+      "directly_photographed_features": [
+        "White-enamelled gold-edged cross patonce with Tudor Crown on red enamel inside green laurel wreath (obverse in dso.jpg & group.jpg)",
+        "Integral ornate laurel top brooch bar and lower suspension fitting (NOT a second-award gold bar per MOD guidance)",
+        "Split '20 24' date engraved on reverse of lower suspension fitting flanking central loop (dso.jpg)",
+        "Red ribbon with dark blue outer edges",
+        "Black leatherette box embossed gold 'D.S.O.' (group.jpg) with white satin lid printed 'BY APPOINTMENT TO HIS MAJESTY KING CHARLES III / MEDALLISTS / WORCESTERSHIRE MEDAL SERVICE LTD / BROMSGROVE' (dso.jpg)"
+      ],
+      "provisional_or_unphotographed_details": [
+        "Reverse CIIIR royal cypher (reported by Forces News as the first known DSO bearing King Charles III's cypher; reverse of cross not shown in appeal photos)",
+        "Cross arms officially issued unnamed per JSP 761 Annex D Note 1 (reverse arms not photographed)",
+        "Victim appeal states 'SBS is written on the bottom' (unphotographed; check lower edges/mountings)"
+      ],
+      "bar_distinction_note": "Official MOD guidance (gov.uk/guidance/medals-campaigns-descriptions-and-eligibility) specifies a subsequent award of the DSO is denoted by a separate horizontal gold bar on the ribbon. The split '20 24' engraving on the lower suspension fitting is standard award-year dating, NOT a second-award Bar.",
+      "standard_spec_metallurgy": {
+        "assay_verified_on_stolen_item": false,
+        "alloy": "Silver-gilt (.925 sterling silver with micron gold plating) and vitreous enamel (solid 18ct gold ended 1889)",
+        "contains_solid_gold": false,
+        "dimensions_mm": "41 x 41",
+        "estimated_standard_gross_weight_g_range": [
+          25,
+          30
+        ],
+        "estimated_standard_fine_silver_g_range": [
+          20,
+          23
+        ],
+        "illustrative_spot_gbp_range": [
+          24,
+          28
+        ],
+        "illustrative_scrap_payout_gbp_range": [
+          16,
+          22
+        ]
+      },
+      "rarity_calibration": {
+        "public_gazette_appointments_under_charles_iii_to_2026_12_24": 1,
+        "public_reporting": "ONLY publicly gazetted King Charles III (CIIIR, Tudor Crown) DSO in the entire reign to date (8 Sep 2022 – 24 Dec 2026; corroborated by Forces News as the first awarded with the King's cypher, exclusive to the UK Crown).",
+        "epistemic_caveat": "Public Gazette records alone cannot formally exclude undisclosed/non-gazetted UKSF operational awards, unissued Central Chancery/Mint/manufacturer pattern stock, or replicas, and cannot guarantee automatic detection.",
+        "operational_escalation_rule": "Any genuine CIIIR DSO (and especially one dated '20 24') surfacing on the market is an immediate priority escalation trigger."
+      },
+      "marketplace_search_fingerprints": {
+        "public_safe_queries": [
+          "\"Distinguished Service Order\" CIIIR",
+          "\"Distinguished Service Order\" \"Charles III\"",
+          "\"DSO 20 24\"",
+          "\"DSO 2024\"",
+          "DSO \"Worcestershire Medal Service\"",
+          "DSO \"Carns\"",
+          "DSO \"SBS\""
+        ],
+        "matcher_gap_fix_note": "Include split-space 'DSO 20 24' as well as 'DSO 2024' and 'DSO Charles III'; do NOT require the word 'bar'.",
+        "noise_filters": [
+          "WW1",
+          "WW2",
+          "1914",
+          "1918",
+          "1939",
+          "1945",
+          "GVR",
+          "GVIR",
+          "replica",
+          "miniature",
+          "copy"
+        ]
+      },
+      "visual_evidence_reference": "Public appeal photographs hosted at https://find-carns-medals.pages.dev/"
+    },
+    {
+      "id": "MEDAL-02",
+      "rack_position": 2,
+      "official_name": "Order of the British Empire — Officer (Military Division, 2nd Type)",
+      "short_name": "OBE (Military, 2022)",
+      "gazette_ref": "London Gazette 63714, Supp. 1, p. B6 (2 Jun 2022, Queen's Birthday Honours)",
+      "gazette_url": "https://www.thegazette.co.uk/London/issue/63714/supplement/B6",
+      "directly_photographed_features": [
+        "Silver-gilt cross patonce surmounted by St Edward's Crown, central crowned busts of King George V & Queen Mary with 'FOR GOD AND THE EMPIRE' (group.jpg, mounted.jpg)",
+        "Military Division ribbon: pearl-grey outer edges, rose-pink, narrow central pearl-grey stripe"
+      ],
+      "provisional_or_unphotographed_details": [
+        "Officially issued UNNAMED by Central Chancery per JSP 761 Annex F (reverse not photographed)",
+        "Check reverse for any private engraving or 'SBS' marking if separated, though standard issues are unnamed"
+      ],
+      "standard_spec_metallurgy": {
+        "assay_verified_on_stolen_item": false,
+        "alloy": "Silver-gilt (.925 sterling silver with micron gold plating)",
+        "contains_solid_gold": false,
+        "dimensions_mm": "48 x 37",
+        "estimated_standard_gross_weight_g_range": [
+          24,
+          26
+        ],
+        "estimated_standard_fine_silver_g_range": [
+          22,
+          24
+        ],
+        "illustrative_spot_gbp_range": [
+          25,
+          28
+        ],
+        "illustrative_scrap_payout_gbp_range": [
+          17,
+          22
+        ]
+      },
+      "rarity_calibration": {
+        "standalone_identifying_value": "LOW_UNNAMED",
+        "epistemic_caveat": "Unnamed 2nd-type Military OBEs trade routinely; standalone listing requires accompanying named/distinctive evidence or provenance."
+      },
+      "marketplace_search_fingerprints": {
+        "public_safe_queries": [
+          "OBE \"Carns\"",
+          "OBE \"2022\" \"Royal Marines\"",
+          "OBE \"Military Cross\" Afghanistan",
+          "OBE DSO \"Royal Marines\""
+        ],
+        "noise_filters": [
+          "civil division (no central grey stripe)",
+          "replica",
+          "miniature"
+        ]
+      },
+      "visual_evidence_reference": "Public appeal photographs hosted at https://find-carns-medals.pages.dev/"
+    },
+    {
+      "id": "MEDAL-03",
+      "rack_position": 3,
+      "official_name": "Military Cross",
+      "short_name": "MC (EIIR, 2011)",
+      "gazette_ref": "London Gazette 59924, Supp. 1, p. 18714 (30 Sep 2011, Afghanistan 1 Oct 2010 – 31 Mar 2011)",
+      "gazette_url": "https://www.thegazette.co.uk/London/issue/59924/supplement/18714",
+      "directly_photographed_features": [
+        "Silver ornamental cross with Royal Crowns on four arms and EIIR cypher in centre (group.jpg, mounted.jpg)",
+        "Straight slotted silver suspender bar",
+        "Equal vertical thirds ribbon: white | purple | white"
+      ],
+      "provisional_or_unphotographed_details": [
+        "PROVISIONAL / EXPECTED BY MOD JSP 761 ANNEX D (p. 145, corroborated by Spink 2011–2012 Afghanistan MC lots; reverse NOT photographed): 'CAPT A S CARNS RM [service number] / 2011' with '2011' at foot of lower reverse arm",
+        "Victim appeal mentions 'SBS is written on the bottom' (unphotographed)"
+      ],
+      "standard_spec_metallurgy": {
+        "assay_verified_on_stolen_item": false,
+        "alloy": "Sterling silver (.925 Ag)",
+        "contains_solid_gold": false,
+        "dimensions_mm": "44 x 44",
+        "estimated_standard_gross_weight_g_range": [
+          26,
+          28
+        ],
+        "estimated_standard_fine_silver_g_range": [
+          24,
+          26
+        ],
+        "illustrative_spot_gbp_range": [
+          26,
+          28
+        ],
+        "illustrative_scrap_payout_gbp_range": [
+          17,
+          22
+        ]
+      },
+      "rarity_calibration": {
+        "gazette_list_rn_rm_count": 2,
+        "notes": "2 Royal Navy / Royal Marines MCs in 30 Sep 2011 Gazette list (1 RM officer); reverse engraving if intact is directly attributable."
+      },
+      "marketplace_search_fingerprints": {
+        "public_safe_queries": [
+          "\"Military Cross\" \"Carns\"",
+          "\"Military Cross\" \"2011\"",
+          "\"Military Cross\" EIIR Afghanistan \"Royal Marines\"",
+          "\"Military Cross\" EIIR erased"
+        ],
+        "noise_filters": [
+          "WW1",
+          "WW2",
+          "GVR",
+          "GVIR",
+          "1916",
+          "1917",
+          "1918",
+          "1944",
+          "1945",
+          "replica",
+          "miniature"
+        ]
+      },
+      "visual_evidence_reference": "Public appeal photographs hosted at https://find-carns-medals.pages.dev/"
+    },
+    {
+      "id": "MEDAL-04",
+      "rack_position": 4,
+      "official_name": "General Service Medal (1962–2007) [Campaign Service Medal]",
+      "short_name": "GSM 1962 (Northern Ireland & Air Operations Iraq)",
+      "gazette_ref": "Campaign medal (not individually gazetted); clasps photographed in group.jpg & mounted.jpg; criteria JSP 761 p. 83",
+      "gazette_url": "https://assets.publishing.service.gov.uk/media/69f49db995de5140ec7eefbb/JSP_761_-_Honours_and_Awards_in_the_Armed_Forces.pdf",
+      "directly_photographed_features": [
+        "EIIR circular medal on ornate winged scroll suspender (group.jpg, mounted.jpg)",
+        "Purple ribbon with dark green outer edges",
+        "Two clasps visible: 'NORTHERN IRELAND' ('...RELAND') and 'AIR OPERATIONS IRAQ' ('...RATIONS IRAQ' / '...TIONS IRAQ')",
+        "INVERTED CLASP ORDER ON REMOUNT: In pre-DSO mounted.jpg, NORTHERN IRELAND sits below AIR OPERATIONS IRAQ; in post-DSO group.jpg, AIR OPERATIONS IRAQ sits below NORTHERN IRELAND"
+      ],
+      "provisional_or_unphotographed_details": [
+        "PROVISIONAL / EXPECTED RIM NAMING (rim not photographed): A S CARNS RM with rank & service number at qualification (enlisted P-number if earned 1999–2002 or officer number/style if earned 2002–2003)",
+        "Victim appeal mentions 'SBS is written on the bottom' (unphotographed)"
+      ],
+      "standard_spec_metallurgy": {
+        "assay_verified_on_stolen_item": false,
+        "alloy": "Silver (36mm circular disc; Royal Mint FOI confirms GSM 1962 struck in silver throughout 1962–2007; note some secondary references cite cupronickel in confusion with post-1947 GSM 1918)",
+        "contains_solid_gold": false,
+        "dimensions_mm": "36 diameter",
+        "estimated_standard_gross_weight_g_range": [
+          38,
+          44
+        ],
+        "estimated_standard_fine_silver_g_range": [
+          31,
+          38
+        ],
+        "illustrative_spot_gbp_range": [
+          33,
+          40
+        ],
+        "illustrative_scrap_payout_gbp_range": [
+          22,
+          32
+        ]
+      },
+      "rarity_calibration": {
+        "notes": "Dual clasp Northern Ireland + Air Operations Iraq to Royal Marines is scarce; inverted clasp mounting on group.jpg is a distinctive visual clue if unremounted (allow for remounting/obscured clasps)."
+      },
+      "marketplace_search_fingerprints": {
+        "public_safe_queries": [
+          "GSM Northern Ireland Air Operations Iraq",
+          "\"Air Operations Iraq\" \"Northern Ireland\" GSM",
+          "\"Air Operations Iraq\" \"Royal Marines\"",
+          "\"Carns\" \"General Service Medal\" OR GSM"
+        ],
+        "matcher_gap_fix_note": "Peer-review test showed 'GSM Northern Ireland Air Operations Iraq' did not trigger existing match.mjs — add as review example.",
+        "noise_filters": [
+          "GSM 1918",
+          "Malaya",
+          "Cyprus",
+          "Borneo",
+          "replica",
+          "copy"
+        ]
+      },
+      "visual_evidence_reference": "Public appeal photographs hosted at https://find-carns-medals.pages.dev/"
+    },
+    {
+      "id": "MEDAL-05",
+      "rack_position": 5,
+      "official_name": "Operational Service Medal for Afghanistan (OSM 2000)",
+      "short_name": "OSM Afghanistan (Clasp + MiD Silver Oak Leaf)",
+      "gazette_ref": "Mention in Despatches (Silver Oak Leaf) gazetted 19 Jul 2007, Issue 58396, Supp. 1, p. 10412 (Afghanistan 1 Oct 2006 – 31 Mar 2007)",
+      "gazette_url": "https://www.thegazette.co.uk/London/issue/58396/supplement/10412",
+      "directly_photographed_features": [
+        "EIIR Ian Rank-Broadley portrait circular medal on ornate winged suspender (group.jpg, mounted.jpg)",
+        "Ribbon: buff/sand | sky blue | dark navy | broad red | dark navy | sky blue | buff/sand",
+        "Clasp 'AFGHANISTAN' ('...STAN' visible)",
+        "Silver Oak Leaf (post-1993 Mention in Despatches emblem) pinned diagonally upward-right above clasp"
+      ],
+      "provisional_or_unphotographed_details": [
+        "PROVISIONAL / EXPECTED RIM NAMING (rim not photographed): CAPT A S CARNS RM (with or without officer service number depending on pre-/post-2009 issue batch)",
+        "Victim appeal mentions 'SBS is written on the bottom' (unphotographed)"
+      ],
+      "standard_spec_metallurgy": {
+        "assay_verified_on_stolen_item": false,
+        "alloy": "Silver (36mm circular disc)",
+        "contains_solid_gold": false,
+        "dimensions_mm": "36 diameter",
+        "estimated_standard_gross_weight_g_range": [
+          36,
+          41
+        ],
+        "estimated_standard_fine_silver_g_range": [
+          31,
+          36
+        ],
+        "illustrative_spot_gbp_range": [
+          33,
+          38
+        ],
+        "illustrative_scrap_payout_gbp_range": [
+          22,
+          30
+        ]
+      },
+      "rarity_calibration": {
+        "notes": "Royal Marines Afghanistan OSM + post-1993 Silver Oak Leaf (MiD) is a scarce combination; rim naming if intact is directly attributable."
+      },
+      "marketplace_search_fingerprints": {
+        "public_safe_queries": [
+          "Afghanistan medal \"oak leaf\" \"Royal Marines\"",
+          "Afghanistan OSM \"Mention in Despatches\" RM",
+          "\"Carns\" Afghanistan medal"
+        ],
+        "noise_filters": [
+          "1878",
+          "1880",
+          "1919",
+          "Kandahar",
+          "Kabul",
+          "replica",
+          "ribbon only"
+        ]
+      },
+      "visual_evidence_reference": "Public appeal photographs hosted at https://find-carns-medals.pages.dev/"
+    },
+    {
+      "id": "MEDAL-06",
+      "rack_position": 6,
+      "official_name": "General Service Medal (2008) [GSM 2008]",
+      "short_name": "GSM 2008 (Global Operations Clasp)",
+      "gazette_ref": "Campaign medal (not individually gazetted); photographed in clasp.jpg, group.jpg, mounted.jpg; single-clasp rule JSP 761 para 8.17",
+      "gazette_url": "https://assets.publishing.service.gov.uk/media/69f49db995de5140ec7eefbb/JSP_761_-_Honours_and_Awards_in_the_Armed_Forces.pdf",
+      "directly_photographed_features": [
+        "EIIR Ian Rank-Broadley portrait inscribed 'ELIZABETH II DEI GRATIA REGINA FID DEF' on ornate winged suspender (clasp.jpg)",
+        "Clasp 'GLOBAL OPERATIONS' fully legible in clasp.jpg ('...RATIONS' on rack)",
+        "Green | purple | green | purple | green ribbon",
+        "Black hinged MOD/Royal Mint issue box (clasp.jpg)"
+      ],
+      "provisional_or_unphotographed_details": [
+        "PROVISIONAL / EXPECTED RIM NAMING per JSP 761 Annex C (post-2009 RM standard; rim not photographed): [service number] [MAJ/LT COL/COL] A S CARNS [MC / OBE MC] RM",
+        "Victim appeal mentions 'SBS is written on the bottom' (unphotographed)"
+      ],
+      "standard_spec_metallurgy": {
+        "assay_verified_on_stolen_item": false,
+        "alloy": "Silver (36mm circular disc)",
+        "contains_solid_gold": false,
+        "dimensions_mm": "36 diameter",
+        "estimated_standard_gross_weight_g_range": [
+          36,
+          40
+        ],
+        "estimated_standard_fine_silver_g_range": [
+          31,
+          35
+        ],
+        "illustrative_spot_gbp_range": [
+          33,
+          37
+        ],
+        "illustrative_scrap_payout_gbp_range": [
+          22,
+          30
+        ]
+      },
+      "rarity_calibration": {
+        "notes": "Global Operations is a scarce specialist clasp (single clasp per individual per JSP 761 para 8.17); rim naming if intact is directly attributable."
+      },
+      "marketplace_search_fingerprints": {
+        "public_safe_queries": [
+          "\"Global Operations\" medal",
+          "\"Global Operations\" GSM",
+          "\"Global Operations\" \"Royal Marines\"",
+          "\"Global Operations\" \"Carns\""
+        ],
+        "noise_filters": [
+          "replica",
+          "copy",
+          "ribbon only"
+        ]
+      },
+      "visual_evidence_reference": "Public appeal photographs hosted at https://find-carns-medals.pages.dev/"
+    },
+    {
+      "id": "MEDAL-07",
+      "rack_position": 7,
+      "official_name": "Queen's Diamond Jubilee Medal (2012)",
+      "short_name": "Diamond Jubilee Medal (2012)",
+      "gazette_ref": "Commemorative medal (5 years qualifying service on 6 Feb 2012); photographed in group.jpg & mounted.jpg",
+      "gazette_url": "https://find-carns-medals.pages.dev/",
+      "directly_photographed_features": [
+        "EIIR portrait on 32mm circular ring-suspender medal (mounted.jpg, group.jpg)",
+        "Ribbon: royal blue edge | dark crimson | white | narrow red | white | dark crimson | royal blue edge"
+      ],
+      "provisional_or_unphotographed_details": [
+        "Officially issued UNNAMED on rim (rim not photographed)"
+      ],
+      "standard_spec_metallurgy": {
+        "assay_verified_on_stolen_item": false,
+        "alloy": "Nickel-silver (Cu-Ni-Zn base metal, silver finish — 0% silver)",
+        "contains_solid_gold": false,
+        "dimensions_mm": "32 diameter",
+        "estimated_standard_gross_weight_g_range": [
+          16,
+          18
+        ],
+        "estimated_standard_fine_silver_g_range": [
+          0,
+          0
+        ],
+        "illustrative_spot_gbp_range": [
+          0,
+          0
+        ],
+        "illustrative_scrap_payout_gbp_range": [
+          0,
+          0
+        ]
+      },
+      "rarity_calibration": {
+        "standalone_identifying_value": "MINIMAL_UNNAMED_MASS_ISSUE",
+        "notes": "Approx. 450,000+ issued unnamed; useful primarily as a structural order-of-wear marker in group/ribbon comparisons."
+      },
+      "marketplace_search_fingerprints": {
+        "public_safe_queries": [
+          "\"Diamond Jubilee\" \"Platinum Jubilee\" \"Coronation\" \"Global Operations\"",
+          "\"Diamond Jubilee\" \"Carns\""
+        ],
+        "noise_filters": [
+          "standalone unnamed Diamond Jubilee 2012 singles"
+        ]
+      },
+      "visual_evidence_reference": "Public appeal photographs hosted at https://find-carns-medals.pages.dev/"
+    },
+    {
+      "id": "MEDAL-08",
+      "rack_position": 8,
+      "official_name": "Queen's Platinum Jubilee Medal (2022)",
+      "short_name": "Platinum Jubilee Medal (2022)",
+      "gazette_ref": "Commemorative medal (5 years qualifying service on 6 Feb 2022); photographed in group.jpg & mounted.jpg",
+      "gazette_url": "https://find-carns-medals.pages.dev/",
+      "directly_photographed_features": [
+        "EIIR portrait on 32mm circular ring-suspender medal (mounted.jpg, group.jpg)",
+        "Ribbon: narrow silver-grey edge | red | broad royal blue centre | red | narrow silver-grey edge"
+      ],
+      "provisional_or_unphotographed_details": [
+        "Officially issued UNNAMED on rim (rim not photographed)"
+      ],
+      "standard_spec_metallurgy": {
+        "assay_verified_on_stolen_item": false,
+        "alloy": "Nickel-silver (Cu-Ni-Zn base metal, silver finish — 0% silver)",
+        "contains_solid_gold": false,
+        "dimensions_mm": "32 diameter",
+        "estimated_standard_gross_weight_g_range": [
+          18,
+          20
+        ],
+        "estimated_standard_fine_silver_g_range": [
+          0,
+          0
+        ],
+        "illustrative_spot_gbp_range": [
+          0,
+          0
+        ],
+        "illustrative_scrap_payout_gbp_range": [
+          0,
+          0
+        ]
+      },
+      "rarity_calibration": {
+        "standalone_identifying_value": "MINIMAL_UNNAMED_MASS_ISSUE",
+        "notes": "Approx. 400,000+ issued unnamed; useful primarily as a structural order-of-wear marker in group/ribbon comparisons."
+      },
+      "marketplace_search_fingerprints": {
+        "public_safe_queries": [
+          "\"Platinum Jubilee\" \"Coronation\" \"ACSM\" \"Royal Marines\""
+        ],
+        "noise_filters": [
+          "standalone unnamed Platinum Jubilee 2022 singles"
+        ]
+      },
+      "visual_evidence_reference": "Public appeal photographs hosted at https://find-carns-medals.pages.dev/"
+    },
+    {
+      "id": "MEDAL-09",
+      "rack_position": 9,
+      "official_name": "King Charles III Coronation Medal (2023)",
+      "short_name": "King's Coronation Medal (2023)",
+      "gazette_ref": "Commemorative medal (5 years qualifying service on 6 May 2023); photographed in clasp.jpg, group.jpg, mounted.jpg",
+      "gazette_url": "https://find-carns-medals.pages.dev/",
+      "directly_photographed_features": [
+        "Crowned conjoined busts of King Charles III & Queen Camilla facing left on 32mm ring-suspender medal (clasp.jpg, mounted.jpg, group.jpg)",
+        "Ribbon: thin red edge | dark navy | white | broad red centre | white | dark navy | thin red edge",
+        "Red hinged presentation box embossed '[CORONATION M]EDAL' (clasp.jpg)"
+      ],
+      "provisional_or_unphotographed_details": [
+        "Officially issued UNNAMED on rim (rim/reverse not photographed on Carns' specimen)"
+      ],
+      "standard_spec_metallurgy": {
+        "assay_verified_on_stolen_item": false,
+        "alloy": "Nickel-silver (Cu-Ni-Zn base metal, silver-plated — 0% silver)",
+        "contains_solid_gold": false,
+        "dimensions_mm": "32 diameter",
+        "estimated_standard_gross_weight_g_range": [
+          18,
+          20
+        ],
+        "estimated_standard_fine_silver_g_range": [
+          0,
+          0
+        ],
+        "illustrative_spot_gbp_range": [
+          0,
+          0
+        ],
+        "illustrative_scrap_payout_gbp_range": [
+          0,
+          0
+        ]
+      },
+      "rarity_calibration": {
+        "standalone_identifying_value": "MINIMAL_UNNAMED_MASS_ISSUE",
+        "notes": "400,000+ issued unnamed; standalone loose Coronation medal cannot establish linkage without accompanying named/distinctive items."
+      },
+      "marketplace_search_fingerprints": {
+        "public_safe_queries": [
+          "\"Coronation Medal\" \"Global Operations\" box",
+          "\"Coronation Medal\" \"Carns\""
+        ],
+        "noise_filters": [
+          "standalone unnamed Coronation 2023 singles",
+          "bulk factory-brooch dealer lots"
+        ]
+      },
+      "visual_evidence_reference": "Public appeal photographs hosted at https://find-carns-medals.pages.dev/"
+    },
+    {
+      "id": "MEDAL-10",
+      "rack_position": 10,
+      "official_name": "Accumulated Campaign Service Medal 2011",
+      "short_name": "ACSM 2011",
+      "gazette_ref": "Campaign/accumulated service medal (>720 days operational service per JSP 761 para 8.10 & Annex 8D); twin gold stripes photographed in group.jpg & mounted.jpg",
+      "gazette_url": "https://assets.publishing.service.gov.uk/media/69f49db995de5140ec7eefbb/JSP_761_-_Honours_and_Awards_in_the_Armed_Forces.pdf",
+      "directly_photographed_features": [
+        "EIIR circular medal on ornate winged scroll suspender (group.jpg, mounted.jpg)",
+        "Ribbon: green | purple | gold | thin purple | gold | purple | green (twin central gold stripes confirm 2011 issue)"
+      ],
+      "provisional_or_unphotographed_details": [
+        "PROVISIONAL / EXPECTED RIM NAMING per JSP 761 Annex C (post-2009 RM standard; rim not photographed): [service number] [MAJ/LT COL/COL] A S CARNS [MC / OBE MC] RM",
+        "Victim appeal mentions 'SBS is written on the bottom' (unphotographed)"
+      ],
+      "standard_spec_metallurgy": {
+        "assay_verified_on_stolen_item": false,
+        "alloy": "Fine silver (995/1000 per Royal Warrant, 36mm circular disc)",
+        "contains_solid_gold": false,
+        "dimensions_mm": "36 diameter",
+        "estimated_standard_gross_weight_g_range": [
+          32,
+          36
+        ],
+        "estimated_standard_fine_silver_g_range": [
+          32,
+          36
+        ],
+        "illustrative_spot_gbp_range": [
+          34,
+          38
+        ],
+        "illustrative_scrap_payout_gbp_range": [
+          22,
+          30
+        ]
+      },
+      "rarity_calibration": {
+        "notes": "ACSM 2011 rim naming if intact is directly attributable."
+      },
+      "marketplace_search_fingerprints": {
+        "public_safe_queries": [
+          "\"Accumulated Campaign Service Medal\" \"Carns\"",
+          "ACSM 2011 \"Royal Marines\" MC"
+        ],
+        "noise_filters": [
+          "replica",
+          "miniature",
+          "ribbon only"
+        ]
+      },
+      "visual_evidence_reference": "Public appeal photographs hosted at https://find-carns-medals.pages.dev/"
+    },
+    {
+      "id": "MEDAL-11",
+      "rack_position": 11,
+      "official_name": "Naval Long Service and Good Conduct Medal",
+      "short_name": "RN LS&GC Medal (EIIR)",
+      "gazette_ref": "London Gazette 62947, Supp. 2, p. 5502 (17 Mar 2020): MAJ, A. S. CARNS, MC, RM",
+      "gazette_url": "https://www.thegazette.co.uk/London/issue/62947/supplement/5502",
+      "directly_photographed_features": [
+        "EIIR circular medal on plain straight slotted bar suspender (distinct from ornate winged suspenders of GSM/OSM/ACSM; group.jpg, mounted.jpg)",
+        "Ribbon: white outer edges | broad dark navy blue"
+      ],
+      "provisional_or_unphotographed_details": [
+        "PROVISIONAL / EXPECTED RIM NAMING per JSP 761 Annex C & Gazette 62947/5502 (rim not photographed): [service number] MAJ A S CARNS MC RM (or MAJ A S CARNS MC RM [service number])",
+        "Victim appeal mentions 'SBS is written on the bottom' (unphotographed)"
+      ],
+      "standard_spec_metallurgy": {
+        "assay_verified_on_stolen_item": false,
+        "alloy": "Silver (36mm circular disc)",
+        "contains_solid_gold": false,
+        "dimensions_mm": "36 diameter",
+        "estimated_standard_gross_weight_g_range": [
+          32,
+          36
+        ],
+        "estimated_standard_fine_silver_g_range": [
+          30,
+          34
+        ],
+        "illustrative_spot_gbp_range": [
+          32,
+          36
+        ],
+        "illustrative_scrap_payout_gbp_range": [
+          21,
+          29
+        ]
+      },
+      "rarity_calibration": {
+        "notes": "Officer-awarded Naval LS&GC to RM Major with MC post-nominal (post-2016 eligibility reform); rim naming if intact is directly attributable."
+      },
+      "marketplace_search_fingerprints": {
+        "public_safe_queries": [
+          "\"Naval Long Service\" \"Carns\"",
+          "\"Long Service\" \"A S Carns\"",
+          "\"Naval Long Service\" \"MAJ\" \"MC\" \"RM\""
+        ],
+        "noise_filters": [
+          "Victoria",
+          "George V",
+          "George VI",
+          "HMS",
+          "replica",
+          "miniature"
+        ]
+      },
+      "visual_evidence_reference": "Public appeal photographs hosted at https://find-carns-medals.pages.dev/"
+    }
+  ],
+  "stolen_watches": [
+    {
+      "id": "WATCH-01",
+      "brand": "Omega",
+      "model_name": "Seamaster Professional Diver 300M Co-Axial GMT — Special Boat Service (SBS) Edition",
+      "corroborated_sbs_reference": "2539.80.00",
+      "commercial_discovery_reference": "2535.80.00",
+      "directly_photographed_features": [
+        "Blue wave dial with inner 24-hour GMT numeral scale (2, 4, 6, 8, 10, 14, 16, 18, 20, 22), framed white-wheel date at 3 o'clock (omega.jpg)",
+        "Dial text: Omega logo / OMEGA / Seamaster (12); red 'GMT' over PROFESSIONAL / CO-AXIAL / CHRONOMETER (6); SWISS MADE",
+        "Unidirectional blue aluminium 60-minute dive bezel (10/20/30/40/50, luminous pip at 12), helium escape valve at 10 o'clock, skeleton sword hands, red GMT hand with triangular luminous tip",
+        "5-link stainless steel 'Bond' Seamaster bracelet showing wear marks",
+        "Solid 6-notch screw-down steel caseback engraved 'Seamaster / Professional / 300m/1000ft / Omega logo OMEGA' + anti-counterfeit globe around a central WHITE ENAMEL/LACQUER MEDALLION depicting a dark red/brown commando dagger pointing diagonally upward-right over two blue wavy lines and scroll 'BY STRENGTH AND GUILE' (omega-back.jpg)",
+        "Three grey privacy redaction smudges applied before publication (underside of 7 o'clock lug, upper lug/endlink area, lower-left caseback perimeter ring)"
+      ],
+      "corroborated_precedent_not_carns_individual_watch": {
+        "source": "Noonans Mayfair Lot 316 (15 June 2021)",
+        "url": "https://www.noonans.co.uk/archive/lot-archive/results/396080/",
+        "corroborated_specs": "Corroborates SBS unit reference 2539.80.00 built on commercial Ref. 2535.80.00 (41mm x ~14.3-14.6mm 316L steel, 20mm lugs, 300m WR, ~199g on bracelet, Omega Co-Axial Calibre 2628, 27 jewels, 25,200 vph, 48h PR; sold GBP 5,000 hammer).",
+        "strict_non_attribution_caveat": "Noonans Lot 316 carried edition number 168/500 (c. 2008). That edition number belongs SOLELY to that auction example; Carns' individual edition number, batch numbering format, and 8-digit factory serial remain UNVERIFIED."
+      },
+      "provisional_or_unverified_individual_details": [
+        "Individual 8-digit Omega factory serial number (redacted at 7 o'clock lug; awaiting owner/police release to private watch registries)",
+        "Individual SBS edition/unit marking (redacted on lower-left caseback ring)"
+      ],
+      "standard_spec_metallurgy": {
+        "assay_verified_on_stolen_item": false,
+        "alloy": "316L Stainless Steel",
+        "contains_solid_gold": false,
+        "illustrative_spot_gbp_range": [
+          0,
+          0
+        ],
+        "illustrative_scrap_payout_gbp_range": [
+          0,
+          0
+        ]
+      },
+      "traceability_and_tampering_notes": {
+        "caseback_swap_risk": "A commercial 2535.80.00 hippocampus caseback could physically replace the SBS back; therefore commercial '2535.80' / '2535.80.00' must remain in discovery searches.",
+        "persistent_anchors": [
+          "8-digit Omega factory serial laser-etched on underside of 7 o'clock lug and duplicated on Calibre 2628 movement bridge",
+          "Swatch Group UK & Ireland Service Centre (Southampton SO15 0JA) and Omega factory records can flag serials once lodged by owner/police"
+        ]
+      },
+      "marketplace_search_fingerprints": {
+        "public_safe_queries": [
+          "Omega \"2539.80\" OR \"2539.80.00\"",
+          "Omega \"2535.80\" OR \"2535.80.00\"",
+          "Omega Seamaster GMT \"SBS\" OR \"Special Boat Service\"",
+          "Omega Seamaster \"By Strength and Guile\"",
+          "Omega Seamaster GMT dagger waves caseback"
+        ],
+        "noise_filters": [
+          "Noonans Lot 316 (Jun 2021 historical archive lot)",
+          "strap only",
+          "bezel insert only",
+          "box only"
+        ]
+      },
+      "visual_evidence_reference": "Public appeal photographs hosted at https://find-carns-medals.pages.dev/"
+    },
+    {
+      "id": "WATCH-02",
+      "brand": "Bremont",
+      "model_name": "GMT — Bespoke Special Boat Service (SBS) Military & Special Projects Edition",
+      "directly_photographed_features": [
+        "Black dial with large white luminous Arabic 12, 9, 6 and luminous baton indices, framed black-wheel date at 3 o'clock, fixed internal 24-hour chapter ring (2..24) (bremont.jpg)",
+        "Classic winged BREMONT logo (12), CHRONOMETER (above 6), LONDON (below 6)",
+        "Green arrow GMT hand with open luminous triangle tip and green counterweight",
+        "Offset screw-down guarded crown at 2 o'clock and unidirectional black 60-minute dive bezel (15/30/45 with red-outlined white triangle at 12)",
+        "Black leather strap with dark-green contrast side stitching",
+        "6-notch stainless steel sapphire exhibition caseback showing custom bronze/rose-gold weighted rotor engraved 'BY STRENGTH [SBS dagger/anchor-over-two-blue-waves emblem] AND GUILE' (bremont-back.jpg)",
+        "Steel caseback perimeter engraved with five Operation Frankton (Dec 1942 Cockleshell Heroes) canoe names: CUTTLEFISH, CONGER, COALFISH, CRAYFISH, CATFISH",
+        "Grey privacy redaction bar covering right rim sector (~3 o'clock in bremont-back.jpg)"
+      ],
+      "provisional_or_unverified_individual_details": [
+        "PROVISIONAL CASE FAMILY: Visually matches Bremont's 43mm hardened steel Supermarine S500 2-o'clock-crown Trip-Tick dive case adapted for GMT (distinct from 40mm 3-o'clock-crown S302 and commercial 24h-bezel S502; exact internal Bremont project code unconfirmed)",
+        "PROVISIONAL MOVEMENT: Likely Bremont BE-93-2AE / BE-93-2AV automatic GMT chronometer family (ETA 2893-2 base), not directly legible on movement bridges in bremont-back.jpg",
+        "PROVISIONAL LOW-CONTRAST STEALTH DIAL MARKING: Faint gloss-black-on-black printing between CHRONOMETER and 6 tentatively read under contrast enhancement as an emblem silhouette and '1940 • 2017' — UNCONFIRMED pending owner/Bremont verification",
+        "UNVERIFIED OBSCURED SECTOR: Markings beneath the 3 o'clock grey redaction pill (individual serial/edition number and/or 6th canoe name Cachalot) are unverified"
+      ],
+      "standard_spec_metallurgy": {
+        "assay_verified_on_stolen_item": false,
+        "alloy": "Hardened Stainless Steel (Trip-Tick architecture)",
+        "contains_solid_gold": false,
+        "illustrative_spot_gbp_range": [
+          0,
+          0
+        ],
+        "illustrative_scrap_payout_gbp_range": [
+          0,
+          0
+        ]
+      },
+      "traceability_and_tampering_notes": {
+        "persistent_anchors": [
+          "Bremont Military & Special Projects Division (The Wing, Henley-on-Thames, RG9 4GE) maintains restricted owner-to-serial allocation records",
+          "Custom 'BY STRENGTH AND GUILE' rotor and 5 Operation Frankton canoe rim engravings are bespoke to this unit commission"
+        ]
+      },
+      "marketplace_search_fingerprints": {
+        "public_safe_queries": [
+          "Bremont \"CUTTLEFISH\" OR \"CONGER\" OR \"COALFISH\" OR \"CRAYFISH\" OR \"CATFISH\"",
+          "Bremont \"SBS\" OR \"Special Boat Service\"",
+          "Bremont \"By Strength\" OR \"and Guile\"",
+          "Bremont GMT \"black bezel\" \"green GMT hand\"",
+          "Bremont GMT \"green arrow\" OR \"green hand\" black",
+          "Bremont Supermarine S500 GMT OR S502 OR S302"
+        ],
+        "provisional_optional_queries": [
+          "Bremont \"1940\" \"2017\"",
+          "Bremont \"BE-93-2AE\""
+        ],
+        "matcher_gap_fix_note": "Peer-review test showed 'Bremont GMT' with 'black bezel, green GMT hand' did not trigger existing match.mjs — add as review example along with partial/spelling variants.",
+        "noise_filters": [
+          "strap only",
+          "box only"
+        ]
+      },
+      "visual_evidence_reference": "Public appeal photographs hosted at https://find-carns-medals.pages.dev/"
+    }
+  ],
+  "registry_and_trade_alert_channels": [
+    {
+      "name": "The Watch Register",
+      "category": "stolen_watch_database",
+      "priority": "P0",
+      "url": "https://www.thewatchregister.com/",
+      "scope": "Global pre-owned dealers, UK pawnbrokers, insurers, auction houses"
+    },
+    {
+      "name": "Enquirus",
+      "category": "stolen_watch_database",
+      "priority": "P0",
+      "url": "https://www.enquirus.com/",
+      "scope": "Global free stolen watch & jewellery vault backed by luxury watch brands and law enforcement"
+    },
+    {
+      "name": "Omega / Swatch Group UK & Swiss Time Services",
+      "category": "manufacturer_service_flag",
+      "priority": "P0",
+      "url": "https://www.swatchgroup.com/en/services/contact",
+      "contact": "Swatch Group UK, Unit C Adanac Business Park, Nursling, Southampton SO15 0JA; Swiss Time Services Ltd (info@swisstimeservices.com, +44 (0)1702 543100, https://swisstimeservices.com/)",
+      "scope": "Serial number hold on Ref. 2539.80.00 across Omega service centres"
+    },
+    {
+      "name": "Bremont Watch Company — Military & Special Projects Division",
+      "category": "manufacturer_service_flag",
+      "priority": "P0",
+      "url": "https://www.bremont.com/pages/contact-us",
+      "contact": "customerservice@bremont.com | +44 800 817 4281 | The Wing, Reading Road, Henley-on-Thames, RG9 4GE",
+      "scope": "Direct owner-to-serial Military Division registry & global service hold"
+    },
+    {
+      "name": "The Art Loss Register (ALR)",
+      "category": "stolen_art_medals_database",
+      "priority": "P0",
+      "url": "https://www.artloss.com/",
+      "scope": "International stolen art, antiques, orders & military medals screening"
+    },
+    {
+      "name": "British Numismatic Trade Association (BNTA)",
+      "category": "medal_trade_association",
+      "priority": "P0",
+      "url": "https://www.bnta.net/",
+      "scope": "UK professional coin & medal dealers' Stolen Goods archive and trade circulars"
+    },
+    {
+      "name": "Noonans Mayfair",
+      "category": "tier1_auction_house",
+      "priority": "P0",
+      "url": "https://www.noonans.co.uk/",
+      "contact": "auctions@noonans.co.uk | +44 (0)20 7016 1700 | 16 Bolton Street, Mayfair, London W1J 8BQ",
+      "scope": "Leading UK medals & watches auctioneer (previously handled comparable SBS Omega 2539.80.00 Lot 316)"
+    },
+    {
+      "name": "Spink & Son",
+      "category": "tier1_auction_house",
+      "priority": "P0",
+      "url": "https://www.spink.com/",
+      "contact": "contact@spink.com | +44 (0)20 7563 4000 | 69 Southampton Row, Bloomsbury, London WC1B 4ET",
+      "scope": "Major UK orders, decorations & medals auctioneer"
+    },
+    {
+      "name": "Morton & Eden",
+      "category": "tier1_auction_house",
+      "priority": "P0",
+      "url": "https://www.mortonandeden.com/",
+      "contact": "info@mortonandeden.com | +44 (0)20 7493 5344 | Nash House, 13a St George Street, London W1S 2FQ",
+      "scope": "Specialist London coins, medals & militaria auctioneer"
+    },
+    {
+      "name": "Medal News / Token Publishing (Medal Tracker)",
+      "category": "trade_press_and_tracker",
+      "priority": "P1",
+      "url": "https://www.tokenpublishing.com/",
+      "contact": "+44 (0)1404 44167 | Honiton, Devon EX14 8BZ",
+      "scope": "UK medal collector magazine stolen bulletins & Medal Tracker database"
+    },
+    {
+      "name": "Orders and Medals Research Society (OMRS) & Community Registries",
+      "category": "collector_society_and_registries",
+      "priority": "P1",
+      "url": "https://www.omrs.org/",
+      "secondary_urls": [
+        "https://www.medalregister.co.uk/",
+        "https://www.medal-locator.org.uk/"
+      ],
+      "scope": "Researcher & collector provenance network and UK lost/stolen medal databases"
+    },
+    {
+      "name": "National Pawnbrokers Association (UK) & NAJ",
+      "category": "pawnbroker_and_jewellery_trade",
+      "priority": "P1",
+      "url": "https://www.thenpa.com/",
+      "secondary_urls": [
+        "https://www.naj.co.uk/"
+      ],
+      "scope": "UK pawnbrokers, jewellers, and Gold Standard second-hand precious-metal screening"
+    }
+  ],
+  "public_reference_photo_policy": "Audits of third-party marketplace listings and seller handles are intentionally withheld from this open repository. Official public reference photographs of Al Carns' stolen medals and watches are hosted at https://find-carns-medals.pages.dev/."
+}

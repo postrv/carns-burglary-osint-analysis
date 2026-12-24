@@ -1,0 +1,123 @@
+[
+  {
+    "county": "Hampshire",
+    "town": "Eastleigh",
+    "start": "2026-01-03",
+    "end": "2026-01-03",
+    "time": "17:24–19:50",
+    "site": "Business",
+    "event": "Burglary",
+    "tags": [
+      "grinder"
+    ],
+    "entry": "Perimeter fencing forced, angle grinder suspected",
+    "detail": "Six micro excavators reportedly stolen from a business. Police described grinder use as a belief, not a confirmed finding.",
+    "ref": "44260005324",
+    "outcome": "",
+    "source": "Hampshire and Isle of Wight Constabulary",
+    "pub": "2026-01-08",
+    "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/january/appeal-for-witnesses-and-information-following-business-burglary-in-eastleigh/",
+    "level": "Police"
+  },
+  {
+    "county": "Hampshire",
+    "town": "Horton Heath",
+    "start": "2026-01-08",
+    "end": "2026-01-08",
+    "time": "22:40–22:55",
+    "site": "Other",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Office window forced",
+    "detail": "A safe with jewellery, cash and personal documents was reportedly taken from a nursing home office.",
+    "ref": "44260011828",
+    "outcome": "",
+    "source": "Hampshire and Isle of Wight Constabulary",
+    "pub": "2026-01-13",
+    "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/january/appeal-for-witnesses-and-cctv-following-horton-heath-burglary/",
+    "level": "Police"
+  },
+  {
+    "county": "Hampshire",
+    "town": "Waterlooville",
+    "start": "2026-01-27",
+    "end": "2026-01-28",
+    "time": "18:30–08:00",
+    "site": "Business",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Window smashed",
+    "detail": "A veterinary practice reported a missing safe and £200, plus damage to items inside.",
+    "ref": "44260047361",
+    "outcome": "",
+    "source": "The News (Portsmouth)",
+    "pub": "2026-02-02",
+    "url": "https://www.portsmouth.co.uk/news/crime/waterlooville-vets-window-smashed-and-ps200-stolen-5500100",
+    "level": "Media"
+  },
+  {
+    "county": "Hampshire",
+    "town": "Basingstoke",
+    "start": "2026-05-28",
+    "end": "2026-05-28",
+    "time": "",
+    "site": "Home",
+    "event": "Burglary",
+    "tags": [
+      "watch"
+    ],
+    "entry": "Unreported",
+    "detail": "Watches, jewellery, a passport and electronics were reported stolen. No watch brand was given.",
+    "ref": "",
+    "outcome": "Police announced a burglary and theft charge. No conviction established by this report.",
+    "source": "Hampshire and Isle of Wight Constabulary",
+    "pub": "2026-06-01",
+    "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2026/june/man-46-charged-with-burglary-in-basingstoke/",
+    "level": "Police"
+  },
+  {
+    "county": "Hampshire",
+    "town": "Southampton and Exeter (Devon)",
+    "start": "2026-01-01",
+    "end": "2026-06-30",
+    "time": "January–June, exact dates unreported",
+    "site": "Home",
+    "event": "Series",
+    "tags": [
+      "medal",
+      "watch"
+    ],
+    "entry": "Windows broken at several homes",
+    "detail": "Military medals and watches feature in a combined inventory across homes in Southampton and one in Exeter. The report does not assign these items to a particular property or say they were taken together. Month bounds only.",
+    "ref": "",
+    "outcome": "Police reported guilty pleas and a custodial sentence for the series. Two further burglaries were taken into consideration.",
+    "source": "Hampshire and Isle of Wight Constabulary",
+    "pub": "2026-08-21",
+    "url": "https://www.hampshire.police.uk/news/hampshire/news/news/2026/august/man-jailed-for-over-four-years-for-burglary-series/",
+    "level": "Index"
+  },
+  {
+    "county": "Hampshire",
+    "town": "Eastleigh",
+    "start": "2026-10-17",
+    "end": "2026-10-17",
+    "time": "About 22:20",
+    "site": "Business",
+    "event": "Burglary",
+    "tags": [
+      "safe"
+    ],
+    "entry": "Window and security bars forced",
+    "detail": "A safe containing cash was reportedly stolen. No tool was identified.",
+    "ref": "44260511204",
+    "outcome": "",
+    "source": "Hampshire and Isle of Wight Constabulary",
+    "pub": "2026-10-21",
+    "url": "https://www.hampshire.police.uk/news/hampshire/news/appeals/2026/october/appeal-for-witnesses-and-information-following-business-burglary-in-eastleigh/",
+    "level": "Index"
+  }
+]

@@ -1,0 +1,71 @@
+Poole 50.72 -1.98
+Gillingham 51.04 -2.28
+Bournemouth 50.72 -1.88
+Christchurch 50.74 -1.78
+Blandford Forum 50.85 -2.16
+Winterborne Houghton 50.83 -2.28
+Stalbridge 50.96 -2.38
+Colehill 50.81 -1.95
+Wimborne 50.80 -1.99
+Weymouth 50.61 -2.45
+West Moors 50.82 -1.88
+Thornford 50.91 -2.56
+Bishop’s Waltham 50.95 -1.21
+Calne 51.44 -2.00
+Chippenham 51.46 -2.12
+Purton 51.59 -1.87
+Swindon 51.56 -1.78
+Trowbridge 51.32 -2.21
+Boscombe (near Amesbury) 51.16 -1.70
+Stratton St Margaret (Swindon) 51.58 -1.76
+Salisbury 51.07 -1.80
+Sherston 51.57 -2.21
+Nettleton 51.50 -2.26
+Coombe Bissett 51.04 -1.85
+Brinkworth 51.56 -1.98
+Nailsea 51.43 -2.76
+Northam 51.04 -4.22
+Cheddar 51.28 -2.78
+Paignton area 50.44 -3.57
+Exeter 50.72 -3.53
+Puddington 50.89 -3.67
+Combe Martin 51.20 -4.04
+Taunton 51.02 -3.10
+Bath 51.38 -2.36
+Shepton Mallet 51.19 -2.55
+Plymouth 50.38 -4.14
+North Petherton 51.09 -3.02
+Kingskerswell 50.50 -3.58
+Langford Budville 51.00 -3.27
+Uffculme 50.91 -3.33
+Dawlish 50.58 -3.47
+Clevedon 51.44 -2.86
+Walton-in-Gordano 51.46 -2.83
+Torquay 50.46 -3.53
+Fareham 50.85 -1.18
+Ringwood 50.85 -1.79
+Portsmouth 50.80 -1.09
+Titchfield 50.85 -1.23
+Havant 50.85 -0.98
+Durley 50.95 -1.27
+Basingstoke 51.27 -1.09
+Warsash 50.85 -1.30
+Southampton 50.91 -1.40
+Hill Head 50.82 -1.24
+Aldershot 51.25 -0.76
+Totton 50.92 -1.49
+Whitchurch 51.23 -1.34
+Four Marks 51.11 -1.05
+Lymington 50.76 -1.54
+Farnborough 51.29 -0.75
+Oakley 51.25 -1.18
+Blackwater 51.33 -0.78
+Petersfield 51.00 -0.94
+Southsea 50.78 -1.08
+Fleet 51.28 -0.84
+Lee-on-the-Solent 50.80 -1.20
+Horndean 50.92 -1.00
+Eastleigh 50.97 -1.35
+Horton Heath 50.95 -1.30
+Waterlooville 50.88 -1.03
+Sidbury 50.72 -3.22

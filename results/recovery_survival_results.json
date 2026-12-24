@@ -1,0 +1,2035 @@
+{
+  "metadata": {
+    "script": "scripts/deep_analysis/recovery_survival.py",
+    "seed": 20261224,
+    "bootstrap_replicates": 1000,
+    "dataset_path": "data/deep_analysis/recovery_survival_cases.json",
+    "censoring_date": "2026-12-24",
+    "reference_case_excluded": "DOR-15"
+  },
+  "primary_cohort": {
+    "n_total": 62,
+    "n_events": 32,
+    "n_censored": 30,
+    "raw_event_fraction": 0.5161,
+    "km_median_days": 1799.0,
+    "km_median_ci_lo_days": 365.0,
+    "km_median_ci_hi_days": null,
+    "aalen_johansen_max_identity_error": 2.220446049250313e-16,
+    "horizons_point": {
+      "7": {
+        "survival": 0.9516,
+        "recovered_prob": 0.0484,
+        "recovered_ci_lo": 0.0159,
+        "recovered_ci_hi": 0.1426,
+        "channel_cifs": {
+          "public_tip_dumped": 0.0,
+          "pawn_jeweller_retail": 0.0323,
+          "police_raid_seizure": 0.0161,
+          "online_marketplace": 0.0,
+          "specialist_auction_dealer": 0.0
+        }
+      },
+      "30": {
+        "survival": 0.9194,
+        "recovered_prob": 0.0806,
+        "recovered_ci_lo": 0.0344,
+        "recovered_ci_hi": 0.183,
+        "channel_cifs": {
+          "public_tip_dumped": 0.0161,
+          "pawn_jeweller_retail": 0.0323,
+          "police_raid_seizure": 0.0323,
+          "online_marketplace": 0.0,
+          "specialist_auction_dealer": 0.0
+        }
+      },
+      "90": {
+        "survival": 0.7903,
+        "recovered_prob": 0.2097,
+        "recovered_ci_lo": 0.1276,
+        "recovered_ci_hi": 0.3335,
+        "channel_cifs": {
+          "public_tip_dumped": 0.0645,
+          "pawn_jeweller_retail": 0.0645,
+          "police_raid_seizure": 0.0645,
+          "online_marketplace": 0.0,
+          "specialist_auction_dealer": 0.0161
+        }
+      },
+      "180": {
+        "survival": 0.708,
+        "recovered_prob": 0.292,
+        "recovered_ci_lo": 0.1951,
+        "recovered_ci_hi": 0.4228,
+        "channel_cifs": {
+          "public_tip_dumped": 0.0645,
+          "pawn_jeweller_retail": 0.081,
+          "police_raid_seizure": 0.0974,
+          "online_marketplace": 0.0329,
+          "specialist_auction_dealer": 0.0161
+        }
+      },
+      "365": {
+        "survival": 0.6072,
+        "recovered_prob": 0.3928,
+        "recovered_ci_lo": 0.283,
+        "recovered_ci_hi": 0.5268,
+        "channel_cifs": {
+          "public_tip_dumped": 0.0645,
+          "pawn_jeweller_retail": 0.1147,
+          "police_raid_seizure": 0.1143,
+          "online_marketplace": 0.0494,
+          "specialist_auction_dealer": 0.0499
+        }
+      },
+      "1095": {
+        "survival": 0.5244,
+        "recovered_prob": 0.4756,
+        "recovered_ci_lo": 0.3554,
+        "recovered_ci_hi": 0.6128,
+        "channel_cifs": {
+          "public_tip_dumped": 0.1052,
+          "pawn_jeweller_retail": 0.1147,
+          "police_raid_seizure": 0.1143,
+          "online_marketplace": 0.0704,
+          "specialist_auction_dealer": 0.0709
+        }
+      }
+    },
+    "parametric": {
+      "best_aicc_model": "Log-Normal",
+      "lrt_weibull_vs_exponential": {
+        "statistic": 40.46487571214209,
+        "df": 1,
+        "p_value": 2.0018253721332258e-10,
+        "weibull_shape_k": 0.444771961448346,
+        "interpretation": "Rejects constant hazard in favor of front-loaded decreasing hazard (k < 1)"
+      },
+      "models": [
+        {
+          "name": "Log-Normal",
+          "k_params": 2,
+          "log_likelihood": -256.8157689951781,
+          "params": {
+            "mu_log_days": 7.177049869237094,
+            "sigma_log_days": 3.10613097324062
+          },
+          "median_days": 1309.040714888478,
+          "hazard_mode_days": 0.5,
+          "hazard_shape": "unimodal_peak_at_0.5d",
+          "aic": 517.6315379903562,
+          "aicc": 517.8349278208647,
+          "bic": 521.8858067604464,
+          "delta_aicc": 0.0,
+          "delta_bic": 0.0,
+          "akaike_weight": 0.5889792017679525
+        },
+        {
+          "name": "Log-Logistic",
+          "k_params": 2,
+          "log_likelihood": -257.45044480274817,
+          "params": {
+            "alpha_scale_days": 1242.4702182701135,
+            "beta_shape": 0.5521411931600615
+          },
+          "median_days": 1242.4702182701135,
+          "hazard_mode_days": 0.0,
+          "hazard_shape": "monotone_decreasing_front_loaded",
+          "aic": 518.9008896054963,
+          "aicc": 519.1042794360048,
+          "bic": 523.1551583755866,
+          "delta_aicc": 1.269351615140181,
+          "delta_bic": 1.269351615140181,
+          "akaike_weight": 0.312222184560859
+        },
+        {
+          "name": "Weibull",
+          "k_params": 2,
+          "log_likelihood": -258.60107629888387,
+          "params": {
+            "shape_k": 0.444771961448346,
+            "scale_days": 3224.3700880705373
+          },
+          "median_days": 1414.3793166151518,
+          "hazard_shape": "monotone_decreasing_front_loaded",
+          "aic": 521.2021525977677,
+          "aicc": 521.4055424282762,
+          "bic": 525.456421367858,
+          "delta_aicc": 3.570614607411585,
+          "delta_bic": 3.570614607411585,
+          "akaike_weight": 0.09879861320140451
+        },
+        {
+          "name": "Exponential",
+          "k_params": 1,
+          "log_likelihood": -278.8335141549549,
+          "params": {
+            "lambda_per_day": 0.0004467339559687845,
+            "mean_days": 2238.46875
+          },
+          "median_days": 1551.588302834045,
+          "hazard_shape": "constant",
+          "aic": 559.6670283099098,
+          "aicc": 559.7336949765765,
+          "bic": 561.7941626949549,
+          "delta_aicc": 41.89876715571188,
+          "delta_bic": 39.90835593450856,
+          "akaike_weight": 4.697840546965955e-10
+        }
+      ],
+      "weibull_shape_k_boot95_ci": [
+        0.3524,
+        0.5832
+      ]
+    },
+    "horizons_bootstrap_95ci": {
+      "horizons": [
+        7,
+        30,
+        90,
+        180,
+        365,
+        1095
+      ],
+      "overall_recovered": {
+        "7": {
+          "point": 0.0484,
+          "ci_lo": 0.0,
+          "ci_hi": 0.1129
+        },
+        "30": {
+          "point": 0.0806,
+          "ci_lo": 0.0161,
+          "ci_hi": 0.1613
+        },
+        "90": {
+          "point": 0.2097,
+          "ci_lo": 0.1129,
+          "ci_hi": 0.3226
+        },
+        "180": {
+          "point": 0.292,
+          "ci_lo": 0.1789,
+          "ci_hi": 0.4045
+        },
+        "365": {
+          "point": 0.3928,
+          "ci_lo": 0.2763,
+          "ci_hi": 0.5153
+        },
+        "1095": {
+          "point": 0.4756,
+          "ci_lo": 0.3458,
+          "ci_hi": 0.6079
+        }
+      },
+      "by_channel": {
+        "public_tip_dumped": {
+          "7": {
+            "cif": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "conditional_share": 0.0
+          },
+          "30": {
+            "cif": 0.0161,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0484,
+            "conditional_share": 0.2
+          },
+          "90": {
+            "cif": 0.0645,
+            "ci_lo": 0.0161,
+            "ci_hi": 0.129,
+            "conditional_share": 0.3077
+          },
+          "180": {
+            "cif": 0.0645,
+            "ci_lo": 0.0161,
+            "ci_hi": 0.129,
+            "conditional_share": 0.2209
+          },
+          "365": {
+            "cif": 0.0645,
+            "ci_lo": 0.0161,
+            "ci_hi": 0.129,
+            "conditional_share": 0.1642
+          },
+          "1095": {
+            "cif": 0.1052,
+            "ci_lo": 0.0249,
+            "ci_hi": 0.199,
+            "conditional_share": 0.2212
+          }
+        },
+        "pawn_jeweller_retail": {
+          "7": {
+            "cif": 0.0323,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0806,
+            "conditional_share": 0.6667
+          },
+          "30": {
+            "cif": 0.0323,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0806,
+            "conditional_share": 0.4
+          },
+          "90": {
+            "cif": 0.0645,
+            "ci_lo": 0.0161,
+            "ci_hi": 0.129,
+            "conditional_share": 0.3077
+          },
+          "180": {
+            "cif": 0.081,
+            "ci_lo": 0.0178,
+            "ci_hi": 0.1465,
+            "conditional_share": 0.2773
+          },
+          "365": {
+            "cif": 0.1147,
+            "ci_lo": 0.0484,
+            "ci_hi": 0.1975,
+            "conditional_share": 0.292
+          },
+          "1095": {
+            "cif": 0.1147,
+            "ci_lo": 0.0484,
+            "ci_hi": 0.1975,
+            "conditional_share": 0.2412
+          }
+        },
+        "police_raid_seizure": {
+          "7": {
+            "cif": 0.0161,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0484,
+            "conditional_share": 0.3333
+          },
+          "30": {
+            "cif": 0.0323,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0806,
+            "conditional_share": 0.4
+          },
+          "90": {
+            "cif": 0.0645,
+            "ci_lo": 0.0161,
+            "ci_hi": 0.129,
+            "conditional_share": 0.3077
+          },
+          "180": {
+            "cif": 0.0974,
+            "ci_lo": 0.0323,
+            "ci_hi": 0.1774,
+            "conditional_share": 0.3337
+          },
+          "365": {
+            "cif": 0.1143,
+            "ci_lo": 0.0484,
+            "ci_hi": 0.1975,
+            "conditional_share": 0.291
+          },
+          "1095": {
+            "cif": 0.1143,
+            "ci_lo": 0.0484,
+            "ci_hi": 0.1975,
+            "conditional_share": 0.2404
+          }
+        },
+        "online_marketplace": {
+          "7": {
+            "cif": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "conditional_share": 0.0
+          },
+          "30": {
+            "cif": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "conditional_share": 0.0
+          },
+          "90": {
+            "cif": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "conditional_share": 0.0
+          },
+          "180": {
+            "cif": 0.0329,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0827,
+            "conditional_share": 0.1128
+          },
+          "365": {
+            "cif": 0.0494,
+            "ci_lo": 0.0,
+            "ci_hi": 0.1151,
+            "conditional_share": 0.1258
+          },
+          "1095": {
+            "cif": 0.0704,
+            "ci_lo": 0.0161,
+            "ci_hi": 0.1474,
+            "conditional_share": 0.1481
+          }
+        },
+        "specialist_auction_dealer": {
+          "7": {
+            "cif": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "conditional_share": 0.0
+          },
+          "30": {
+            "cif": 0.0,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0,
+            "conditional_share": 0.0
+          },
+          "90": {
+            "cif": 0.0161,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0484,
+            "conditional_share": 0.0769
+          },
+          "180": {
+            "cif": 0.0161,
+            "ci_lo": 0.0,
+            "ci_hi": 0.0484,
+            "conditional_share": 0.0552
+          },
+          "365": {
+            "cif": 0.0499,
+            "ci_lo": 0.0,
+            "ci_hi": 0.1129,
+            "conditional_share": 0.1269
+          },
+          "1095": {
+            "cif": 0.0709,
+            "ci_lo": 0.0161,
+            "ci_hi": 0.146,
+            "conditional_share": 0.1491
+          }
+        }
+      }
+    }
+  },
+  "stratified_logrank": {
+    "item_category_3group": {
+      "logrank": {
+        "statistic": 0.14596645806250524,
+        "df": 2,
+        "p_value": 0.9296164204629936,
+        "groups": [
+          "medals_and_watches",
+          "medals_only",
+          "watches_only"
+        ]
+      },
+      "breslow_early_weighted": {
+        "statistic": 0.4522447219561642,
+        "df": 2,
+        "p_value": 0.7976204980700781,
+        "groups": [
+          "medals_and_watches",
+          "medals_only",
+          "watches_only"
+        ]
+      }
+    },
+    "medals_vs_watches_2group": {
+      "logrank": {
+        "statistic": 0.020192786654798376,
+        "df": 1,
+        "p_value": 0.8869999713553207,
+        "groups": [
+          "medals_only",
+          "watches_only"
+        ]
+      },
+      "breslow_early_weighted": {
+        "statistic": 0.3469463845360272,
+        "df": 1,
+        "p_value": 0.5558468185333635,
+        "groups": [
+          "medals_only",
+          "watches_only"
+        ]
+      }
+    },
+    "publicity_tier": {
+      "logrank": {
+        "statistic": 0.291287261968053,
+        "df": 1,
+        "p_value": 0.5893968010741154,
+        "groups": [
+          "national_high_profile",
+          "regional_local"
+        ]
+      },
+      "breslow_early_weighted": {
+        "statistic": 0.41583152484489394,
+        "df": 1,
+        "p_value": 0.519024395136456,
+        "groups": [
+          "national_high_profile",
+          "regional_local"
+        ]
+      }
+    },
+    "named_or_engraved": {
+      "logrank": {
+        "statistic": 0.3344029103862681,
+        "df": 1,
+        "p_value": 0.5630779245624901,
+        "groups": [
+          "False",
+          "True"
+        ]
+      },
+      "breslow_early_weighted": {
+        "statistic": 0.8385141664075837,
+        "df": 1,
+        "p_value": 0.35982206598732636,
+        "groups": [
+          "False",
+          "True"
+        ]
+      }
+    }
+  },
+  "strata_details": {
+    "item_category": {
+      "medals_only": {
+        "n": 29,
+        "events": 16,
+        "censored": 13,
+        "km_median_days": 966.0,
+        "km_recovered_30d": 0.069,
+        "km_recovered_90d": 0.1724,
+        "km_recovered_365d": 0.3182,
+        "km_recovered_1095d": 0.5064,
+        "channel_counts": {
+          "public_tip_dumped": 6,
+          "pawn_jeweller_retail": 2,
+          "police_raid_seizure": 1,
+          "online_marketplace": 5,
+          "specialist_auction_dealer": 2
+        },
+        "channel_cif_1yr": {
+          "public_tip_dumped": 0.1034,
+          "pawn_jeweller_retail": 0.0705,
+          "police_raid_seizure": 0.0345,
+          "online_marketplace": 0.072,
+          "specialist_auction_dealer": 0.0379
+        },
+        "channel_cif_3yr": {
+          "public_tip_dumped": 0.1929,
+          "pawn_jeweller_retail": 0.0705,
+          "police_raid_seizure": 0.0345,
+          "online_marketplace": 0.1213,
+          "specialist_auction_dealer": 0.0872
+        },
+        "weibull_shape_k": 0.4832
+      },
+      "watches_only": {
+        "n": 26,
+        "events": 13,
+        "censored": 13,
+        "km_median_days": 365.0,
+        "km_recovered_30d": 0.0769,
+        "km_recovered_90d": 0.2308,
+        "km_recovered_365d": 0.5,
+        "km_recovered_1095d": 0.5,
+        "channel_counts": {
+          "public_tip_dumped": 0,
+          "pawn_jeweller_retail": 5,
+          "police_raid_seizure": 5,
+          "online_marketplace": 1,
+          "specialist_auction_dealer": 2
+        },
+        "channel_cif_1yr": {
+          "public_tip_dumped": 0.0,
+          "pawn_jeweller_retail": 0.1923,
+          "police_raid_seizure": 0.1923,
+          "online_marketplace": 0.0385,
+          "specialist_auction_dealer": 0.0769
+        },
+        "channel_cif_3yr": {
+          "public_tip_dumped": 0.0,
+          "pawn_jeweller_retail": 0.1923,
+          "police_raid_seizure": 0.1923,
+          "online_marketplace": 0.0385,
+          "specialist_auction_dealer": 0.0769
+        },
+        "weibull_shape_k": 0.413
+      },
+      "medals_and_watches": {
+        "n": 7,
+        "events": 3,
+        "censored": 4,
+        "km_median_days": 1827.0,
+        "km_recovered_30d": 0.1429,
+        "km_recovered_90d": 0.2857,
+        "km_recovered_365d": 0.2857,
+        "km_recovered_1095d": 0.2857,
+        "channel_counts": {
+          "public_tip_dumped": 2,
+          "pawn_jeweller_retail": 0,
+          "police_raid_seizure": 1,
+          "online_marketplace": 0,
+          "specialist_auction_dealer": 0
+        },
+        "channel_cif_1yr": {
+          "public_tip_dumped": 0.1429,
+          "pawn_jeweller_retail": 0.0,
+          "police_raid_seizure": 0.1429,
+          "online_marketplace": 0.0,
+          "specialist_auction_dealer": 0.0
+        },
+        "channel_cif_3yr": {
+          "public_tip_dumped": 0.1429,
+          "pawn_jeweller_retail": 0.0,
+          "police_raid_seizure": 0.1429,
+          "online_marketplace": 0.0,
+          "specialist_auction_dealer": 0.0
+        },
+        "weibull_shape_k": 0.4112
+      }
+    },
+    "publicity_tier": {
+      "national_high_profile": {
+        "n": 21,
+        "events": 11,
+        "censored": 10,
+        "km_median_days": 1962.0,
+        "km_recovered_30d": 0.0,
+        "km_recovered_90d": 0.1905,
+        "km_recovered_365d": 0.3333,
+        "km_recovered_1095d": 0.4805,
+        "channel_counts": {
+          "public_tip_dumped": 3,
+          "pawn_jeweller_retail": 1,
+          "police_raid_seizure": 1,
+          "online_marketplace": 3,
+          "specialist_auction_dealer": 3
+        },
+        "channel_cif_1yr": {
+          "public_tip_dumped": 0.0952,
+          "pawn_jeweller_retail": 0.0476,
+          "police_raid_seizure": 0.0476,
+          "online_marketplace": 0.0476,
+          "specialist_auction_dealer": 0.0952
+        },
+        "channel_cif_3yr": {
+          "public_tip_dumped": 0.1472,
+          "pawn_jeweller_retail": 0.0476,
+          "police_raid_seizure": 0.0476,
+          "online_marketplace": 0.0952,
+          "specialist_auction_dealer": 0.1429
+        },
+        "weibull_shape_k": 0.4965
+      },
+      "regional_local": {
+        "n": 41,
+        "events": 21,
+        "censored": 20,
+        "km_median_days": 1799.0,
+        "km_recovered_30d": 0.122,
+        "km_recovered_90d": 0.2195,
+        "km_recovered_365d": 0.4239,
+        "km_recovered_1095d": 0.4528,
+        "channel_counts": {
+          "public_tip_dumped": 5,
+          "pawn_jeweller_retail": 6,
+          "police_raid_seizure": 6,
+          "online_marketplace": 3,
+          "specialist_auction_dealer": 1
+        },
+        "channel_cif_1yr": {
+          "public_tip_dumped": 0.0488,
+          "pawn_jeweller_retail": 0.1507,
+          "police_raid_seizure": 0.1479,
+          "online_marketplace": 0.0504,
+          "specialist_auction_dealer": 0.0262
+        },
+        "channel_cif_3yr": {
+          "public_tip_dumped": 0.0776,
+          "pawn_jeweller_retail": 0.1507,
+          "police_raid_seizure": 0.1479,
+          "online_marketplace": 0.0504,
+          "specialist_auction_dealer": 0.0262
+        },
+        "weibull_shape_k": 0.43
+      }
+    },
+    "named_or_engraved": {
+      "True": {
+        "n": 35,
+        "events": 18,
+        "censored": 17,
+        "km_median_days": 1827.0,
+        "km_recovered_30d": 0.0857,
+        "km_recovered_90d": 0.2,
+        "km_recovered_365d": 0.2901,
+        "km_recovered_1095d": 0.442,
+        "channel_counts": {
+          "public_tip_dumped": 8,
+          "pawn_jeweller_retail": 2,
+          "police_raid_seizure": 2,
+          "online_marketplace": 4,
+          "specialist_auction_dealer": 2
+        },
+        "channel_cif_1yr": {
+          "public_tip_dumped": 0.1143,
+          "pawn_jeweller_retail": 0.0582,
+          "police_raid_seizure": 0.0571,
+          "online_marketplace": 0.0296,
+          "specialist_auction_dealer": 0.0309
+        },
+        "channel_cif_3yr": {
+          "public_tip_dumped": 0.1864,
+          "pawn_jeweller_retail": 0.0582,
+          "police_raid_seizure": 0.0571,
+          "online_marketplace": 0.0695,
+          "specialist_auction_dealer": 0.0707
+        },
+        "weibull_shape_k": 0.466
+      },
+      "False": {
+        "n": 27,
+        "events": 14,
+        "censored": 13,
+        "km_median_days": 365.0,
+        "km_recovered_30d": 0.0741,
+        "km_recovered_90d": 0.2222,
+        "km_recovered_365d": 0.5185,
+        "km_recovered_1095d": 0.5185,
+        "channel_counts": {
+          "public_tip_dumped": 0,
+          "pawn_jeweller_retail": 5,
+          "police_raid_seizure": 5,
+          "online_marketplace": 2,
+          "specialist_auction_dealer": 2
+        },
+        "channel_cif_1yr": {
+          "public_tip_dumped": 0.0,
+          "pawn_jeweller_retail": 0.1852,
+          "police_raid_seizure": 0.1852,
+          "online_marketplace": 0.0741,
+          "specialist_auction_dealer": 0.0741
+        },
+        "channel_cif_3yr": {
+          "public_tip_dumped": 0.0,
+          "pawn_jeweller_retail": 0.1852,
+          "police_raid_seizure": 0.1852,
+          "online_marketplace": 0.0741,
+          "specialist_auction_dealer": 0.0741
+        },
+        "weibull_shape_k": 0.4317
+      }
+    }
+  },
+  "channel_observed_timing": {
+    "by_channel": {
+      "public_tip_dumped": {
+        "primary_n": 8,
+        "primary_median_days": 276.0,
+        "primary_iqr_days": [
+          64.2,
+          1181.2
+        ],
+        "primary_min_max_days": [
+          11,
+          2192
+        ],
+        "all_years_n": 8,
+        "all_years_median_days": 276.0,
+        "all_years_iqr_days": [
+          64.2,
+          1181.2
+        ]
+      },
+      "pawn_jeweller_retail": {
+        "primary_n": 7,
+        "primary_median_days": 61.0,
+        "primary_iqr_days": [
+          20.0,
+          187.5
+        ],
+        "primary_min_max_days": [
+          1,
+          365
+        ],
+        "all_years_n": 7,
+        "all_years_median_days": 61.0,
+        "all_years_iqr_days": [
+          20.0,
+          187.5
+        ]
+      },
+      "police_raid_seizure": {
+        "primary_n": 7,
+        "primary_median_days": 81.0,
+        "primary_iqr_days": [
+          28.0,
+          113.0
+        ],
+        "primary_min_max_days": [
+          3,
+          273
+        ],
+        "all_years_n": 7,
+        "all_years_median_days": 81.0,
+        "all_years_iqr_days": [
+          28.0,
+          113.0
+        ]
+      },
+      "online_marketplace": {
+        "primary_n": 6,
+        "primary_median_days": 532.5,
+        "primary_iqr_days": [
+          152.5,
+          1570.2
+        ],
+        "primary_min_max_days": [
+          121,
+          1962
+        ],
+        "all_years_n": 7,
+        "all_years_median_days": 884.0,
+        "all_years_iqr_days": [
+          162.0,
+          1880.5
+        ]
+      },
+      "specialist_auction_dealer": {
+        "primary_n": 4,
+        "primary_median_days": 299.0,
+        "primary_iqr_days": [
+          193.5,
+          489.2
+        ],
+        "primary_min_max_days": [
+          75,
+          862
+        ],
+        "all_years_n": 8,
+        "all_years_median_days": 2318.5,
+        "all_years_iqr_days": [
+          332.0,
+          5806.0
+        ]
+      }
+    },
+    "kruskal_wallis_time_across_channels_primary": {
+      "H": 8.3487,
+      "p_value": 0.0796
+    }
+  },
+  "channel_divergence_tests": {
+    "medals_only_vs_watches_only_recovered": {
+      "medals_counts": {
+        "public_tip_dumped": 6,
+        "pawn_jeweller_retail": 2,
+        "police_raid_seizure": 1,
+        "online_marketplace": 5,
+        "specialist_auction_dealer": 2
+      },
+      "watches_counts": {
+        "public_tip_dumped": 0,
+        "pawn_jeweller_retail": 5,
+        "police_raid_seizure": 5,
+        "online_marketplace": 1,
+        "specialist_auction_dealer": 2
+      },
+      "chi2_2x5": {
+        "statistic": 12.4418,
+        "df": 4,
+        "p_value": 0.01435
+      },
+      "fisher_dumped_medals_vs_watches": {
+        "medals_dumped": 6,
+        "medals_total_rec": 16,
+        "watches_dumped": 0,
+        "watches_total_rec": 13,
+        "p_value": 0.02047
+      },
+      "fisher_dumped_or_online_vs_pawn_or_raid": {
+        "table_2x2": [
+          [
+            11,
+            3
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        "odds_ratio": 36.667,
+        "p_value": 0.00098
+      }
+    }
+  },
+  "distance_forensics": {
+    "n_uk_domestic_pairs": 27,
+    "overall_uk_domestic": {
+      "median_km": 9.07,
+      "iqr_km": [
+        0.0,
+        78.06
+      ],
+      "mean_km": 58.05,
+      "min_km": 0.0,
+      "max_km": 371.4,
+      "pct_within_15km": 59.3,
+      "pct_within_50km": 66.7,
+      "pct_over_100km": 18.5
+    },
+    "by_channel_uk_domestic": {
+      "public_tip_dumped": {
+        "n": 7,
+        "median_km": 0.0,
+        "iqr_km": [
+          0.0,
+          3.56
+        ],
+        "mean_km": 4.94,
+        "min_km": 0.0,
+        "max_km": 27.45,
+        "values_km": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          7.13,
+          27.45
+        ]
+      },
+      "pawn_jeweller_retail": {
+        "n": 6,
+        "median_km": 11.75,
+        "iqr_km": [
+          2.9,
+          21.73
+        ],
+        "mean_km": 31.22,
+        "min_km": 0.0,
+        "max_km": 138.85,
+        "values_km": [
+          0.0,
+          0.0,
+          11.6,
+          11.9,
+          25.0,
+          138.85
+        ]
+      },
+      "police_raid_seizure": {
+        "n": 6,
+        "median_km": 78.06,
+        "iqr_km": [
+          25.18,
+          86.16
+        ],
+        "mean_km": 74.74,
+        "min_km": 0.0,
+        "max_km": 195.91,
+        "values_km": [
+          0.0,
+          9.07,
+          73.51,
+          82.6,
+          87.34,
+          195.91
+        ]
+      },
+      "online_marketplace": {
+        "n": 6,
+        "median_km": 66.64,
+        "iqr_km": [
+          1.98,
+          271.06
+        ],
+        "mean_km": 137.38,
+        "min_km": 0.0,
+        "max_km": 371.4,
+        "values_km": [
+          0.0,
+          0.0,
+          7.92,
+          125.36,
+          319.62,
+          371.4
+        ]
+      },
+      "specialist_auction_dealer": {
+        "n": 2,
+        "median_km": 36.38,
+        "iqr_km": [
+          19.66,
+          53.09
+        ],
+        "mean_km": 36.38,
+        "min_km": 2.95,
+        "max_km": 69.8,
+        "values_km": [
+          2.95,
+          69.8
+        ]
+      }
+    },
+    "kruskal_wallis_across_channels": {
+      "H": 6.2045,
+      "p_value": 0.1844
+    },
+    "mann_whitney_dumped_vs_other": {
+      "dumped_median_km": 0.0,
+      "other_median_km": 18.45,
+      "U": 29.5,
+      "p_value": 0.0231
+    },
+    "spearman_time_vs_distance_uk": {
+      "rho": 0.0194,
+      "p_value": 0.9234
+    },
+    "international_or_commonwealth_transfers": [
+      {
+        "case_id": "SURV-07",
+        "title": "Plymouth Bickleigh Barracks 50+ Royal Marines Iraq, Afghanistan and NI Medals",
+        "channel": "specialist_auction_dealer",
+        "jurisdiction": "UK",
+        "distance_km": 17299.72,
+        "elapsed_days": 862
+      },
+      {
+        "case_id": "SURV-09",
+        "title": "Athens Luxury Watch Burglary (35 Rolex/Luxury Watches) Flagged at London Watch Trader",
+        "channel": "specialist_auction_dealer",
+        "jurisdiction": "Europe_to_UK",
+        "distance_km": 2391.63,
+        "elapsed_days": 365
+      },
+      {
+        "case_id": "SURV-25",
+        "title": "Waiouru National Army Museum (NZ) 9 Victoria Crosses and 2 George Crosses (Lord Ashcroft Reward)",
+        "channel": "public_tip_dumped",
+        "jurisdiction": "NZ_Commonwealth",
+        "distance_km": 302.7,
+        "elapsed_days": 76
+      }
+    ]
+  },
+  "distance_forensics_all_years": {
+    "n_uk_domestic_pairs": 29,
+    "overall_uk_domestic": {
+      "median_km": 11.6,
+      "iqr_km": [
+        0.0,
+        87.34
+      ],
+      "mean_km": 72.04,
+      "min_km": 0.0,
+      "max_km": 371.4,
+      "pct_within_15km": 55.2,
+      "pct_within_50km": 62.1,
+      "pct_over_100km": 24.1
+    },
+    "by_channel_uk_domestic": {
+      "public_tip_dumped": {
+        "n": 7,
+        "median_km": 0.0,
+        "iqr_km": [
+          0.0,
+          3.56
+        ],
+        "mean_km": 4.94,
+        "min_km": 0.0,
+        "max_km": 27.45,
+        "values_km": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          7.13,
+          27.45
+        ]
+      },
+      "pawn_jeweller_retail": {
+        "n": 6,
+        "median_km": 11.75,
+        "iqr_km": [
+          2.9,
+          21.73
+        ],
+        "mean_km": 31.22,
+        "min_km": 0.0,
+        "max_km": 138.85,
+        "values_km": [
+          0.0,
+          0.0,
+          11.6,
+          11.9,
+          25.0,
+          138.85
+        ]
+      },
+      "police_raid_seizure": {
+        "n": 6,
+        "median_km": 78.06,
+        "iqr_km": [
+          25.18,
+          86.16
+        ],
+        "mean_km": 74.74,
+        "min_km": 0.0,
+        "max_km": 195.91,
+        "values_km": [
+          0.0,
+          9.07,
+          73.51,
+          82.6,
+          87.34,
+          195.91
+        ]
+      },
+      "online_marketplace": {
+        "n": 6,
+        "median_km": 66.64,
+        "iqr_km": [
+          1.98,
+          271.06
+        ],
+        "mean_km": 137.38,
+        "min_km": 0.0,
+        "max_km": 371.4,
+        "values_km": [
+          0.0,
+          0.0,
+          7.92,
+          125.36,
+          319.62,
+          371.4
+        ]
+      },
+      "specialist_auction_dealer": {
+        "n": 4,
+        "median_km": 149.82,
+        "iqr_km": [
+          53.09,
+          245.33
+        ],
+        "mean_km": 148.59,
+        "min_km": 2.95,
+        "max_km": 291.76,
+        "values_km": [
+          2.95,
+          69.8,
+          229.85,
+          291.76
+        ]
+      }
+    },
+    "kruskal_wallis_across_channels": {
+      "H": 7.8565,
+      "p_value": 0.097
+    },
+    "mann_whitney_dumped_vs_other": {
+      "dumped_median_km": 0.0,
+      "other_median_km": 47.4,
+      "U": 29.5,
+      "p_value": 0.0145
+    },
+    "spearman_time_vs_distance_uk": {
+      "rho": 0.1912,
+      "p_value": 0.3205
+    },
+    "international_or_commonwealth_transfers": [
+      {
+        "case_id": "SURV-07",
+        "title": "Plymouth Bickleigh Barracks 50+ Royal Marines Iraq, Afghanistan and NI Medals",
+        "channel": "specialist_auction_dealer",
+        "jurisdiction": "UK",
+        "distance_km": 17299.72,
+        "elapsed_days": 862
+      },
+      {
+        "case_id": "SURV-09",
+        "title": "Athens Luxury Watch Burglary (35 Rolex/Luxury Watches) Flagged at London Watch Trader",
+        "channel": "specialist_auction_dealer",
+        "jurisdiction": "Europe_to_UK",
+        "distance_km": 2391.63,
+        "elapsed_days": 365
+      },
+      {
+        "case_id": "SURV-25",
+        "title": "Waiouru National Army Museum (NZ) 9 Victoria Crosses and 2 George Crosses (Lord Ashcroft Reward)",
+        "channel": "public_tip_dumped",
+        "jurisdiction": "NZ_Commonwealth",
+        "distance_km": 302.7,
+        "elapsed_days": 76
+      },
+      {
+        "case_id": "SURV-C05",
+        "title": "Naik Kirpa Ram 1946 George Cross Intercepted at London Auction House (DNW/Noonans)",
+        "channel": "specialist_auction_dealer",
+        "jurisdiction": "India_UK_Commonwealth",
+        "distance_km": 6422.98,
+        "elapsed_days": 3775
+      }
+    ]
+  },
+  "reporting_bias_sensitivity": [
+    {
+      "rho_unobserved_multiplier": 1,
+      "effective_n": 62.0,
+      "effective_events": 32,
+      "effective_censored": 30.0,
+      "horizon_recovered_prob": {
+        "7": 0.0484,
+        "30": 0.0806,
+        "90": 0.2097,
+        "180": 0.292,
+        "365": 0.3928,
+        "1095": 0.4756
+      },
+      "channel_cif_1yr": {
+        "public_tip_dumped": 0.0645,
+        "pawn_jeweller_retail": 0.1147,
+        "police_raid_seizure": 0.1143,
+        "online_marketplace": 0.0494,
+        "specialist_auction_dealer": 0.0499
+      },
+      "channel_conditional_share_1yr": {
+        "public_tip_dumped": 0.1642,
+        "pawn_jeweller_retail": 0.292,
+        "police_raid_seizure": 0.291,
+        "online_marketplace": 0.1258,
+        "specialist_auction_dealer": 0.127
+      },
+      "best_aicc_model": "Log-Normal",
+      "weibull_shape_k": 0.4448,
+      "lrt_weibull_vs_exp_p": 0.0
+    },
+    {
+      "rho_unobserved_multiplier": 2,
+      "effective_n": 92.0,
+      "effective_events": 32,
+      "effective_censored": 60.0,
+      "horizon_recovered_prob": {
+        "7": 0.0326,
+        "30": 0.0543,
+        "90": 0.1413,
+        "180": 0.1971,
+        "365": 0.2656,
+        "1095": 0.3234
+      },
+      "channel_cif_1yr": {
+        "public_tip_dumped": 0.0435,
+        "pawn_jeweller_retail": 0.0776,
+        "police_raid_seizure": 0.0773,
+        "online_marketplace": 0.0335,
+        "specialist_auction_dealer": 0.0338
+      },
+      "channel_conditional_share_1yr": {
+        "public_tip_dumped": 0.1638,
+        "pawn_jeweller_retail": 0.2922,
+        "police_raid_seizure": 0.291,
+        "online_marketplace": 0.1261,
+        "specialist_auction_dealer": 0.1273
+      },
+      "best_aicc_model": "Log-Normal",
+      "weibull_shape_k": 0.4164,
+      "lrt_weibull_vs_exp_p": 0.0
+    },
+    {
+      "rho_unobserved_multiplier": 3,
+      "effective_n": 122.0,
+      "effective_events": 32,
+      "effective_censored": 90.0,
+      "horizon_recovered_prob": {
+        "7": 0.0246,
+        "30": 0.041,
+        "90": 0.1066,
+        "180": 0.1487,
+        "365": 0.2006,
+        "1095": 0.2448
+      },
+      "channel_cif_1yr": {
+        "public_tip_dumped": 0.0328,
+        "pawn_jeweller_retail": 0.0586,
+        "police_raid_seizure": 0.0583,
+        "online_marketplace": 0.0253,
+        "specialist_auction_dealer": 0.0256
+      },
+      "channel_conditional_share_1yr": {
+        "public_tip_dumped": 0.1635,
+        "pawn_jeweller_retail": 0.2921,
+        "police_raid_seizure": 0.2906,
+        "online_marketplace": 0.1261,
+        "specialist_auction_dealer": 0.1276
+      },
+      "best_aicc_model": "Log-Normal",
+      "weibull_shape_k": 0.4045,
+      "lrt_weibull_vs_exp_p": 0.0
+    },
+    {
+      "rho_unobserved_multiplier": 5,
+      "effective_n": 182.0,
+      "effective_events": 32,
+      "effective_censored": 150.0,
+      "horizon_recovered_prob": {
+        "7": 0.0165,
+        "30": 0.0275,
+        "90": 0.0714,
+        "180": 0.0997,
+        "365": 0.1346,
+        "1095": 0.1647
+      },
+      "channel_cif_1yr": {
+        "public_tip_dumped": 0.022,
+        "pawn_jeweller_retail": 0.0393,
+        "police_raid_seizure": 0.0391,
+        "online_marketplace": 0.017,
+        "specialist_auction_dealer": 0.0172
+      },
+      "channel_conditional_share_1yr": {
+        "public_tip_dumped": 0.1634,
+        "pawn_jeweller_retail": 0.292,
+        "police_raid_seizure": 0.2905,
+        "online_marketplace": 0.1263,
+        "specialist_auction_dealer": 0.1278
+      },
+      "best_aicc_model": "Log-Normal",
+      "weibull_shape_k": 0.3937,
+      "lrt_weibull_vs_exp_p": 0.0
+    },
+    {
+      "rho_unobserved_multiplier": 10,
+      "effective_n": 332.0,
+      "effective_events": 32,
+      "effective_censored": 300.0,
+      "horizon_recovered_prob": {
+        "7": 0.009,
+        "30": 0.0151,
+        "90": 0.0392,
+        "180": 0.0547,
+        "365": 0.0739,
+        "1095": 0.0905
+      },
+      "channel_cif_1yr": {
+        "public_tip_dumped": 0.012,
+        "pawn_jeweller_retail": 0.0216,
+        "police_raid_seizure": 0.0215,
+        "online_marketplace": 0.0093,
+        "specialist_auction_dealer": 0.0094
+      },
+      "channel_conditional_share_1yr": {
+        "public_tip_dumped": 0.1624,
+        "pawn_jeweller_retail": 0.2923,
+        "police_raid_seizure": 0.2909,
+        "online_marketplace": 0.1258,
+        "specialist_auction_dealer": 0.1272
+      },
+      "best_aicc_model": "Log-Normal",
+      "weibull_shape_k": 0.3847,
+      "lrt_weibull_vs_exp_p": 0.0
+    }
+  ],
+  "structural_sensitivities": {
+    "all_years_incl_pre2005_cold_cases": {
+      "n_total": 67,
+      "n_events": 37,
+      "n_censored": 30,
+      "raw_event_fraction": 0.5522,
+      "km_median_days": 1962.0,
+      "km_median_ci_lo_days": 476.0,
+      "km_median_ci_hi_days": 8980.0,
+      "aalen_johansen_max_identity_error": 2.7755575615628914e-16,
+      "horizons_point": {
+        "7": {
+          "survival": 0.9552,
+          "recovered_prob": 0.0448,
+          "recovered_ci_lo": 0.0147,
+          "recovered_ci_hi": 0.1324,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0,
+            "pawn_jeweller_retail": 0.0299,
+            "police_raid_seizure": 0.0149,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.0
+          }
+        },
+        "30": {
+          "survival": 0.9254,
+          "recovered_prob": 0.0746,
+          "recovered_ci_lo": 0.0318,
+          "recovered_ci_hi": 0.17,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0149,
+            "pawn_jeweller_retail": 0.0299,
+            "police_raid_seizure": 0.0299,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.0
+          }
+        },
+        "90": {
+          "survival": 0.806,
+          "recovered_prob": 0.194,
+          "recovered_ci_lo": 0.1176,
+          "recovered_ci_hi": 0.3106,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0597,
+            "pawn_jeweller_retail": 0.0597,
+            "police_raid_seizure": 0.0597,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.0149
+          }
+        },
+        "180": {
+          "survival": 0.7299,
+          "recovered_prob": 0.2701,
+          "recovered_ci_lo": 0.1795,
+          "recovered_ci_hi": 0.3939,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0597,
+            "pawn_jeweller_retail": 0.0749,
+            "police_raid_seizure": 0.0901,
+            "online_marketplace": 0.0304,
+            "specialist_auction_dealer": 0.0149
+          }
+        },
+        "365": {
+          "survival": 0.637,
+          "recovered_prob": 0.363,
+          "recovered_ci_lo": 0.2599,
+          "recovered_ci_hi": 0.4912,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0597,
+            "pawn_jeweller_retail": 0.106,
+            "police_raid_seizure": 0.1057,
+            "online_marketplace": 0.0456,
+            "specialist_auction_dealer": 0.046
+          }
+        },
+        "1095": {
+          "survival": 0.563,
+          "recovered_prob": 0.437,
+          "recovered_ci_lo": 0.3245,
+          "recovered_ci_hi": 0.5689,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0961,
+            "pawn_jeweller_retail": 0.106,
+            "police_raid_seizure": 0.1057,
+            "online_marketplace": 0.0644,
+            "specialist_auction_dealer": 0.0648
+          }
+        }
+      },
+      "parametric": {
+        "best_aicc_model": "Log-Normal",
+        "lrt_weibull_vs_exponential": {
+          "statistic": 47.20325746342462,
+          "df": 1,
+          "p_value": 6.399436536241865e-12,
+          "weibull_shape_k": 0.46462767418762285,
+          "interpretation": "Rejects constant hazard in favor of front-loaded decreasing hazard (k < 1)"
+        },
+        "models": [
+          {
+            "name": "Log-Normal",
+            "k_params": 2,
+            "log_likelihood": -313.2773581153,
+            "params": {
+              "mu_log_days": 7.307905780187992,
+              "sigma_log_days": 3.016944321681046
+            },
+            "median_days": 1492.0492359534096,
+            "hazard_mode_days": 0.5,
+            "hazard_shape": "unimodal_peak_at_0.5d",
+            "aic": 630.5547162306,
+            "aicc": 630.7422162306,
+            "bic": 634.964101469382,
+            "delta_aicc": 0.0,
+            "delta_bic": 0.0,
+            "akaike_weight": 0.45275743762618864
+          },
+          {
+            "name": "Weibull",
+            "k_params": 2,
+            "log_likelihood": -313.6349678060055,
+            "params": {
+              "shape_k": 0.46462767418762285,
+              "scale_days": 3732.811473174527
+            },
+            "median_days": 1696.0978814333575,
+            "hazard_shape": "monotone_decreasing_front_loaded",
+            "aic": 631.269935612011,
+            "aicc": 631.457435612011,
+            "bic": 635.6793208507929,
+            "delta_aicc": 0.7152193814109751,
+            "delta_bic": 0.7152193814109751,
+            "akaike_weight": 0.3166340952686634
+          },
+          {
+            "name": "Log-Logistic",
+            "k_params": 2,
+            "log_likelihood": -313.9519933149428,
+            "params": {
+              "alpha_scale_days": 1519.097008608197,
+              "beta_shape": 0.5675042199996813
+            },
+            "median_days": 1519.097008608197,
+            "hazard_mode_days": 0.0,
+            "hazard_shape": "monotone_decreasing_front_loaded",
+            "aic": 631.9039866298856,
+            "aicc": 632.0914866298856,
+            "bic": 636.3133718686676,
+            "delta_aicc": 1.349270399285615,
+            "delta_bic": 1.349270399285615,
+            "akaike_weight": 0.23060846705360766
+          },
+          {
+            "name": "Exponential",
+            "k_params": 1,
+            "log_likelihood": -337.2365965377178,
+            "params": {
+              "lambda_per_day": 0.0002991687958860248,
+              "mean_days": 3342.5945945945946
+            },
+            "median_days": 2316.9100189981564,
+            "hazard_shape": "constant",
+            "aic": 676.4731930754356,
+            "aicc": 676.534731536974,
+            "bic": 678.6778856948265,
+            "delta_aicc": 45.79251530637407,
+            "delta_bic": 43.713784225444556,
+            "akaike_weight": 5.1540335156981235e-11
+          }
+        ]
+      }
+    },
+    "uk_only_2005_2026": {
+      "n_total": 60,
+      "n_events": 30,
+      "n_censored": 30,
+      "raw_event_fraction": 0.5,
+      "km_median_days": 1827.0,
+      "km_median_ci_lo_days": 365.0,
+      "km_median_ci_hi_days": null,
+      "aalen_johansen_max_identity_error": 5.551115123125783e-16,
+      "horizons_point": {
+        "7": {
+          "survival": 0.95,
+          "recovered_prob": 0.05,
+          "recovered_ci_lo": 0.0164,
+          "recovered_ci_hi": 0.1471,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0,
+            "pawn_jeweller_retail": 0.0333,
+            "police_raid_seizure": 0.0167,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.0
+          }
+        },
+        "30": {
+          "survival": 0.9167,
+          "recovered_prob": 0.0833,
+          "recovered_ci_lo": 0.0356,
+          "recovered_ci_hi": 0.1887,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0167,
+            "pawn_jeweller_retail": 0.0333,
+            "police_raid_seizure": 0.0333,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.0
+          }
+        },
+        "90": {
+          "survival": 0.8,
+          "recovered_prob": 0.2,
+          "recovered_ci_lo": 0.1189,
+          "recovered_ci_hi": 0.3252,
+          "channel_cifs": {
+            "public_tip_dumped": 0.05,
+            "pawn_jeweller_retail": 0.0667,
+            "police_raid_seizure": 0.0667,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.0167
+          }
+        },
+        "180": {
+          "survival": 0.7149,
+          "recovered_prob": 0.2851,
+          "recovered_ci_lo": 0.1879,
+          "recovered_ci_hi": 0.418,
+          "channel_cifs": {
+            "public_tip_dumped": 0.05,
+            "pawn_jeweller_retail": 0.0837,
+            "police_raid_seizure": 0.1007,
+            "online_marketplace": 0.034,
+            "specialist_auction_dealer": 0.0167
+          }
+        },
+        "365": {
+          "survival": 0.6281,
+          "recovered_prob": 0.3719,
+          "recovered_ci_lo": 0.2627,
+          "recovered_ci_hi": 0.5082,
+          "channel_cifs": {
+            "public_tip_dumped": 0.05,
+            "pawn_jeweller_retail": 0.1186,
+            "police_raid_seizure": 0.1182,
+            "online_marketplace": 0.0511,
+            "specialist_auction_dealer": 0.0341
+          }
+        },
+        "1095": {
+          "survival": 0.5425,
+          "recovered_prob": 0.4575,
+          "recovered_ci_lo": 0.3366,
+          "recovered_ci_hi": 0.5981,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0921,
+            "pawn_jeweller_retail": 0.1186,
+            "police_raid_seizure": 0.1182,
+            "online_marketplace": 0.0728,
+            "specialist_auction_dealer": 0.0559
+          }
+        }
+      },
+      "parametric": {
+        "best_aicc_model": "Log-Normal",
+        "lrt_weibull_vs_exponential": {
+          "statistic": 39.30028162634693,
+          "df": 1,
+          "p_value": 3.633888745468994e-10,
+          "weibull_shape_k": 0.43735398744454107,
+          "interpretation": "Rejects constant hazard in favor of front-loaded decreasing hazard (k < 1)"
+        },
+        "models": [
+          {
+            "name": "Log-Normal",
+            "k_params": 2,
+            "log_likelihood": -241.9332802624014,
+            "params": {
+              "mu_log_days": 7.309436658892549,
+              "sigma_log_days": 3.2051517499745983
+            },
+            "median_days": 1494.3351316229482,
+            "hazard_mode_days": 0.5,
+            "hazard_shape": "unimodal_peak_at_0.5d",
+            "aic": 487.8665605248028,
+            "aicc": 488.0770868405923,
+            "bic": 492.055249649247,
+            "delta_aicc": 0.0,
+            "delta_bic": 0.0,
+            "akaike_weight": 0.5736679126289641
+          },
+          {
+            "name": "Log-Logistic",
+            "k_params": 2,
+            "log_likelihood": -242.5570308165633,
+            "params": {
+              "alpha_scale_days": 1418.6002318323767,
+              "beta_shape": 0.5360895407548918
+            },
+            "median_days": 1418.6002318323767,
+            "hazard_mode_days": 0.0,
+            "hazard_shape": "monotone_decreasing_front_loaded",
+            "aic": 489.1140616331266,
+            "aicc": 489.3245879489161,
+            "bic": 493.3027507575708,
+            "delta_aicc": 1.2475011083237746,
+            "delta_bic": 1.2475011083237746,
+            "akaike_weight": 0.3074462039096957
+          },
+          {
+            "name": "Weibull",
+            "k_params": 2,
+            "log_likelihood": -243.50716687989942,
+            "params": {
+              "shape_k": 0.43735398744454107,
+              "scale_days": 3647.3178525707517
+            },
+            "median_days": 1577.7007404789395,
+            "hazard_shape": "monotone_decreasing_front_loaded",
+            "aic": 491.01433375979883,
+            "aicc": 491.2248600755883,
+            "bic": 495.203022884243,
+            "delta_aicc": 3.1477732349960093,
+            "delta_bic": 3.1477732349960093,
+            "akaike_weight": 0.11888588244692315
+          },
+          {
+            "name": "Exponential",
+            "k_params": 1,
+            "log_likelihood": -263.1573076930729,
+            "params": {
+              "lambda_per_day": 0.00042140750105351877,
+              "mean_days": 2373.0
+            },
+            "median_days": 1644.83825946875,
+            "hazard_shape": "constant",
+            "aic": 528.3146153861458,
+            "aicc": 528.3835809033872,
+            "bic": 530.4089599483679,
+            "delta_aicc": 40.306494062794854,
+            "delta_bic": 38.35371029912085,
+            "akaike_weight": 1.014417144858499e-09
+          }
+        ]
+      }
+    },
+    "exact_dates_only_2005_2026": {
+      "n_total": 37,
+      "n_events": 11,
+      "n_censored": 26,
+      "raw_event_fraction": 0.2973,
+      "km_median_days": null,
+      "km_median_ci_lo_days": null,
+      "km_median_ci_hi_days": null,
+      "aalen_johansen_max_identity_error": 2.220446049250313e-16,
+      "horizons_point": {
+        "7": {
+          "survival": 0.9189,
+          "recovered_prob": 0.0811,
+          "recovered_ci_lo": 0.0269,
+          "recovered_ci_hi": 0.2307,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0,
+            "pawn_jeweller_retail": 0.0541,
+            "police_raid_seizure": 0.027,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.0
+          }
+        },
+        "30": {
+          "survival": 0.8649,
+          "recovered_prob": 0.1351,
+          "recovered_ci_lo": 0.0586,
+          "recovered_ci_hi": 0.2947,
+          "channel_cifs": {
+            "public_tip_dumped": 0.027,
+            "pawn_jeweller_retail": 0.0541,
+            "police_raid_seizure": 0.0541,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.0
+          }
+        },
+        "90": {
+          "survival": 0.7297,
+          "recovered_prob": 0.2703,
+          "recovered_ci_lo": 0.1556,
+          "recovered_ci_hi": 0.4441,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0811,
+            "pawn_jeweller_retail": 0.0811,
+            "police_raid_seizure": 0.0811,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.027
+          }
+        },
+        "180": {
+          "survival": 0.7017,
+          "recovered_prob": 0.2983,
+          "recovered_ci_lo": 0.1776,
+          "recovered_ci_hi": 0.4738,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0811,
+            "pawn_jeweller_retail": 0.0811,
+            "police_raid_seizure": 0.1091,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.027
+          }
+        },
+        "365": {
+          "survival": 0.7017,
+          "recovered_prob": 0.2983,
+          "recovered_ci_lo": 0.1776,
+          "recovered_ci_hi": 0.4738,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0811,
+            "pawn_jeweller_retail": 0.0811,
+            "police_raid_seizure": 0.1091,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.027
+          }
+        },
+        "1095": {
+          "survival": 0.7017,
+          "recovered_prob": 0.2983,
+          "recovered_ci_lo": 0.1776,
+          "recovered_ci_hi": 0.4738,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0811,
+            "pawn_jeweller_retail": 0.0811,
+            "police_raid_seizure": 0.1091,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.027
+          }
+        }
+      },
+      "parametric": {
+        "best_aicc_model": "Log-Normal",
+        "lrt_weibull_vs_exponential": {
+          "statistic": 39.85479330382762,
+          "df": 1,
+          "p_value": 2.735620618921075e-10,
+          "weibull_shape_k": 0.26520009253804827,
+          "interpretation": "Rejects constant hazard in favor of front-loaded decreasing hazard (k < 1)"
+        },
+        "models": [
+          {
+            "name": "Log-Normal",
+            "k_params": 2,
+            "log_likelihood": -80.26730620698252,
+            "params": {
+              "mu_log_days": 9.787560538364414,
+              "sigma_log_days": 5.574388936097237
+            },
+            "median_days": 17810.804354820408,
+            "hazard_mode_days": 0.5,
+            "hazard_shape": "unimodal_peak_at_0.5d",
+            "aic": 164.53461241396505,
+            "aicc": 164.88755359043563,
+            "bic": 167.7564482392535,
+            "delta_aicc": 0.0,
+            "delta_bic": 0.0,
+            "akaike_weight": 0.5715620859293205
+          },
+          {
+            "name": "Log-Logistic",
+            "k_params": 2,
+            "log_likelihood": -81.03571947844094,
+            "params": {
+              "alpha_scale_days": 15284.498561917313,
+              "beta_shape": 0.3028575694613995
+            },
+            "median_days": 15284.498561917313,
+            "hazard_mode_days": 0.0,
+            "hazard_shape": "monotone_decreasing_front_loaded",
+            "aic": 166.07143895688188,
+            "aicc": 166.42438013335246,
+            "bic": 169.29327478217033,
+            "delta_aicc": 1.5368265429168275,
+            "delta_bic": 1.5368265429168275,
+            "akaike_weight": 0.26506096143269825
+          },
+          {
+            "name": "Weibull",
+            "k_params": 2,
+            "log_likelihood": -81.5196192041514,
+            "params": {
+              "shape_k": 0.26520009253804827,
+              "scale_days": 55246.557844878065
+            },
+            "median_days": 13870.744804422351,
+            "hazard_shape": "monotone_decreasing_front_loaded",
+            "aic": 167.0392384083028,
+            "aicc": 167.39217958477337,
+            "bic": 170.26107423359124,
+            "delta_aicc": 2.5046259943377436,
+            "delta_bic": 2.5046259943377436,
+            "akaike_weight": 0.16337695152893356
+          },
+          {
+            "name": "Exponential",
+            "k_params": 1,
+            "log_likelihood": -101.4470158560652,
+            "params": {
+              "lambda_per_day": 0.0002685546875,
+              "mean_days": 3723.6363636363635
+            },
+            "median_days": 2581.0280468850324,
+            "hazard_shape": "constant",
+            "aic": 204.8940317121304,
+            "aicc": 205.00831742641614,
+            "bic": 206.50494962477464,
+            "delta_aicc": 40.12076383598051,
+            "delta_bic": 38.74850138552114,
+            "akaike_weight": 1.1090477387495956e-09
+          }
+        ]
+      }
+    },
+    "cluster_deduplicated_2005_2026": {
+      "n_total": 60,
+      "n_events": 30,
+      "n_censored": 30,
+      "raw_event_fraction": 0.5,
+      "km_median_days": 1827.0,
+      "km_median_ci_lo_days": 365.0,
+      "km_median_ci_hi_days": null,
+      "aalen_johansen_max_identity_error": 6.106226635438361e-16,
+      "horizons_point": {
+        "7": {
+          "survival": 0.95,
+          "recovered_prob": 0.05,
+          "recovered_ci_lo": 0.0164,
+          "recovered_ci_hi": 0.1471,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0,
+            "pawn_jeweller_retail": 0.0333,
+            "police_raid_seizure": 0.0167,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.0
+          }
+        },
+        "30": {
+          "survival": 0.9167,
+          "recovered_prob": 0.0833,
+          "recovered_ci_lo": 0.0356,
+          "recovered_ci_hi": 0.1887,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0167,
+            "pawn_jeweller_retail": 0.0333,
+            "police_raid_seizure": 0.0333,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.0
+          }
+        },
+        "90": {
+          "survival": 0.8,
+          "recovered_prob": 0.2,
+          "recovered_ci_lo": 0.1189,
+          "recovered_ci_hi": 0.3252,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0667,
+            "pawn_jeweller_retail": 0.0667,
+            "police_raid_seizure": 0.05,
+            "online_marketplace": 0.0,
+            "specialist_auction_dealer": 0.0167
+          }
+        },
+        "180": {
+          "survival": 0.7319,
+          "recovered_prob": 0.2681,
+          "recovered_ci_lo": 0.1737,
+          "recovered_ci_hi": 0.3999,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0667,
+            "pawn_jeweller_retail": 0.0837,
+            "police_raid_seizure": 0.067,
+            "online_marketplace": 0.034,
+            "specialist_auction_dealer": 0.0167
+          }
+        },
+        "365": {
+          "survival": 0.6277,
+          "recovered_prob": 0.3723,
+          "recovered_ci_lo": 0.263,
+          "recovered_ci_hi": 0.5087,
+          "channel_cifs": {
+            "public_tip_dumped": 0.0667,
+            "pawn_jeweller_retail": 0.1186,
+            "police_raid_seizure": 0.0845,
+            "online_marketplace": 0.0511,
+            "specialist_auction_dealer": 0.0515
+          }
+        },
+        "1095": {
+          "survival": 0.5422,
+          "recovered_prob": 0.4578,
+          "recovered_ci_lo": 0.3368,
+          "recovered_ci_hi": 0.5985,
+          "channel_cifs": {
+            "public_tip_dumped": 0.1087,
+            "pawn_jeweller_retail": 0.1186,
+            "police_raid_seizure": 0.0845,
+            "online_marketplace": 0.0728,
+            "specialist_auction_dealer": 0.0733
+          }
+        }
+      },
+      "parametric": {
+        "best_aicc_model": "Log-Normal",
+        "lrt_weibull_vs_exponential": {
+          "statistic": 38.066222194665954,
+          "df": 1,
+          "p_value": 6.838377641926741e-10,
+          "weibull_shape_k": 0.4420698971499207,
+          "interpretation": "Rejects constant hazard in favor of front-loaded decreasing hazard (k < 1)"
+        },
+        "models": [
+          {
+            "name": "Log-Normal",
+            "k_params": 2,
+            "log_likelihood": -242.77950427886367,
+            "params": {
+              "mu_log_days": 7.323596583516351,
+              "sigma_log_days": 3.190256510926357
+            },
+            "median_days": 1515.6453237437454,
+            "hazard_mode_days": 0.5,
+            "hazard_shape": "unimodal_peak_at_0.5d",
+            "aic": 489.55900855772734,
+            "aicc": 489.7695348735168,
+            "bic": 493.7476976821715,
+            "delta_aicc": 0.0,
+            "delta_bic": 0.0,
+            "akaike_weight": 0.5533792217422284
+          },
+          {
+            "name": "Log-Logistic",
+            "k_params": 2,
+            "log_likelihood": -243.33918835548334,
+            "params": {
+              "alpha_scale_days": 1440.8157760715253,
+              "beta_shape": 0.5408433589208732
+            },
+            "median_days": 1440.8157760715253,
+            "hazard_mode_days": 0.0,
+            "hazard_shape": "monotone_decreasing_front_loaded",
+            "aic": 490.6783767109667,
+            "aicc": 490.88890302675617,
+            "bic": 494.86706583541087,
+            "delta_aicc": 1.1193681532393498,
+            "delta_bic": 1.1193681532393498,
+            "akaike_weight": 0.3161951048534587
+          },
+          {
+            "name": "Weibull",
+            "k_params": 2,
+            "log_likelihood": -244.2247443027329,
+            "params": {
+              "shape_k": 0.4420698971499207,
+              "scale_days": 3641.3086209548496
+            },
+            "median_days": 1589.245675541398,
+            "hazard_shape": "monotone_decreasing_front_loaded",
+            "aic": 492.4494886054658,
+            "aicc": 492.66001492125525,
+            "bic": 496.63817772990996,
+            "delta_aicc": 2.8904800477384356,
+            "delta_bic": 2.8904800477384356,
+            "akaike_weight": 0.13042567134167968
+          },
+          {
+            "name": "Exponential",
+            "k_params": 1,
+            "log_likelihood": -263.25785540006586,
+            "params": {
+              "lambda_per_day": 0.0004199974800151199,
+              "mean_days": 2380.9666666666667
+            },
+            "median_days": 1650.3603320072111,
+            "hazard_shape": "constant",
+            "aic": 528.5157108001317,
+            "aicc": 528.5846763173731,
+            "bic": 530.6100553623538,
+            "delta_aicc": 38.815141443856305,
+            "delta_bic": 36.8623576801823,
+            "akaike_weight": 2.0626330704252033e-09
+          }
+        ]
+      }
+    }
+  }
+}

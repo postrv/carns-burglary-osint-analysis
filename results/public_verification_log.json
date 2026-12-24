@@ -1,10 +1,10 @@
 {
-  "schema_version": "1.0.0-public-release-gate",
-  "generated_utc": "2026-12-24T18:07:15Z",
+  "schema_version": "2.0.0-public-release-gate-phase4",
+  "generated_utc": "2026-12-24T21:37:41Z",
   "overall_status": "PASS",
   "summary": {
-    "total_checks": 7,
-    "passed": 7,
+    "total_checks": 10,
+    "passed": 10,
     "failed": 0
   },
   "checks": [
@@ -12,9 +12,9 @@
       "check_id": "GATE_OPSEC_ZERO_LEAKS",
       "tier": "opsec_privacy",
       "status": "PASS",
-      "summary": "Scanned 48 repository files: 0 OPSEC/PII/listing/local-path files flagged, 0 non-corporate emails, 0 residential streets.",
+      "summary": "Scanned 63 repository files: 0 OPSEC/PII/CV/listing/local-path files flagged, 0 non-corporate emails, 0 residential streets.",
       "details": {
-        "files_scanned": 48,
+        "files_scanned": 63,
         "leaks": {},
         "non_corporate_emails": {},
         "residential_streets": {}
@@ -24,76 +24,127 @@
       "check_id": "GATE_ALL_JSON_VALID",
       "tier": "asset_integrity",
       "status": "PASS",
-      "summary": "Validated syntax of all 23 JSON files in public_release (0 parse errors).",
+      "summary": "Validated syntax of all 30 JSON files in public_release (0 parse errors).",
       "details": {
-        "json_count": 23,
+        "json_count": 30,
         "errors": {}
       }
     },
     {
-      "check_id": "GATE_FIGURES_8_PNG_300DPI",
+      "check_id": "GATE_FIGURES_16_PNG_300DPI",
       "tier": "asset_integrity",
       "status": "PASS",
-      "summary": "Validated all 8/8 standalone-regenerated 300-DPI PNG figures in figures/.",
+      "summary": "Validated all 16/16 standalone-regenerated 300-DPI PNG figures in figures/ (0 unexpected).",
       "details": {
-        "fig_bayesian_ach_search_allocation.png": {
-          "width_px": 4757,
-          "height_px": 3277,
-          "size_bytes": 859486,
-          "ok": true
+        "figures": {
+          "fig_bayesian_ach_search_allocation.png": {
+            "width_px": 4757,
+            "height_px": 3277,
+            "size_bytes": 859486,
+            "ok": true
+          },
+          "fig_circadian_twilight.png": {
+            "width_px": 4950,
+            "height_px": 1920,
+            "size_bytes": 899347,
+            "ok": true
+          },
+          "fig_cla_roc_validation.png": {
+            "width_px": 4631,
+            "height_px": 3218,
+            "size_bytes": 965241,
+            "ok": true
+          },
+          "fig_dor15_profile_sensitivity.png": {
+            "width_px": 5057,
+            "height_px": 3158,
+            "size_bytes": 929854,
+            "ok": true
+          },
+          "fig_knox_spacetime_heatmap.png": {
+            "width_px": 4860,
+            "height_px": 3240,
+            "size_bytes": 1463725,
+            "ok": true
+          },
+          "fig_seasonality_hawkes.png": {
+            "width_px": 4860,
+            "height_px": 3180,
+            "size_bytes": 1153130,
+            "ok": true
+          },
+          "fig_spatial_corridors.png": {
+            "width_px": 4950,
+            "height_px": 2460,
+            "size_bytes": 1249859,
+            "ok": true
+          },
+          "fig_trait_network_archetypes.png": {
+            "width_px": 4241,
+            "height_px": 2834,
+            "size_bytes": 876177,
+            "ok": true
+          },
+          "fig_matched_case_control_hier.png": {
+            "width_px": 4950,
+            "height_px": 2940,
+            "size_bytes": 796571,
+            "ok": true
+          },
+          "fig_aoristic_temporal_signature.png": {
+            "width_px": 4950,
+            "height_px": 2040,
+            "size_bytes": 705591,
+            "ok": true
+          },
+          "fig_network_communities.png": {
+            "width_px": 4950,
+            "height_px": 2040,
+            "size_bytes": 458350,
+            "ok": true
+          },
+          "fig_specification_curve_linkage.png": {
+            "width_px": 4678,
+            "height_px": 3281,
+            "size_bytes": 913672,
+            "ok": true
+          },
+          "fig_prospective_validation_pu.png": {
+            "width_px": 4296,
+            "height_px": 3149,
+            "size_bytes": 809161,
+            "ok": true
+          },
+          "fig_prior_robust_voi_evsi.png": {
+            "width_px": 4803,
+            "height_px": 3208,
+            "size_bytes": 821494,
+            "ok": true
+          },
+          "fig_recovery_survival_km_cif.png": {
+            "width_px": 4140,
+            "height_px": 2940,
+            "size_bytes": 689326,
+            "ok": true
+          },
+          "fig_recovery_hazard_distance.png": {
+            "width_px": 4140,
+            "height_px": 2940,
+            "size_bytes": 1041255,
+            "ok": true
+          }
         },
-        "fig_circadian_twilight.png": {
-          "width_px": 4950,
-          "height_px": 1920,
-          "size_bytes": 899347,
-          "ok": true
-        },
-        "fig_cla_roc_validation.png": {
-          "width_px": 4631,
-          "height_px": 3218,
-          "size_bytes": 965241,
-          "ok": true
-        },
-        "fig_dor15_profile_sensitivity.png": {
-          "width_px": 5057,
-          "height_px": 3158,
-          "size_bytes": 929854,
-          "ok": true
-        },
-        "fig_knox_spacetime_heatmap.png": {
-          "width_px": 4860,
-          "height_px": 3240,
-          "size_bytes": 1463725,
-          "ok": true
-        },
-        "fig_seasonality_hawkes.png": {
-          "width_px": 4860,
-          "height_px": 3180,
-          "size_bytes": 1153130,
-          "ok": true
-        },
-        "fig_spatial_corridors.png": {
-          "width_px": 4950,
-          "height_px": 2460,
-          "size_bytes": 1249859,
-          "ok": true
-        },
-        "fig_trait_network_archetypes.png": {
-          "width_px": 4241,
-          "height_px": 2834,
-          "size_bytes": 876177,
-          "ok": true
-        }
+        "unexpected": []
       }
     },
     {
       "check_id": "GATE_MARKDOWN_RELATIVE_LINKS",
       "tier": "asset_integrity",
       "status": "PASS",
-      "summary": "Verified 100 local relative links/images across 10 Markdown files: 0 broken links.",
+      "summary": "Verified 190 local relative links/images across 15 Markdown files: 0 files with broken links.",
       "details": {
-        "md_files_checked": 10,
-        "local_links_checked": 100,
+        "md_files_checked": 15,
+        "local_links_checked": 190,
         "broken_links": {}
       }
     },
@@ -117,7 +168,7 @@
       "check_id": "TIER3_TIME_AUCS_AND_ZERO_LEAKAGE_CV",
       "tier": "statistical_replication",
       "status": "PASS",
-      "summary": "Replicated all 6 Time-Only AUCs (Bench={'all': 0.9727, 'le_180d': 0.8447, 'le_90d': 0.69898}, Ext={'all': 0.97403, 'le_180d': 0.86015, 'le_90d': 0.7319}) and confirmed 0.0% zero-leakage CV parity in results/case_linkage_results.json.",
+      "summary": "Replicated all 6 Time-Only AUCs (Bench={'all': 0.9727, 'le_180d': 0.8447, 'le_90d': 0.69898}, Ext={'all': 0.97403, 'le_180d': 0.86015, 'le_90d': 0.7319}) and confirmed 0.0% zero-leakage CV parity.",
       "details": {
         "benchmark_time_aucs": {
           "all": 0.9727,
@@ -135,7 +186,7 @@
       "check_id": "TIER3_POLICE_UK_AND_NB2_REFITS",
       "tier": "statistical_replication",
       "status": "PASS",
-      "summary": "Replicated Police.uk totals (6,753 Dorset / 1,402 Poole / Stalbridge 3 vs 6), Jun-Oct Poole ([249, 151, 209]), and 5 analytic NB2 refits (shared p=0.04028, area-specific p=0.11651, LODO p=[0.06536, 0.12731, 0.06516]).",
+      "summary": "Replicated Police.uk totals (6,753 Dorset / 1,402 Poole / Stalbridge 3 vs 6), Jun-Oct Poole ([249, 151, 209]), and 5 analytic NB2 refits.",
       "details": {
         "totals": [
           6753,
@@ -170,6 +221,72 @@
             "p": 0.06516
           }
         }
+      }
+    },
+    {
+      "check_id": "TIER3_PHASE4_CONTROLS_AND_HIERARCHICAL",
+      "tier": "statistical_replication",
+      "status": "PASS",
+      "summary": "Verified n=80 property-blind controls (0 URL overlap), ONS C2 shares (53.7%/26.5%/4.7%), recent-2026 Dorset causal 5/10 >= DOR-15, and 8 hierarchical MCMC models (max Rhat=1.0056, min ESS=1243).",
+      "details": {
+        "n_controls": 80,
+        "url_overlap": 0,
+        "ons_shares": [
+          0.5366,
+          0.2647,
+          0.0466
+        ],
+        "mcmc_models": 8,
+        "max_rhat": 1.0056,
+        "min_ess": 1243.4
+      }
+    },
+    {
+      "check_id": "TIER3_PHASE4_SPECCURVE_PROSPECTIVE_VOI",
+      "tier": "statistical_replication",
+      "status": "PASS",
+      "summary": "Verified 19 external series (72 inc, 118 pairs, 0 overlap, 2/19 prospective), 120-spec counts (WM 111/120, ST 62/120), RP MRR=0.9269, CRP max Rhat=1.0007, VoI decoupling A=['U6', 'U3', 'U2'] vs B=['U5', 'U4', 'U6'].",
+      "details": {
+        "series": 19,
+        "incidents": 72,
+        "pairs": 118,
+        "wm_top5": 111,
+        "st_top5": 62,
+        "rp_mrr": 0.9269,
+        "top3_a": [
+          "U6",
+          "U3",
+          "U2"
+        ],
+        "top3_b": [
+          "U5",
+          "U4",
+          "U6"
+        ]
+      }
+    },
+    {
+      "check_id": "TIER3_PHASE4_RECOVERY_SURVIVAL",
+      "tier": "statistical_replication",
+      "status": "PASS",
+      "summary": "Independently replicated n=62 primary (+5 cold) survival: 1yr KM=0.3928, AJ err=2.22e-16, Fisher OR=36.67 (p=0.00098), UK dist MW U=29.5 (p=0.0231).",
+      "details": {
+        "km_1yr": 0.392801,
+        "aj_err": 2.220446049250313e-16,
+        "fisher_table": [
+          [
+            11,
+            3
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        "fisher_or": 36.6667,
+        "fisher_p": 0.000983,
+        "mw_u": 29.5,
+        "mw_p": 0.02314
       }
     }
   ]

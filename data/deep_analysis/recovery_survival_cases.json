@@ -1,0 +1,2575 @@
+{
+  "metadata": {
+    "schema_version": "1.0",
+    "generated_utc": "2026-12-24",
+    "censoring_date": "2026-12-24",
+    "purpose": "Empirical right-censored competing-risks survival dataset of documented UK & Commonwealth stolen military medal and luxury/military watch thefts for Method 5 survival modeling.",
+    "reference_case_exclusion": "DOR-15 (Poole, 22-23 Dec 2026, ref DOR-20261223-0165) is STRICTLY EXCLUDED from this dataset to prevent target leakage.",
+    "excluded_non_thefts_and_ambiguous": [
+      "Whetstone (Jun 2014) 92yo D-Day veteran medals: excluded because Metropolitan Police confirmed 5 days later that medals were found safe inside the home (non-theft).",
+      "Alfred Barlow (2017 M6 Toll) & Sgt Eggleston (1939 Brighton beach): excluded as accidental losses rather than thefts.",
+      "York Acomb police raid (Nov 2011) & Hereford John McAleese SAS badges (recovered May 2010): excluded from time-to-event modeling because original theft date is undocumented.",
+      "DEV-H08 (Plymouth Nov 2025) & HAM-01 (Southampton/Exeter 2026): excluded because public court releases report partial/unspecified property recovery without confirming status of the specific medals/watches."
+    ],
+    "privacy_and_opsec_guardrail": "Strictly lawful public OSINT. Town-level WGS84 centroids only; zero residential street addresses, zero postcodes, zero unconvicted suspect names, zero seller handles, zero redirect URLs.",
+    "reporting_bias_warning": "Public press and police appeals strongly over-represent recovered high-publicity cases relative to silently unresolved residential thefts. Absolute recovery probabilities must NEVER be read as unbiased population rates; see sensitivity multiplier analysis (rho = 1x to 10x) in recovery_survival.py.",
+    "counts": {
+      "total_cases": 67,
+      "primary_2005_2026": 62,
+      "primary_events_observed": 32,
+      "primary_right_censored": 30,
+      "pre_2005_cold_case_exemplars": 5,
+      "domestic_uk_distance_pairs_primary": 27
+    }
+  },
+  "cases": [
+    {
+      "case_id": "SURV-01",
+      "title": "Warminster Battlesbury Barracks Iraq, Afghanistan and NI Service Medals",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2009-06-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2011-11-16",
+      "event_date_precision": "exact_court_report",
+      "elapsed_days": 884,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "online_marketplace",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Warminster",
+        "region": "Wiltshire",
+        "lat": 51.2046,
+        "lon": -2.1802
+      },
+      "recovery_location": {
+        "town": "Darlington",
+        "region": "County Durham",
+        "lat": 54.5236,
+        "lon": -1.5594
+      },
+      "recovery_distance_km": 371.4,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Sold via eBay to buyers in Darlington (UK) and New Zealand; UK buyer distance computed.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.theguardian.com/uk/2011/nov/16/soldier-gordon-hill-jailed-stealing-medals"
+      ],
+      "publication_dates": [
+        "2011-11-16"
+      ],
+      "verification_notes": "Serving soldier stole named Iraq, Afghanistan and Northern Ireland campaign medals from Battlesbury Barracks in June 2009 and sold them on eBay to collectors in Darlington and New Zealand; traced via online sales and convicted Nov 2011."
+    },
+    {
+      "case_id": "SURV-02",
+      "title": "Three Rivers WWII D-Day Distinguished Service Medal and Atlantic Star",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2009-07-01",
+      "theft_date_precision": "year_midpoint",
+      "event_date": "2014-11-14",
+      "event_date_precision": "exact",
+      "elapsed_days": 1962,
+      "event_observed": 1,
+      "outcome_subtype": "resurfaced_online_policed",
+      "recovery_channel": "online_marketplace",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Rickmansworth",
+        "region": "Hertfordshire",
+        "lat": 51.6382,
+        "lon": -0.4694
+      },
+      "recovery_location": {
+        "town": "Pinner",
+        "region": "Greater London",
+        "lat": 51.5931,
+        "lon": -0.3806
+      },
+      "recovery_distance_km": 7.92,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Three Rivers (Rickmansworth) to Pinner where eBay-tracked listing was traced.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.express.co.uk/news/uk/535544/Policeman-finds-stolen-war-medals-eBay"
+      ],
+      "publication_dates": [
+        "2014-11-14"
+      ],
+      "verification_notes": "WWII Royal Navy widow's named D-Day DSM and Atlantic Star stolen in 2009 Hertfordshire burglary; Hertfordshire police officer spotted stolen medals via persistent eBay monitoring in Nov 2014."
+    },
+    {
+      "case_id": "SURV-03",
+      "title": "Bath Family War Medals Tracked via Online Auction Records and eBay to Surrey",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2015-11-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2020-10-18",
+      "event_date_precision": "exact",
+      "elapsed_days": 1799,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "online_marketplace",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Bath",
+        "region": "Somerset",
+        "lat": 51.3758,
+        "lon": -2.3599
+      },
+      "recovery_location": {
+        "town": "Guildford",
+        "region": "Surrey",
+        "lat": 51.2362,
+        "lon": -0.5704
+      },
+      "recovery_distance_km": 125.36,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Bath to Surrey county centroid (Guildford) as press reported 'an address in Surrey'.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.itv.com/news/westcountry/2020-10-21/war-medals-missing-for-almost-five-years-recovered-by-police-in-bath"
+      ],
+      "publication_dates": [
+        "2020-10-21"
+      ],
+      "verification_notes": "Military service medals stolen in a November 2015 Bath residential burglary; family tracked them through online auction records and eBay to a Surrey address, where Avon and Somerset Police recovered them on 17-18 Oct 2020."
+    },
+    {
+      "case_id": "SURV-04",
+      "title": "Buckingham Palace Order of the Bath and Royal Victorian Order Medals Sold on eBay",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2020-03-25",
+      "theft_date_precision": "window_midpoint",
+      "event_date": "2020-08-15",
+      "event_date_precision": "month_midpoint",
+      "elapsed_days": 143,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "online_marketplace",
+      "item_category": "medals_only",
+      "named_or_engraved": false,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Westminster",
+        "region": "London",
+        "lat": 51.5014,
+        "lon": -0.1419
+      },
+      "recovery_location": {
+        "town": "Westminster",
+        "region": "London",
+        "lat": 51.5014,
+        "lon": -0.1419
+      },
+      "recovery_distance_km": 0.0,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Insider theft Nov 2019 - Aug 2020 (midpoint Mar 25, 2020); listed on eBay and remaining items seized in Royal Mews quarters Aug 2020.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.yorkpress.co.uk/news/18909239.queens-servant-north-yorkshire-admits-stealing-buckingham-palace/"
+      ],
+      "publication_dates": [
+        "2020-11-30"
+      ],
+      "verification_notes": "Companion of the Order of the Bath (CB) and Commander of the Royal Victorian Order (CVO) medals stolen by insider between 11 Nov 2019 and 7 Aug 2020; 37 items listed/sold heavily undervalued on eBay; guilty plea 30 Nov 2020, sentenced Jan 2021."
+    },
+    {
+      "case_id": "SURV-05",
+      "title": "Hartlepool £24,000 Solicitor-Held Military Service Medals Listed on eBay",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2021-02-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2021-08-15",
+      "event_date_precision": "month_midpoint",
+      "elapsed_days": 181,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "online_marketplace",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Hartlepool",
+        "region": "County Durham",
+        "lat": 54.6863,
+        "lon": -1.2129
+      },
+      "recovery_location": {
+        "town": "Hartlepool",
+        "region": "County Durham",
+        "lat": 54.6863,
+        "lon": -1.2129
+      },
+      "recovery_distance_km": 0.0,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Local eBay listing linked back to Hartlepool legal employee.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.thenorthernecho.co.uk/news/20052463.ex-legal-worker-barred-profession-stealing-24-000-service-medals/"
+      ],
+      "publication_dates": [
+        "2022-04-08"
+      ],
+      "verification_notes": "Client-held service medals worth £24,000 stolen from Hartlepool law firm in Feb 2021 and fenced via eBay; uncovered by Aug 2021 leading to SRA barring and criminal proceedings."
+    },
+    {
+      "case_id": "SURV-06",
+      "title": "Wakefield Omega Seamaster Aqua Terra Traced via Facebook Marketplace and eBay to Portsmouth/London",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2023-11-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2024-03-15",
+      "event_date_precision": "month_midpoint",
+      "elapsed_days": 121,
+      "event_observed": 1,
+      "outcome_subtype": "resurfaced_online_unrecovered",
+      "recovery_channel": "online_marketplace",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Wakefield",
+        "region": "West Yorkshire",
+        "lat": 53.6833,
+        "lon": -1.4977
+      },
+      "recovery_location": {
+        "town": "Portsmouth",
+        "region": "Hampshire",
+        "lat": 50.8198,
+        "lon": -1.088
+      },
+      "recovery_distance_km": 319.62,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Stolen in Wakefield area (Nov 2023); surfaced online via Portsmouth jeweller (320 km south) sourced from Hatton Garden.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.examinerlive.co.uk/news/west-yorkshire-news/gun-shop-owner-turns-sleuth-29014932"
+      ],
+      "publication_dates": [
+        "2024-04-21"
+      ],
+      "verification_notes": "Omega Seamaster Aqua Terra (£5,350) stolen via fraudulent bank-transfer scam in Nov 2023; victim located it in early 2024 listed on Facebook Marketplace/eBay through a Portsmouth jeweller supplied by a Hatton Garden dealer. Coded event_observed=1 as documented online marketplace resurfacing (physical police recovery did not occur)."
+    },
+    {
+      "case_id": "SURV-07",
+      "title": "Plymouth Bickleigh Barracks 50+ Royal Marines Iraq, Afghanistan and NI Medals",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2006-06-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2008-10-24",
+      "event_date_precision": "exact_court_report",
+      "elapsed_days": 862,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "specialist_auction_dealer",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Plymouth",
+        "region": "Devon",
+        "lat": 50.3755,
+        "lon": -4.1427
+      },
+      "recovery_location": {
+        "town": "Sydney",
+        "region": "Australia",
+        "lat": -33.8688,
+        "lon": 151.2093
+      },
+      "recovery_distance_km": 17299.72,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Cross-continental militaria dealer export from Plymouth (42 Commando RM) traced to dealers/collectors in Australia; excluded from UK-domestic distance summary.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.theguardian.com/uk/2008/oct/24/military-ukcrime"
+      ],
+      "publication_dates": [
+        "2008-10-24"
+      ],
+      "verification_notes": "Over 50 named Royal Marines operational medals (Iraq, Afghanistan, NI) stolen from Bickleigh Barracks stores near Plymouth in Jun 2006; traced through specialist militaria dealers and collectors as far as Australia by Oct 2008."
+    },
+    {
+      "case_id": "SURV-08",
+      "title": "Mayfair Swiss Time Machine 81-Watch Heist Flagged at Hatton Garden Dealer via Watch Register",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2016-01-06",
+      "theft_date_precision": "exact",
+      "event_date": "2016-03-21",
+      "event_date_precision": "exact",
+      "elapsed_days": 75,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "specialist_auction_dealer",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Mayfair",
+        "region": "London",
+        "lat": 51.5095,
+        "lon": -0.1476
+      },
+      "recovery_location": {
+        "town": "Hatton Garden",
+        "region": "London",
+        "lat": 51.5203,
+        "lon": -0.1086
+      },
+      "recovery_distance_km": 2.95,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Mayfair to Hatton Garden specialist pre-owned watch dealer where Watch Register check flagged Rolex GMT-Master.",
+      "cluster_id": "MET_HANDLER_2016",
+      "source_urls": [
+        "https://www.artloss.com/hatton-garden-watch-dealer-jailed-for-selling-over-100-stolen-watches-after-the-alrs-watch-register-identifies-stolen-rolex/",
+        "https://usa.watchpro.com/west-london-dealer-jailed-stolen-watch-sales-worth-1-million/"
+      ],
+      "publication_dates": [
+        "2018-01-19",
+        "2018-01-22"
+      ],
+      "verification_notes": "81 luxury watches (£1.1m) stolen in Mayfair smash-and-grab on 6 Jan 2016; Rolex GMT-Master flagged on 21 Mar 2016 (75 days) when presented to a Hatton Garden watch dealer checking The Watch Register, triggering Met Flying Squad arrests."
+    },
+    {
+      "case_id": "SURV-09",
+      "title": "Athens Luxury Watch Burglary (35 Rolex/Luxury Watches) Flagged at London Watch Trader",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "Europe_to_UK",
+      "theft_date": "2018-06-15",
+      "theft_date_precision": "year_midpoint",
+      "event_date": "2019-06-15",
+      "event_date_precision": "year_midpoint",
+      "elapsed_days": 365,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "specialist_auction_dealer",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Athens",
+        "region": "Greece",
+        "lat": 37.9838,
+        "lon": 23.7275
+      },
+      "recovery_location": {
+        "town": "Central London",
+        "region": "London",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "recovery_distance_km": 2391.63,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Cross-border Europe-to-UK luxury watch transfer (~2,392 km) flagged in London watch trade; excluded from UK-domestic distance summary.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.watchpro.com/cloud/2024/03/14/The-Watch-Register-10-year-report.pdf"
+      ],
+      "publication_dates": [
+        "2024-03-14"
+      ],
+      "verification_notes": "Documented in The Watch Register 10-Year Report (Mar 2024): 35 luxury watches stolen in Athens in 2018; flagged approximately 1 year later (2019) at a London watch trader via serial-number database check."
+    },
+    {
+      "case_id": "SURV-10",
+      "title": "Sir Edward Elgar Order of Merit and GCVO Medals Recovered from Wiltshire Antiques Dealer",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2019-06-27",
+      "theft_date_precision": "exact",
+      "event_date": "2020-02-15",
+      "event_date_precision": "month_midpoint",
+      "elapsed_days": 233,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "specialist_auction_dealer",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Lower Broadheath",
+        "region": "Worcestershire",
+        "lat": 52.2089,
+        "lon": -2.2886
+      },
+      "recovery_location": {
+        "town": "Cricklade",
+        "region": "Wiltshire",
+        "lat": 51.6407,
+        "lon": -1.8559
+      },
+      "recovery_distance_km": 69.8,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Elgar Birthplace Museum (Lower Broadheath) to High Street antiques dealer in Cricklade, Wiltshire.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.worcesternews.co.uk/news/19564424.antiques-dealer-jailed-stolen-elgars-birthplace-medals/"
+      ],
+      "publication_dates": [
+        "2021-09-09"
+      ],
+      "verification_notes": "Sir Edward Elgar's £50,000 Order of Merit and GCVO medals stolen on 27 Jun 2019; recovered by police around Feb 2020 from a Wiltshire antiques dealer who pleaded guilty to dishonest handling in Sep 2021."
+    },
+    {
+      "case_id": "SURV-11",
+      "title": "Brentford British Empire Medal (BEM) Recovered in Bournemouth Pawn Shop",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2013-08-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2014-01-24",
+      "event_date_precision": "exact",
+      "elapsed_days": 162,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "pawn_jeweller_retail",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Brentford",
+        "region": "London",
+        "lat": 51.4839,
+        "lon": -0.3086
+      },
+      "recovery_location": {
+        "town": "Bournemouth",
+        "region": "Dorset",
+        "lat": 50.7192,
+        "lon": -1.8808
+      },
+      "recovery_distance_km": 138.85,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "West London (Brentford) to Bournemouth pawn shop (~139 km SW along M3/A31 corridor).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.mylondon.news/news/local-news/local-estate-agents-stolen-medal-6566105"
+      ],
+      "publication_dates": [
+        "2014-01-24"
+      ],
+      "verification_notes": "Named British Empire Medal (BEM) stolen in Brentford residential burglary in Aug 2013; resurfaced and recovered at a Bournemouth pawn shop on 24 Jan 2014."
+    },
+    {
+      "case_id": "SURV-12",
+      "title": "Basildon Northern Ireland and Army LSGC Medals Intercepted at Cash Converters Within 24 Hours",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2015-07-29",
+      "theft_date_precision": "exact",
+      "event_date": "2015-07-30",
+      "event_date_precision": "exact",
+      "elapsed_days": 1,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "pawn_jeweller_retail",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Basildon",
+        "region": "Essex",
+        "lat": 51.5761,
+        "lon": 0.4887
+      },
+      "recovery_location": {
+        "town": "Basildon",
+        "region": "Essex",
+        "lat": 51.5761,
+        "lon": 0.4887
+      },
+      "recovery_distance_km": 0.0,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Same-town Cash Converters disposal (Vange to Basildon town centre, ~2-3 km; recorded as 0 km town-centroid).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.echo-news.co.uk/news/local_news/13873005.heartless-burglar-who-stole-war-medals-is-jailed-after-he-was-arrested-outside-cash-converters/"
+      ],
+      "publication_dates": [
+        "2015-10-19"
+      ],
+      "verification_notes": "Veteran's named Northern Ireland and Army Long Service & Good Conduct medals stolen on 29 Jul 2015; burglar arrested outside local Basildon Cash Converters attempting to fence them the very next day (30 Jul 2015, 1 day)."
+    },
+    {
+      "case_id": "SURV-13",
+      "title": "Croxley Green Breitling and TAG Heuer Watches Pawned in Uxbridge",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2019-06-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2019-08-15",
+      "event_date_precision": "month_midpoint",
+      "elapsed_days": 61,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "pawn_jeweller_retail",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Croxley Green",
+        "region": "Hertfordshire",
+        "lat": 51.6486,
+        "lon": -0.4437
+      },
+      "recovery_location": {
+        "town": "Uxbridge",
+        "region": "London",
+        "lat": 51.5465,
+        "lon": -0.4781
+      },
+      "recovery_distance_km": 11.6,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Croxley Green to Uxbridge pawnbroker (~11.6 km).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.mynewsmag.co.uk/no-time-croxley-and-ricky-watch-thief-avoids-jail/"
+      ],
+      "publication_dates": [
+        "2019-09-25"
+      ],
+      "verification_notes": "£5,000 Breitling and £2,500 TAG Heuer (plus £30k Patek Philippe nearby) stolen from residential homes by insider cleaner in mid-2019 and pawned at an Uxbridge pawnbroker; admitted and redeemed/returned ahead of Sep 2019 court sentencing."
+    },
+    {
+      "case_id": "SURV-14",
+      "title": "Castle Donington £6,000 Rolex Recovered at Loughborough Cash Converters in 4 Days",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2020-03-06",
+      "theft_date_precision": "exact",
+      "event_date": "2020-03-10",
+      "event_date_precision": "exact",
+      "elapsed_days": 4,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "pawn_jeweller_retail",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Castle Donington",
+        "region": "Leicestershire",
+        "lat": 52.8424,
+        "lon": -1.3396
+      },
+      "recovery_location": {
+        "town": "Loughborough",
+        "region": "Leicestershire",
+        "lat": 52.7721,
+        "lon": -1.2062
+      },
+      "recovery_distance_km": 11.9,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "East Midlands Airport (Castle Donington) to Cash Converters in Loughborough (~11.9 km).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.derbytelegraph.co.uk/news/local-news/east-midlands-airport-security-guard-4552885"
+      ],
+      "publication_dates": [
+        "2020-09-28"
+      ],
+      "verification_notes": "£6,000 Rolex watch stolen at East Midlands Airport on 6 Mar 2020; traced and recovered 4 days later (10 Mar 2020) at Cash Converters in Loughborough."
+    },
+    {
+      "case_id": "SURV-15",
+      "title": "London Armed Robbery £10,000 Rolex GMT-Master II Flagged at UK Pawnbroker",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2022-06-15",
+      "theft_date_precision": "year_midpoint",
+      "event_date": "2023-06-15",
+      "event_date_precision": "year_midpoint",
+      "elapsed_days": 365,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "pawn_jeweller_retail",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Central London",
+        "region": "London",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "recovery_location": {
+        "town": "Central London",
+        "region": "London",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Stolen in London armed robbery (2022) and flagged at UK pawnbroker ~1 year later (2023); UK-wide pawnbroker town unspecified so distance excluded from town-pair analysis.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.watchpro.com/cloud/2024/03/14/The-Watch-Register-10-year-report.pdf"
+      ],
+      "publication_dates": [
+        "2024-03-14"
+      ],
+      "verification_notes": "Documented in The Watch Register 10-Year Report (Mar 2024): Danish owner's £10,000 Rolex GMT-Master II stolen in London armed robbery in 2022; matched and recovered roughly 1 year later via Watch Register check at a UK pawnbroker."
+    },
+    {
+      "case_id": "SURV-16",
+      "title": "Central London Hotel £30,000 Rolex GMT-Master II (Rico Henry) Flagged at Pawnbroker in 36 Days",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2023-03-19",
+      "theft_date_precision": "exact",
+      "event_date": "2023-04-24",
+      "event_date_precision": "exact",
+      "elapsed_days": 36,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "pawn_jeweller_retail",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Central London",
+        "region": "London",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "recovery_location": {
+        "town": "Central London",
+        "region": "London",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "recovery_distance_km": 0.0,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Central London hotel to London pawnbroker (same metro area).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.watchpro.com/rolex-returned-a-month-after-it-was-stolen/",
+        "https://timeandtidewatches.com/had-a-watch-stolen-use-this-premier-league-footballers-tactic-to-get-it-back/"
+      ],
+      "publication_dates": [
+        "2023-05-12",
+        "2023-05-15"
+      ],
+      "verification_notes": "Premier League footballer's £30,000 rose-gold Rolex GMT-Master II (ref. 126715CHMR) stolen at central London hotel on 19 Mar 2023; registered on The Watch Register 12 days later and flagged at a pawnbroker, reunited in 36 days (24 Apr 2023)."
+    },
+    {
+      "case_id": "SURV-17",
+      "title": "Yelling Residential Burglary £9,200 Rolex Intercepted at Bedford Pawn Shop",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2023-08-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2024-03-15",
+      "event_date_precision": "month_midpoint",
+      "elapsed_days": 213,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "pawn_jeweller_retail",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Yelling",
+        "region": "Cambridgeshire",
+        "lat": 52.2481,
+        "lon": -0.1489
+      },
+      "recovery_location": {
+        "town": "Bedford",
+        "region": "Bedfordshire",
+        "lat": 52.1359,
+        "lon": -0.4667
+      },
+      "recovery_distance_km": 25.0,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Yelling (Cambridgeshire) to Bedford pawn shop (~25 km SW).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.huntspost.co.uk/news/25334876.man-tried-sell-stolen-rolex-watch-bedford-pawn-shop/"
+      ],
+      "publication_dates": [
+        "2025-07-23"
+      ],
+      "verification_notes": "£9,200 Rolex stolen in Yelling residential burglary in Aug 2023; presented at a Bedford pawn shop in Mar 2024 (~7 months later) where staff alerted police; handler jailed for 3 years at Luton Crown Court in Jul 2025."
+    },
+    {
+      "case_id": "SURV-18",
+      "title": "Wargrave Bomber Command and NZ War Medals Recovered in Reading Police Arrests",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2012-10-28",
+      "theft_date_precision": "exact",
+      "event_date": "2012-11-06",
+      "event_date_precision": "exact",
+      "elapsed_days": 9,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "police_raid_seizure",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Wargrave",
+        "region": "Berkshire",
+        "lat": 51.5008,
+        "lon": -0.8705
+      },
+      "recovery_location": {
+        "town": "Reading",
+        "region": "Berkshire",
+        "lat": 51.4543,
+        "lon": -0.9781
+      },
+      "recovery_distance_km": 9.07,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Wargrave burglary to Thames Valley Police arrest/seizure in Reading (~9.1 km).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.maidenhead-advertiser.co.uk/news/8760/UPDATE--Three-arrested-in-connection.html"
+      ],
+      "publication_dates": [
+        "2012-11-06"
+      ],
+      "verification_notes": "Bomber Command and New Zealand war medals stolen in Wargrave residential burglary on 28 Oct 2012; recovered 9 days later (6 Nov 2012) following Thames Valley Police arrests and searches in Reading."
+    },
+    {
+      "case_id": "SURV-19",
+      "title": "Milton Keynes Jewellers 32-Watch Heist Recovered in Met Flying Squad Handler Raid",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2015-11-21",
+      "theft_date_precision": "exact",
+      "event_date": "2016-03-21",
+      "event_date_precision": "exact",
+      "elapsed_days": 121,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "police_raid_seizure",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Milton Keynes",
+        "region": "Buckinghamshire",
+        "lat": 52.0406,
+        "lon": -0.7594
+      },
+      "recovery_location": {
+        "town": "Central London",
+        "region": "London",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "recovery_distance_km": 73.51,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Milton Keynes to West/Central London handler premises seized by Met Flying Squad (~73.5 km). Clustered with SURV-08 and SURV-20.",
+      "cluster_id": "MET_HANDLER_2016",
+      "source_urls": [
+        "https://usa.watchpro.com/west-london-dealer-jailed-stolen-watch-sales-worth-1-million/"
+      ],
+      "publication_dates": [
+        "2018-01-22"
+      ],
+      "verification_notes": "32 luxury watches stolen from Milton Keynes jeweller on 21 Nov 2015; portion recovered on 21 Mar 2016 (121 days) during Met Flying Squad raids on London watch-handling network triggered by Watch Register hit (cluster MET_HANDLER_2016)."
+    },
+    {
+      "case_id": "SURV-20",
+      "title": "Oxford New Year's Eve Jeweller Burglary (14 Omega and Rolex Watches) Seized in London Raid",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2015-12-31",
+      "theft_date_precision": "exact",
+      "event_date": "2016-03-21",
+      "event_date_precision": "exact",
+      "elapsed_days": 81,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "police_raid_seizure",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Oxford",
+        "region": "Oxfordshire",
+        "lat": 51.752,
+        "lon": -1.2577
+      },
+      "recovery_location": {
+        "town": "Central London",
+        "region": "London",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "recovery_distance_km": 82.6,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Oxford to London Met Flying Squad seizure (~82.6 km). Clustered with SURV-08 and SURV-19.",
+      "cluster_id": "MET_HANDLER_2016",
+      "source_urls": [
+        "https://usa.watchpro.com/west-london-dealer-jailed-stolen-watch-sales-worth-1-million/",
+        "https://www.cnn.com/style/gallery/the-watch-register"
+      ],
+      "publication_dates": [
+        "2018-01-22",
+        "2019-06-01"
+      ],
+      "verification_notes": "14 luxury watches including Omega and Rolex models stolen in Oxford jeweller burglary on 31 Dec 2015; recovered 81 days later (21 Mar 2016) during Met Flying Squad arrest of London watch handler (cluster MET_HANDLER_2016)."
+    },
+    {
+      "case_id": "SURV-21",
+      "title": "South Yorkshire High-Value Residential Burglary Ring Rolex Seizure",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2018-11-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2019-02-28",
+      "event_date_precision": "exact",
+      "elapsed_days": 105,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "police_raid_seizure",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Sheffield",
+        "region": "South Yorkshire",
+        "lat": 53.3811,
+        "lon": -1.4701
+      },
+      "recovery_location": {
+        "town": "Sheffield",
+        "region": "South Yorkshire",
+        "lat": 53.3811,
+        "lon": -1.4701
+      },
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "South Yorkshire regional burglary probe; exact victim-to-seizure town pair not published so distance excluded from town-pair analysis.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.thestar.co.uk/news/rolex-watches-found-during-police-probe-into-high-value-burglaries-in-and-around-south-yorkshire-433060"
+      ],
+      "publication_dates": [
+        "2019-02-28"
+      ],
+      "verification_notes": "South Yorkshire Police recovered multiple Rolex Submariner and Oyster Perpetual watches on/before 28 Feb 2019 during raids linked to a late-2018 high-value regional burglary probe."
+    },
+    {
+      "case_id": "SURV-22",
+      "title": "Westbury (Wiltshire) WWI Medals and Pocket Watch Seized in Stolen Campervan (EXP-WIL-01)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2023-02-16",
+      "theft_date_precision": "window_midpoint",
+      "event_date": "2023-04-04",
+      "event_date_precision": "exact",
+      "elapsed_days": 47,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "police_raid_seizure",
+      "item_category": "medals_and_watches",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Westbury",
+        "region": "Wiltshire",
+        "lat": 51.2611,
+        "lon": -2.1837
+      },
+      "recovery_location": {
+        "town": "Westbury",
+        "region": "Wiltshire",
+        "lat": 51.2611,
+        "lon": -2.1837
+      },
+      "recovery_distance_km": 0.0,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Wiltshire Police vehicle search in Westbury area (EXP-WIL-01 local South West corridor record).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://whitehorsenews.co.uk/man-jailed-over-westbury-burglaries/",
+        "https://www.wiltshiretimes.co.uk/news/25870086.career-criminal-jailed-snagged-off-duty-cop/"
+      ],
+      "publication_dates": [
+        "2026-02-25",
+        "2026-02-20"
+      ],
+      "verification_notes": "Cross-referenced from corpus_expansion.json (EXP-WIL-01): residential burglaries Jan-Apr 2023 (midpoint 16 Feb 2023); WWI medals, pocket watch and jewellery seized by Wiltshire Police from a stolen Peugeot Boxer campervan on 4 Apr 2023."
+    },
+    {
+      "case_id": "SURV-23",
+      "title": "Operation Ambler Cheshire and Midlands £1m Luxury Watch Burglary Ring Seizure",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2024-06-15",
+      "theft_date_precision": "window_midpoint",
+      "event_date": "2025-03-15",
+      "event_date_precision": "month_midpoint",
+      "elapsed_days": 273,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "police_raid_seizure",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Macclesfield",
+        "region": "Cheshire",
+        "lat": 53.2587,
+        "lon": -2.1257
+      },
+      "recovery_location": {
+        "town": "Birmingham",
+        "region": "West Midlands",
+        "lat": 52.4862,
+        "lon": -1.8904
+      },
+      "recovery_distance_km": 87.34,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Cheshire target hub (Macclesfield/Prestbury) to West Midlands raid addresses (Birmingham/Walsall, ~87.4 km).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.cheshire.police.uk/news/cheshire/news/appeals/2026/1/operation-ambler-recovered-items/",
+        "https://www.cheshire.police.uk/news/cheshire/news/articles/2026/4/albanian-crime-gang-jailed-following-uk-wide-burglary-series/?ref=ed_direct",
+        "https://www.warringtonguardian.co.uk/news/25797431.police-look-reunite-people-items-stolen-burglary-gang/"
+      ],
+      "publication_dates": [
+        "2026-01-20",
+        "2026-04-29",
+        "2026-01-25"
+      ],
+      "verification_notes": "44+ high-value residential burglaries (>£1m) across Cheshire and Midlands (late 2023 - early 2025, midpoint Jun 2024); police raids in West Midlands seized Rolex, Patek Philippe, Vacheron Constantin, Breguet and Hublot watches (early 2025); 6 defendants sentenced Apr 2026."
+    },
+    {
+      "case_id": "SURV-24",
+      "title": "Derby Residential Burglary Patek Philippe and Rolex Watches Seized in Croydon Warrant in 3 Days",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2025-01-25",
+      "theft_date_precision": "exact",
+      "event_date": "2025-01-28",
+      "event_date_precision": "exact",
+      "elapsed_days": 3,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "police_raid_seizure",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Derby",
+        "region": "Derbyshire",
+        "lat": 52.9225,
+        "lon": -1.4746
+      },
+      "recovery_location": {
+        "town": "Croydon",
+        "region": "London",
+        "lat": 51.3762,
+        "lon": -0.0982
+      },
+      "recovery_distance_km": 195.91,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Derby burglary to South London (Croydon) warrant execution (~195.4 km SSE within 72 hours!).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.mylondon.news/news/south-london-news/over-240-stolen-items-including-31156689",
+        "https://chrono1010.watch/cz/blog/e457fca1-dd0e-4cce-9eb8-afc3987efb99"
+      ],
+      "publication_dates": [
+        "2025-03-07",
+        "2025-03-08"
+      ],
+      "verification_notes": "High-value Derby burglary on 25 Jan 2025 stealing Patek Philippe (£20k) and Rolex watches; tracked to Croydon and seized via police warrant 3 days later (28 Jan 2025) alongside 240+ stolen luxury items."
+    },
+    {
+      "case_id": "SURV-25",
+      "title": "Waiouru National Army Museum (NZ) 9 Victoria Crosses and 2 George Crosses (Lord Ashcroft Reward)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "NZ_Commonwealth",
+      "theft_date": "2007-12-02",
+      "theft_date_precision": "exact",
+      "event_date": "2008-02-16",
+      "event_date_precision": "exact",
+      "elapsed_days": 76,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "public_tip_dumped",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Waiouru",
+        "region": "New Zealand",
+        "lat": -39.476,
+        "lon": 175.6689
+      },
+      "recovery_location": {
+        "town": "Auckland",
+        "region": "New Zealand",
+        "lat": -36.8485,
+        "lon": 174.7633
+      },
+      "recovery_distance_km": 302.7,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Commonwealth benchmark (~302 km Waiouru to Auckland via solicitor intermediary); excluded from UK-domestic distance summary and tested in UK-only sensitivity.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.police.govt.nz/news/release/3701"
+      ],
+      "publication_dates": [
+        "2008-02-16"
+      ],
+      "verification_notes": "Direct Lord Ashcroft reward precedent (NZ$200,000 offered alongside NZ$100,000 museum/police reward): 9 VCs and 2 GCs stolen on 2 Dec 2007; all 96 stolen medals returned intact via Auckland solicitor intermediary on 16 Feb 2008 (76 days)."
+    },
+    {
+      "case_id": "SURV-26",
+      "title": "Rowlands Gill Col. Alex Johnson MBE and 12 WWII Medals Found Dumped in Supermarket Hedge",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2012-02-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2014-10-08",
+      "event_date_precision": "exact",
+      "elapsed_days": 966,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "public_tip_dumped",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Rowlands Gill",
+        "region": "Tyne and Wear",
+        "lat": 54.922,
+        "lon": -1.7556
+      },
+      "recovery_location": {
+        "town": "Rowlands Gill",
+        "region": "Tyne and Wear",
+        "lat": 54.922,
+        "lon": -1.7556
+      },
+      "recovery_distance_km": 0.0,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Found dumped in local hedge behind Tesco Metro in same town (~0.5 km; 0 km town-centroid).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.chroniclelive.co.uk/news/north-east-news/rowlands-gill-veteran-second-world-7904481"
+      ],
+      "publication_dates": [
+        "2014-10-09"
+      ],
+      "verification_notes": "Decorated WWII officer's MBE and 12 military medals stolen in Feb 2012 burglary; discovered dumped in a hedge behind a local Tesco Metro in Oct 2014 (~32 months later) after publicity prevented open resale."
+    },
+    {
+      "case_id": "SURV-27",
+      "title": "Grimsby Royal Anglian Veteran Medal Found in Discarded Bag During House Clearance",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2015-08-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2021-08-15",
+      "event_date_precision": "month_midpoint",
+      "elapsed_days": 2192,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "public_tip_dumped",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Grimsby",
+        "region": "North East Lincolnshire",
+        "lat": 53.5675,
+        "lon": -0.0808
+      },
+      "recovery_location": {
+        "town": "Grimsby",
+        "region": "North East Lincolnshire",
+        "lat": 53.5675,
+        "lon": -0.0808
+      },
+      "recovery_distance_km": 0.0,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Same-town recovery (~0 km town-centroid) inside discarded bag during local clearance.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.grimsbytelegraph.co.uk/news/grimsby-news/grimsby-clearance-firm-finds-stolen-5755271"
+      ],
+      "publication_dates": [
+        "2021-08-15"
+      ],
+      "verification_notes": "Royal Anglian veteran's named service medal stolen in Aug 2015 Grimsby burglary; discovered 6 years later (Aug 2021) in a discarded bag by a local house-clearance firm and returned via public appeal."
+    },
+    {
+      "case_id": "SURV-28",
+      "title": "Bushey RAF Veteran WWII Medals, OBE and Watches Handed In at Harrow Police Station",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2017-11-29",
+      "theft_date_precision": "exact",
+      "event_date": "2017-12-10",
+      "event_date_precision": "exact",
+      "elapsed_days": 11,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "public_tip_dumped",
+      "item_category": "medals_and_watches",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Bushey",
+        "region": "Hertfordshire",
+        "lat": 51.6437,
+        "lon": -0.3601
+      },
+      "recovery_location": {
+        "town": "Harrow",
+        "region": "London",
+        "lat": 51.5806,
+        "lon": -0.342
+      },
+      "recovery_distance_km": 7.13,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Bushey to Harrow police station where abandoned medals were handed in (~7.1 km).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.mynewsmag.co.uk/its-made-my-christmas-stolen-war-medals-returned-to-victim-2/"
+      ],
+      "publication_dates": [
+        "2017-12-18"
+      ],
+      "verification_notes": "WWII RAF veteran's OBE, campaign medals and watches stolen in Bushey burglary on 29 Nov 2017; following public appeal, medals were abandoned and handed in by a member of the public at Harrow police station 11 days later (10 Dec 2017)."
+    },
+    {
+      "case_id": "SURV-29",
+      "title": "Plymouth Operation Haven Veteran Medals and Watch Found by Litter-Pickers Near Railway Depot",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2019-09-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2024-09-15",
+      "event_date_precision": "month_midpoint",
+      "elapsed_days": 1827,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "public_tip_dumped",
+      "item_category": "medals_and_watches",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Plymouth",
+        "region": "Devon",
+        "lat": 50.3755,
+        "lon": -4.1427
+      },
+      "recovery_location": {
+        "town": "Plymouth",
+        "region": "Devon",
+        "lat": 50.3755,
+        "lon": -4.1427
+      },
+      "recovery_distance_km": 0.0,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Dumped in pillowcase near former railway depot within Plymouth (~0 km town-centroid).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.manchestereveningnews.co.uk/news/uk-news/veteran-whose-stolen-watch-turned-29878843"
+      ],
+      "publication_dates": [
+        "2024-09-06"
+      ],
+      "verification_notes": "Veteran's Op Haven/military medals and personal watch stolen in Sep 2019 Plymouth burglary; discovered 5 years later (Sep 2024) wrapped in a pillowcase by litter-pickers near a former Plymouth railway depot."
+    },
+    {
+      "case_id": "SURV-30",
+      "title": "Barnsley Light Dragoons Veteran Medals Found Dumped by Dog Walker in Eggborough",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2020-01-30",
+      "theft_date_precision": "exact",
+      "event_date": "2020-04-09",
+      "event_date_precision": "exact",
+      "elapsed_days": 70,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "public_tip_dumped",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Barnsley",
+        "region": "South Yorkshire",
+        "lat": 53.5526,
+        "lon": -1.4797
+      },
+      "recovery_location": {
+        "town": "Eggborough",
+        "region": "North Yorkshire",
+        "lat": 53.7024,
+        "lon": -1.1488
+      },
+      "recovery_distance_km": 27.45,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Barnsley to Eggborough (A19/M62 arterial corridor, ~27.5 km NE).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.yorkpress.co.uk/news/18384052.veteran-reunited-stolen-medals-2-hours-appeal/"
+      ],
+      "publication_dates": [
+        "2020-04-16"
+      ],
+      "verification_notes": "Light Dragoons veteran's named service medals stolen in Barnsley burglary on 30 Jan 2020; discovered dumped near road/hedgerow in Eggborough by a dog walker on 9 Apr 2020 (70 days) and reunited within 2 hours of public social-media appeal."
+    },
+    {
+      "case_id": "SURV-31",
+      "title": "Northampton Retired Officer Service Medal Recovered by Magnet-Fishers in River Nene",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2021-07-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2022-11-03",
+      "event_date_precision": "exact",
+      "elapsed_days": 476,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "public_tip_dumped",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Northampton",
+        "region": "Northamptonshire",
+        "lat": 52.2405,
+        "lon": -0.9027
+      },
+      "recovery_location": {
+        "town": "Northampton",
+        "region": "Northamptonshire",
+        "lat": 52.2405,
+        "lon": -0.9027
+      },
+      "recovery_distance_km": 0.0,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Dumped into River Nene inside Northampton (~0 km town-centroid).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.goodnewsnetwork.org/strangers-find-officers-service-medal-in-river-and-returned-it/"
+      ],
+      "publication_dates": [
+        "2022-11-11"
+      ],
+      "verification_notes": "Named service medal stolen in Jul 2021 Northampton burglary; discarded in River Nene and recovered by magnet-fishers on 3 Nov 2022 (~15.6 months later)."
+    },
+    {
+      "case_id": "SURV-32",
+      "title": "Chelmsford City Museum Two Victoria Crosses Returned Anonymously",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2024-02-28",
+      "theft_date_precision": "public_disclosure_date",
+      "event_date": "2024-04-15",
+      "event_date_precision": "month_midpoint",
+      "elapsed_days": 47,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "public_tip_dumped",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Chelmsford",
+        "region": "Essex",
+        "lat": 51.7356,
+        "lon": 0.4685
+      },
+      "recovery_location": {
+        "town": "Chelmsford",
+        "region": "Essex",
+        "lat": 51.7356,
+        "lon": 0.4685
+      },
+      "recovery_distance_km": 0.0,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Returned anonymously directly to Chelmsford City Museum (~0 km).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.mirror.co.uk/news/uk-news/police-issue-major-update-two-32800020"
+      ],
+      "publication_dates": [
+        "2024-05-13"
+      ],
+      "verification_notes": "Two genuine Victoria Crosses (Sgt McWheeney and Lt Parsons) publicly disclosed missing by Chelmsford Museum on 28 Feb 2024 (internal audit traced loss to late 2023); both returned anonymously to the museum in April 2024 (~47 days post-publicity)."
+    },
+    {
+      "case_id": "SURV-33",
+      "title": "Bury Fusilier Museum Stolen War Medals",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2006-08-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 7436,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Bury",
+        "region": "Greater Manchester",
+        "lat": 53.5933,
+        "lon": -2.2966
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.burytimes.co.uk/news/862260.sneak-thief-steals-war-medals/"
+      ],
+      "publication_dates": [
+        "2006-08-03"
+      ],
+      "verification_notes": "Named Lancashire Fusiliers military medals stolen from Fusilier Museum in Bury in Aug 2006; no public record of recovery as of 24 Dec 2026."
+    },
+    {
+      "case_id": "SURV-34",
+      "title": "Eastbourne Redoubt Fortress Museum £16,000 Military Medals Theft",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2012-07-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 5275,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Eastbourne",
+        "region": "East Sussex",
+        "lat": 50.7684,
+        "lon": 0.2905
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.theargus.co.uk/news/9811089.medals-worth-16000-stolen-from-eastbourne-museum/"
+      ],
+      "publication_dates": [
+        "2012-07-12"
+      ],
+      "verification_notes": "£16,000 Royal Sussex Regiment and British military medal groups stolen from Redoubt Fortress Museum in Jul 2012; no public recovery reported."
+    },
+    {
+      "case_id": "SURV-35",
+      "title": "Rugby Stolen WWI Victoria Cross (Unrecovered Despite Cleaner Conviction)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2015-07-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 4180,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Rugby",
+        "region": "Warwickshire",
+        "lat": 52.3709,
+        "lon": -1.265
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "WWI Victoria Cross never recovered (offender jailed May 2016; right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.mirror.co.uk/news/uk-news/heartless-cleaner-jailed-stealing-victoria-8057638"
+      ],
+      "publication_dates": [
+        "2016-05-26"
+      ],
+      "verification_notes": "Family heirloom WWI Victoria Cross stolen by domestic cleaner in Rugby (summer 2015); although police recovered some minor items during search, the Victoria Cross itself remained unrecovered at May 2016 sentencing and thereafter."
+    },
+    {
+      "case_id": "SURV-36",
+      "title": "Bristol 91-Year-Old WWII Veteran Stolen War Medals",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2016-06-22",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 3837,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Bristol",
+        "region": "Bristol",
+        "lat": 51.4545,
+        "lon": -2.5879
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.itv.com/news/2016-07-11/91-year-old-war-veteran-has-medals-stolen-in-burglary"
+      ],
+      "publication_dates": [
+        "2016-07-11"
+      ],
+      "verification_notes": "91-year-old veteran's WWII medals stolen in Bristol residential burglary on 22 Jun 2016; no public recovery recorded."
+    },
+    {
+      "case_id": "SURV-37",
+      "title": "Bilston Great-Grandfather WWII War Medals Burglary",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2016-08-19",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 3779,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Bilston",
+        "region": "West Midlands",
+        "lat": 52.5656,
+        "lon": -2.0728
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.itv.com/news/central/2016-08-23/appeal-for-great-grandads-stolen-world-war-ii-medals"
+      ],
+      "publication_dates": [
+        "2016-08-23"
+      ],
+      "verification_notes": "WWII family medals stolen in Bilston residential burglary on 19 Aug 2016; no public recovery reported."
+    },
+    {
+      "case_id": "SURV-38",
+      "title": "Whitchurch (Bristol) Former Soldier Iraq, Afghanistan Medals and Watches",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2017-09-25",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 3377,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_and_watches",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Bristol",
+        "region": "Bristol",
+        "lat": 51.4545,
+        "lon": -2.5879
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.bristolpost.co.uk/news/bristol-news/former-army-serviceman-heartbroken-after-543709"
+      ],
+      "publication_dates": [
+        "2017-09-28"
+      ],
+      "verification_notes": "Former British Army serviceman's Iraq/Afghanistan campaign medals and watches stolen in Whitchurch (Bristol) burglary on 25 Sep 2017; no public recovery recorded."
+    },
+    {
+      "case_id": "SURV-39",
+      "title": "Kensington Tamara Ecclestone £26m+ Luxury Watches and Jewellery Heist",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2019-12-13",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 2568,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Kensington",
+        "region": "London",
+        "lat": 51.5009,
+        "lon": -0.1936
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Overwhelming majority of stolen watches/jewellery exported overseas and unrecovered despite 2021 convictions.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.independent.co.uk/arts-entertainment/tv/features/tamara-ecclestone-diamonds-true-story-bbc-iplayer-b2130537.html"
+      ],
+      "publication_dates": [
+        "2022-07-25"
+      ],
+      "verification_notes": "International travelling OCG stole >£26m in luxury watches and jewellery on 13 Dec 2019; three burglars convicted in 2021 but stolen watch/jewellery cache was exfiltrated abroad and remained overwhelmingly unrecovered."
+    },
+    {
+      "case_id": "SURV-40",
+      "title": "Wymondham Burma Star and WWII War Medals Burglary",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2020-01-11",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 2539,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Wymondham",
+        "region": "Norfolk",
+        "lat": 52.5707,
+        "lon": 1.1144
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.edp24.co.uk/news/crime/20763577.war-medals-stolen-home/"
+      ],
+      "publication_dates": [
+        "2020-01-15"
+      ],
+      "verification_notes": "Burma Star and WWII war medals stolen in Wymondham, Norfolk burglary on 11 Jan 2020; no public recovery reported."
+    },
+    {
+      "case_id": "SURV-41",
+      "title": "Fetcham (Surrey) Ashley Cole Luxury Watches and Jewellery Burglary",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2020-01-21",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 2529,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Fetcham",
+        "region": "Surrey",
+        "lat": 51.2877,
+        "lon": -0.3547
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unrecovered despite OCG convictions at Nottingham Crown Court (2022).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.theguardian.com/uk-news/2022/apr/11/ashley-cole-targets-gang-stole-375m-tiara-portland"
+      ],
+      "publication_dates": [
+        "2022-04-11"
+      ],
+      "verification_notes": "Organised gang broke into Fetcham home on 21 Jan 2020 stealing luxury watches and jewellery; defendants convicted in 2022 but stolen watches remained unrecovered."
+    },
+    {
+      "case_id": "SURV-42",
+      "title": "Norwich Falklands War Medals Residential Burglary",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2020-06-01",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 2397,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Norwich",
+        "region": "Norfolk",
+        "lat": 52.6309,
+        "lon": 1.2974
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.edp24.co.uk/news/crime/20711120.treasured-falklands-war-medals-among-items-stolen-city-burglaries/"
+      ],
+      "publication_dates": [
+        "2020-06-05"
+      ],
+      "verification_notes": "Named Falklands War medals stolen in Norwich residential burglary in Jun 2020; no public recovery reported."
+    },
+    {
+      "case_id": "SURV-43",
+      "title": "Ongar (Essex) Mark Cavendish Two Richard Mille Watches (£700,000) Burglary",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2021-11-27",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 1853,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Ongar",
+        "region": "Essex",
+        "lat": 51.7037,
+        "lon": 0.2442
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Watches remained unrecovered despite 2023 Crown Court convictions.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.skysports.com/more-sports/news/12805254/mark-cavendish-two-men-jailed-over-knifepoint-robbery-of-cycling-star-and-wife-peta-at-their-home"
+      ],
+      "publication_dates": [
+        "2023-02-07"
+      ],
+      "verification_notes": "Two Richard Mille watches (£400k and £300k) stolen in knifepoint burglary in Ongar on 27 Nov 2021; offenders jailed Feb 2023 but both watches remained unrecovered."
+    },
+    {
+      "case_id": "SURV-44",
+      "title": "Leyton (East London) Amir Khan £72,000 Franck Muller Armed Robbery",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2022-04-18",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 1711,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Leyton",
+        "region": "London",
+        "lat": 51.56,
+        "lon": -0.0133
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Watch unrecovered despite 2023 convictions.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.theguardian.com/uk-news/2023/mar/14/amir-khan-describes-armed-theft-of-70k-watch-as-very-very-scary"
+      ],
+      "publication_dates": [
+        "2023-03-14"
+      ],
+      "verification_notes": "£72,000 diamond-encrusted Franck Muller watch stolen at gunpoint in East London on 18 Apr 2022; offenders convicted in 2023 but watch remained unrecovered."
+    },
+    {
+      "case_id": "SURV-45",
+      "title": "Battle (East Sussex) Burstow and Hewitt Auction House Rolex Theft",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2022-05-24",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 1675,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Battle",
+        "region": "East Sussex",
+        "lat": 50.9163,
+        "lon": 0.4875
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.itv.com/news/meridian/2022-06-02/cctv-released-after-brazen-theft-of-rolex-watch-from-auction-house"
+      ],
+      "publication_dates": [
+        "2022-06-02"
+      ],
+      "verification_notes": "Rolex watch snatched during daytime viewing at Battle auction house on 24 May 2022; Sussex Police CCTV appeal issued Jun 2022, no public recovery recorded."
+    },
+    {
+      "case_id": "SURV-46",
+      "title": "Chippenham (Wiltshire) £100,000+ Safe and Luxury Watches Burglary (WIL-H02)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2022-05-25",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 1674,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Chippenham",
+        "region": "Wiltshire",
+        "lat": 51.4586,
+        "lon": -2.116
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Wiltshire Police confirmed watches still missing at May 2023 sentencing.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.wiltshire.police.uk/news/wiltshire/news/2023/may-2023/two-men-jailed-and-a-third-wanted-following-chippenham-burglary/"
+      ],
+      "publication_dates": [
+        "2023-05-25"
+      ],
+      "verification_notes": "Cross-referenced from observations.json (WIL-H02): >£100k sentimental watches and safe stolen in Chippenham burglary on 25 May 2022; two offenders jailed May 2023, stolen watches unrecovered."
+    },
+    {
+      "case_id": "SURV-47",
+      "title": "Ewell (Surrey) Breitling and TAG Heuer Watches Residential Burglary",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2022-06-08",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 1660,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Ewell",
+        "region": "Surrey",
+        "lat": 51.3497,
+        "lon": -0.2494
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.surreycomet.co.uk/news/20223325.breitling-tag-heuer-watches-stolen-ewell-burglary/"
+      ],
+      "publication_dates": [
+        "2022-06-21"
+      ],
+      "verification_notes": "Breitling and TAG Heuer luxury watches stolen in Ewell residential burglary on 8 Jun 2022; no public recovery reported."
+    },
+    {
+      "case_id": "SURV-48",
+      "title": "Chandler's Ford 1860 Taku Forts Campaign Medal and Favre-Leuba Watch (EXP-HAM-01)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2022-09-29",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 1547,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_and_watches",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Chandler's Ford",
+        "region": "Hampshire",
+        "lat": 50.9828,
+        "lon": -1.3833
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.dailyecho.co.uk/news/23138940.rare-medal-jewellery-cufflinks-taken-chandlers-ford-burglary/",
+        "https://www.hampshire.police.uk/news/hampshire/news/appeals/20222/november/appeal-after-medal-stolen-in-burglary/"
+      ],
+      "publication_dates": [
+        "2022-11-21",
+        "2022-11-21"
+      ],
+      "verification_notes": "Cross-referenced from corpus_expansion.json (EXP-HAM-01, ref 44220397097): rare 1860 Taku Forts campaign medal and gold Favre-Leuba watch stolen 29-30 Sep 2022; open appeal, unrecovered."
+    },
+    {
+      "case_id": "SURV-49",
+      "title": "Oxshott (Surrey) Raheem Sterling 10 Rolex Watches (£300,000) Burglary",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2022-12-03",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 1482,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Oxshott",
+        "region": "Surrey",
+        "lat": 51.3321,
+        "lon": -0.3596
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Watches unrecovered despite subsequent arrest/charges in 2023.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.theguardian.com/uk-news/2023/aug/30/man-charged-burglary-of-raheem-sterlings-surrey-home"
+      ],
+      "publication_dates": [
+        "2023-08-30"
+      ],
+      "verification_notes": "10 Rolex watches (~£300k) stolen in Surrey residential burglary on 3 Dec 2022 while owner was abroad at World Cup; suspect charged Aug 2023, watches unrecovered."
+    },
+    {
+      "case_id": "SURV-50",
+      "title": "Winterborne Houghton (Dorset) Engraved Breitling SAS 138 Seawolf Watch (DOR-H11)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2023-08-11",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 1231,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "watches_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Winterborne Houghton",
+        "region": "Dorset",
+        "lat": 50.8318,
+        "lon": -2.2649
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/rare-watch-stolen-blandford"
+      ],
+      "publication_dates": [
+        "2023-08-30"
+      ],
+      "verification_notes": "Cross-referenced from observations.json (DOR-H11): rare military-unit-engraved Breitling SAS 138 Seawolf watch stolen in North Dorset residential burglary (11-19 Aug 2023); no public recovery recorded."
+    },
+    {
+      "case_id": "SURV-51",
+      "title": "Knutsford (Cheshire) Jack Grealish £1m Luxury Watches and Jewellery Burglary",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2023-12-27",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 1093,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Knutsford",
+        "region": "Cheshire",
+        "lat": 53.3036,
+        "lon": -2.3712
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (investigation closed without recovery).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.itv.com/news/granada/2024-01-01/devastated-grealish-says-burglary-was-a-traumatic-experience"
+      ],
+      "publication_dates": [
+        "2024-01-01"
+      ],
+      "verification_notes": "~£1m in luxury watches and jewellery stolen during Boxing Day period burglary in Cheshire on 27 Dec 2023; remained unrecovered."
+    },
+    {
+      "case_id": "SURV-52",
+      "title": "Richmond (London) 247 Kettles 70+ Luxury Watches (£1.1m-£1.38m) Robbery",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2024-05-25",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 943,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Richmond",
+        "region": "London",
+        "lat": 51.4613,
+        "lon": -0.3037
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "CPS and Woolwich Crown Court confirmed NONE of the 70+ luxury watches were recovered despite 51 years combined prison sentences.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.cps.gov.uk/london-south/news/watch-robbers-jailed-ps11-million-heist"
+      ],
+      "publication_dates": [
+        "2026-01-15"
+      ],
+      "verification_notes": "Over 70 luxury watches (£1.1m-£1.38m) stolen from Richmond dealer 247 Kettles on 25 May 2024; despite convictions and 51 years combined sentences, CPS confirmed none of the watches were recovered."
+    },
+    {
+      "case_id": "SURV-53",
+      "title": "Petersfield (Hampshire) Silver Cartier Watch Residential Burglary (HAM-H25)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2024-07-14",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 893,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Petersfield",
+        "region": "Hampshire",
+        "lat": 51.0038,
+        "lon": -0.9373
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/july/appeal-following-petersfield-burglaries/"
+      ],
+      "publication_dates": [
+        "2024-07-17"
+      ],
+      "verification_notes": "Cross-referenced from observations.json (HAM-H25): £2,500 silver Cartier watch stolen in Petersfield residential burglary on 14 Jul 2024; open appeal, unrecovered."
+    },
+    {
+      "case_id": "SURV-54",
+      "title": "Lee-on-the-Solent (Hampshire) Russian Convoy War Medal Burglary (HAM-H28)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2024-11-07",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 777,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Lee-on-the-Solent",
+        "region": "Hampshire",
+        "lat": 50.8026,
+        "lon": -1.1982
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.hampshire.police.uk/news/hampshire/news/appeals/2024/november/appeal-after-war-medals-and-jewellery-stolen-in-lee-on-the-solent-burglary/"
+      ],
+      "publication_dates": [
+        "2024-11-26"
+      ],
+      "verification_notes": "Cross-referenced from observations.json (HAM-H28): Russian Convoy medal and second silver-plated military medal stolen in Lee-on-the-Solent burglary on 7-8 Nov 2024; unrecovered."
+    },
+    {
+      "case_id": "SURV-55",
+      "title": "Weymouth (Dorset) Omega Speedmaster Residential Burglary (DOR-H15)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2025-03-22",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 642,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Weymouth",
+        "region": "Dorset",
+        "lat": 50.6144,
+        "lon": -2.4576
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.hellorayo.co.uk/hits-radio/bournemouth-poole/news/police-appeal-residential-burglary-weymouth"
+      ],
+      "publication_dates": [
+        "2025-03-26"
+      ],
+      "verification_notes": "Cross-referenced from observations.json (DOR-H15): black-faced Omega Speedmaster stolen in Weymouth residential burglary on 22-23 Mar 2025; open appeal, unrecovered."
+    },
+    {
+      "case_id": "SURV-56",
+      "title": "East Grinstead (West Sussex) WWI Medals and Luxury Watches Aggravated Burglary (EXP-WSX-01)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2025-04-24",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 609,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_and_watches",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "East Grinstead",
+        "region": "West Sussex",
+        "lat": 51.1286,
+        "lon": -0.0143
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.sussexexpress.co.uk/news/crime/watches-jewellery-and-first-world-war-medals-stolen-in-aggravated-burglary-in-east-grinstead-5103665"
+      ],
+      "publication_dates": [
+        "2025-04-26"
+      ],
+      "verification_notes": "Cross-referenced from corpus_expansion.json (EXP-WSX-01): WWI medals and tens of thousands of pounds in watches stolen in East Grinstead aggravated burglary on 24 Apr 2025; no public recovery reported."
+    },
+    {
+      "case_id": "SURV-57",
+      "title": "Blandford Forum (Dorset) Royal British Legion 3 WWI Medals Burglary (DOR-H17)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2025-05-12",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 591,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Blandford Forum",
+        "region": "Dorset",
+        "lat": 50.8586,
+        "lon": -2.1636
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://blackmorevale.net/more-than-1000-raised-after-blandford-rbl-branch-broken-into/"
+      ],
+      "publication_dates": [
+        "2025-05-27"
+      ],
+      "verification_notes": "Cross-referenced from observations.json (DOR-H17): 3 WWI medals stolen from Blandford Forum RBL branch (12-14 May 2025); unrecovered."
+    },
+    {
+      "case_id": "SURV-58",
+      "title": "Sunderland 25-Year Military Veteran Service Medals Burglary (Replacements Issued)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2025-08-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 496,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Sunderland",
+        "region": "Tyne and Wear",
+        "lat": 54.9069,
+        "lon": -1.3838
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Originals unrecovered; Northumbria Police arranged replacement medals.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.northumbria.police.uk/news/northumbria/news/war-veteran-to-receive-replacement-medals--thanks-to-officer-leading-burglary-investigation/"
+      ],
+      "publication_dates": [
+        "2025-11-10"
+      ],
+      "verification_notes": "25-year veteran's service medals stolen in Sunderland residential burglary in Aug 2025; original medals remained unrecovered and police arranged replacement set."
+    },
+    {
+      "case_id": "SURV-59",
+      "title": "Broadwell (Oxfordshire) Remembrance Day Iraq, Afghanistan, NI and WWI Medals (EXP-OXF-01)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2025-11-11",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 408,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Broadwell",
+        "region": "Oxfordshire",
+        "lat": 51.7346,
+        "lon": -1.6359
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.oxfordmail.co.uk/news/25619345.medals-stolen-remembrance-day-veteran-pays-respects/"
+      ],
+      "publication_dates": [
+        "2025-11-13"
+      ],
+      "verification_notes": "Cross-referenced from corpus_expansion.json (EXP-OXF-01): modern Afghanistan, Iraq, NI, Kosovo, LSGC and WWI family medals stolen via smashed rear window on Remembrance Day (11 Nov 2025); unrecovered."
+    },
+    {
+      "case_id": "SURV-60",
+      "title": "Stalbridge (Dorset) Omega Watch and Three Gold Medals Burglary (DOR-H18)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2025-12-11",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 378,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_and_watches",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Stalbridge",
+        "region": "Dorset",
+        "lat": 50.9594,
+        "lon": -2.3784
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://news.dorset.police.uk/news-article/55b640fe-47ea-f011-9d8a-6045bdd24049"
+      ],
+      "publication_dates": [
+        "2026-01-05"
+      ],
+      "verification_notes": "Cross-referenced from observations.json (DOR-H18, ref 55250184158): Omega watch, 3 additional watches, and 3 solid gold harp-shaped civic medals stolen 11-14 Dec 2025; open appeal, unrecovered."
+    },
+    {
+      "case_id": "SURV-61",
+      "title": "Ferndown (Dorset) Named WWI Medals Dwelling Theft (EXP-DOR-01)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2026-06-23",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 184,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Ferndown",
+        "region": "Dorset",
+        "lat": 50.8022,
+        "lon": -1.8906
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.bournemouthecho.co.uk/news/26645926.man-arrested-wwi-medal-theft-ferndown-home/"
+      ],
+      "publication_dates": [
+        "2026-10-17"
+      ],
+      "verification_notes": "Cross-referenced from corpus_expansion.json (EXP-DOR-01, ref 55260124766): named WWI medals stolen 23-30 Jun 2026; suspect arrested and released under investigation, medals unrecovered."
+    },
+    {
+      "case_id": "SURV-62",
+      "title": "Callington (Cornwall) War Medals Burglary Series (EXP-COR-01)",
+      "cohort": "primary_2005_2026",
+      "jurisdiction": "UK",
+      "theft_date": "2026-09-19",
+      "theft_date_precision": "exact",
+      "event_date": "2026-12-24",
+      "event_date_precision": "right_censored",
+      "elapsed_days": 96,
+      "event_observed": 0,
+      "outcome_subtype": "unresolved",
+      "recovery_channel": "unresolved",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Callington",
+        "region": "Cornwall",
+        "lat": 50.5026,
+        "lon": -4.3134
+      },
+      "recovery_location": null,
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Unresolved (right-censored 2026-12-24).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://news.devon-cornwall.police.uk/news-article/fe8f47d3-58c2-f111-9da0-6045bdd24049"
+      ],
+      "publication_dates": [
+        "2026-09-25"
+      ],
+      "verification_notes": "Cross-referenced from corpus_expansion.json (EXP-COR-01, ref 50260251873): war medals stolen during unoccupied-home burglary spree starting 19 Sep 2026; open appeal, unrecovered."
+    },
+    {
+      "case_id": "SURV-C01",
+      "title": "Accrington 1969 WWII Medals Spotted at London Auction House After 55 Years",
+      "cohort": "pre_2005_cold_case",
+      "jurisdiction": "UK",
+      "theft_date": "1969-07-01",
+      "theft_date_precision": "year_midpoint",
+      "event_date": "2024-12-01",
+      "event_date_precision": "month_midpoint",
+      "elapsed_days": 20242,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "specialist_auction_dealer",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Accrington",
+        "region": "Lancashire",
+        "lat": 53.7534,
+        "lon": -2.3638
+      },
+      "recovery_location": {
+        "town": "Central London",
+        "region": "London",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "recovery_distance_km": 291.76,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Accrington to London auction house (~289 km SSE).",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.lancashiretelegraph.co.uk/news/24782104.family-reunited-war-medals-stolen-accrington/",
+        "https://www.lancs.live/news/lancashire-news/family-finds-grandfathers-stolen-war-30546904"
+      ],
+      "publication_dates": [
+        "2024-12-10",
+        "2024-12-10"
+      ],
+      "verification_notes": "Pre-2005 cold-case sensitivity exemplar: named WWII medals stolen in 1969 Accrington burglary surfaced 55 years later (Dec 2024) in a London auction catalogue and were recovered via police/auctioneer cooperation."
+    },
+    {
+      "case_id": "SURV-C02",
+      "title": "Rotherham 1894 Royal Humane Society Gallantry Medal Resurfaced at Spink London",
+      "cohort": "pre_2005_cold_case",
+      "jurisdiction": "UK",
+      "theft_date": "1974-07-01",
+      "theft_date_precision": "year_midpoint",
+      "event_date": "1987-07-01",
+      "event_date_precision": "year_midpoint",
+      "elapsed_days": 4748,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "specialist_auction_dealer",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Rotherham",
+        "region": "South Yorkshire",
+        "lat": 53.4326,
+        "lon": -1.3635
+      },
+      "recovery_location": {
+        "town": "Central London",
+        "region": "London",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "recovery_distance_km": 229.85,
+      "domestic_uk_distance_eligible": true,
+      "distance_note": "Rotherham to Spink London (~231 km SSE); later sold again at Noonans in 2011 and returned to family in 2025.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.edp24.co.uk/news/25217900.familys-medal-stolen-1970s-made-surprise-return/"
+      ],
+      "publication_dates": [
+        "2025-06-05"
+      ],
+      "verification_notes": "Pre-2005 cold-case sensitivity exemplar: named 1894 gallantry medal stolen in 1974 Rotherham burglary; first resurfaced in specialist London auction trade (Spink) in 1987 (~13 years later), resold via Noonans in 2011, and traced back to family in 2025."
+    },
+    {
+      "case_id": "SURV-C03",
+      "title": "Gloucester Falklands Veteran Medals Resurfaced via Online Specialist Listing After 39 Years",
+      "cohort": "pre_2005_cold_case",
+      "jurisdiction": "UK",
+      "theft_date": "1984-09-15",
+      "theft_date_precision": "month_midpoint",
+      "event_date": "2023-11-10",
+      "event_date_precision": "exact",
+      "elapsed_days": 14300,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "online_marketplace",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Gloucester",
+        "region": "Gloucestershire",
+        "lat": 51.8642,
+        "lon": -2.2382
+      },
+      "recovery_location": {
+        "town": "Gloucester",
+        "region": "Gloucestershire",
+        "lat": 51.8642,
+        "lon": -2.2382
+      },
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Online listing provenance location not disclosed; distance_verified=False.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.itv.com/news/westcountry/2023-11-10/falklands-veteran-has-medals-returned-to-him-after-nearly-40-years"
+      ],
+      "publication_dates": [
+        "2023-11-10"
+      ],
+      "verification_notes": "Pre-2005 cold-case sensitivity exemplar: named Falklands War medals stolen in Sep 1984 Gloucester burglary; resurfaced online via militaria trade nearly 40 years later and returned to veteran in Nov 2023."
+    },
+    {
+      "case_id": "SURV-C04",
+      "title": "UK Stolen Rolex Cellini Flagged at UK Auction House After 25 Years via Watch Register",
+      "cohort": "pre_2005_cold_case",
+      "jurisdiction": "UK",
+      "theft_date": "1994-06-15",
+      "theft_date_precision": "year_midpoint",
+      "event_date": "2019-01-15",
+      "event_date_precision": "month_midpoint",
+      "elapsed_days": 8980,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "specialist_auction_dealer",
+      "item_category": "watches_only",
+      "named_or_engraved": false,
+      "publicity_tier": "regional_local",
+      "theft_location": {
+        "town": "Central London",
+        "region": "London",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "recovery_location": {
+        "town": "Central London",
+        "region": "London",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "recovery_distance_km": null,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "UK town pair unspecified in Watch Register 10-Year Report; distance_verified=False.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.watchpro.com/cloud/2024/03/14/The-Watch-Register-10-year-report.pdf"
+      ],
+      "publication_dates": [
+        "2024-03-14"
+      ],
+      "verification_notes": "Pre-2005 cold-case sensitivity exemplar from The Watch Register 10-Year Report (Mar 2024): Rolex Cellini stolen in UK burglary in 1994 surfaced at a UK auction house 25 years later (Jan 2019) and was intercepted via serial-number check."
+    },
+    {
+      "case_id": "SURV-C05",
+      "title": "Naik Kirpa Ram 1946 George Cross Intercepted at London Auction House (DNW/Noonans)",
+      "cohort": "pre_2005_cold_case",
+      "jurisdiction": "India_UK_Commonwealth",
+      "theft_date": "2002-06-15",
+      "theft_date_precision": "year_midpoint",
+      "event_date": "2012-10-15",
+      "event_date_precision": "month_midpoint",
+      "elapsed_days": 3775,
+      "event_observed": 1,
+      "outcome_subtype": "recovered_full_or_partial",
+      "recovery_channel": "specialist_auction_dealer",
+      "item_category": "medals_only",
+      "named_or_engraved": true,
+      "publicity_tier": "national_high_profile",
+      "theft_location": {
+        "town": "Hamirpur",
+        "region": "India",
+        "lat": 31.6862,
+        "lon": 76.5213
+      },
+      "recovery_location": {
+        "town": "Central London",
+        "region": "London",
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "recovery_distance_km": 6422.98,
+      "domestic_uk_distance_eligible": false,
+      "distance_note": "Cross-continental Commonwealth transfer (Himachal Pradesh, India to London specialist auction house, ~6,496 km); excluded from UK-domestic distance summary.",
+      "cluster_id": null,
+      "source_urls": [
+        "https://www.gov.uk/government/news/british-government-to-present-1946-george-cross-medal"
+      ],
+      "publication_dates": [
+        "2013-07-02"
+      ],
+      "verification_notes": "Pre-2005 Commonwealth cold-case sensitivity exemplar: named 1946 George Cross stolen from widow's home in Himachal Pradesh in 2002; surfaced for consignment at specialist London auction house (DNW/Noonans) ~10 years later (2012), seized via UK/Indian authorities and presented back in Jul 2013."
+    }
+  ]
+}

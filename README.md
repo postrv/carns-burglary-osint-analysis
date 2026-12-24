@@ -6,22 +6,35 @@
 > - **Crimestoppers UK (100% Anonymous):** Call **`0800 555 111`** or submit via the [Crimestoppers Anonymous Online Form](https://crimestoppers-uk.org/give-information/forms/give-information-anonymously). Crimestoppers has announced a reward of **up to £50,000** funded by Lord Ashcroft, **subject to Crimestoppers conditions** (information must be passed directly to Crimestoppers with a reward code to qualify).
 > - **Official Public Photo Reference Guide:** [find-carns-medals.pages.dev](https://find-carns-medals.pages.dev/)
 >
-> **Strict Ethical & Statistical Guardrails:** Do **not** contact sellers, place bids, handle potentially discarded items bare-handed, or conduct vigilante inquiries. Statistical proximity, similarity scores, and spatial models summarize comparative patterns in public records **only** — they **never** prove common authorship, linkage, or offender identity. See [`docs/PRIVACY_AND_ETHICS.md`](docs/PRIVACY_AND_ETHICS.md) for what was intentionally withheld from this open repository.
+> **Strict Ethical & Statistical Guardrails:** Do **not** contact sellers, place bids, handle potentially discarded items bare-handed, or conduct vigilante inquiries. Statistical proximity, similarity scores, and spatial models summarize comparative patterns in public records **only** — they **never** prove common authorship, linkage, or offender identity. Formal Bayesian clustering estimates an **80.8%–95.0% posterior probability that `DOR-15` is an unlinked singleton** relative to the 99 public baseline records. See [`docs/PRIVACY_AND_ETHICS.md`](docs/PRIVACY_AND_ETHICS.md) for what is intentionally withheld from this open repository.
 
 ---
 
 ## Why This Repository Exists
 
-This clean-room open-source repository preserves the reproducible code, verified public datasets, 300-DPI figures, and peer-reviewed methodology from an independent open-source intelligence (OSINT) and forensic-statistical review supporting lawful recovery efforts for burglary **`DOR-20261223-0165`** (`DOR-15`). It expands upon an initial frozen 115-record five-county public burglary register (`25 Dec 2021 – 24 Dec 2026`) by integrating exact town-centre WGS84 geodesics, OSRM road-network corridors, 36 months of official UK Police.uk API data, a quarantined 20-record regional expansion, primary *London Gazette* / MOD *JSP 761* forensic checks, zero-leakage case-linkage cross-validation, and an independent code & statistical peer review ([`docs/PEER_REVIEW_CHANGELOG.md`](docs/PEER_REVIEW_CHANGELOG.md)).
+This clean-room open-source repository preserves the reproducible Python code, verified public datasets, 16 publication-grade 300-DPI figures, and peer-reviewed methodology from an ongoing open-source intelligence (OSINT) and forensic-statistical investigation supporting lawful recovery efforts for burglary **`DOR-20261223-0165`** (`DOR-15`).
+
+Building on the frozen 115-record five-county baseline register (`25 Dec 2021 – 24 Dec 2026`) and Phase 2 peer-review recalibration ([`docs/PEER_REVIEW_CHANGELOG.md`](docs/PEER_REVIEW_CHANGELOG.md)), **Phase 4** ([`docs/PHASE4_ADVANCED_STATS_SUMMARY.md`](docs/PHASE4_ADVANCED_STATS_SUMMARY.md)) adds **three new real-world external datasets** (`80` property-blind Southern England residential burglary controls + ONS Table C2/Police.uk five-force denominators, `19` zero-overlap court-convicted UK residential burglary series covering `118` linked pairs, and `67` historical UK & Commonwealth medal/watch recovery cases) and **seven advanced statistical pipelines**: 120-specification curve & Shapley attribution, Reich–Porter (2015) Bayesian linkage, matched case-control randomization, ONS boundary-adjusted hierarchical MCMC, Ratcliffe aoristic 24×7 forensics, multilayer consensus networks, positive-unlabelled (PU) learning, competing-risks recovery survival analysis, and prior-robust Bayesian Value-of-Information (VoI / EVSI).
 
 ---
 
-## 1. Priority Geographic Leads & Corridor Lines of Inquiry
+## 1. Priority Geographic Leads, Lead-Robustness Stress Tests & Corridor Lines of Inquiry
 
+![120-Specification Curve Analysis & Exact Shapley Feature Attribution for DOR-15 Shortlist](figures/fig_specification_curve_linkage.png)
+
+### 1.1 Which Geographic Comparators Are Actually Robust? (120-Specification Curve & Shapley Attribution)
+Prompted by an independent 16-configuration ranking sensitivity audit (`24/24` published scores verified within `4.90 × 10⁻⁷`), we expanded lead-robustness testing into a **120-specification curve** ([`docs/ADVANCED_LINKAGE_SPEC_CURVE_PU_VOI.md`](docs/ADVANCED_LINKAGE_SPEC_CURVE_PU_VOI.md)) crossing **4 model families** (`NB-KDE`, **Reich–Porter 2015 Bayesian Linkage**, `L2 Logistic`, `Space+Time Only`) × **4 training-series holdouts** × **3 distance metrics** (town-centre WGS84 geodesic, exact `76 × 76` symmetrized OSRM driving km, 10 km grid) × **3 tool/property codings** across `96` deduplicated evidence bundles:
+
+- **West Moors (`DOR-10/11`, `18.11 km` road on A31) is the sole cross-model robust spatiotemporal comparator:** Ranks **Top-5 in `111/120` specifications (`92.5%`, median `#3.0`)** (`36/36` NB-KDE, `36/36` Reich–Porter, `12/12` Space+Time, `27/36` L2 Logistic), `16/16` in the base sensitivity audit (`#2–#4` across all calendar-day bounds), **`99.3%–100%` co-clustered** with `DOR-15` in consensus networks, and elevated to **`#2`** by both `nnPU` and Bagging PU.
+- **Stalbridge Nov (`DOR-14`, `47.85 km` road / `51.6 min`) is highly model- and series-sensitive:** Ranks **Top-5 in only `62/120` specifications (`51.7%`, median `#5.0`, max `#23`; `0/36` under L2 Logistic)**, collapsing whenever cross-town series `BH` is omitted (space LLR drops from `−1.076` to `−3.192`), excluded from `DOR-15`'s Poole–East Dorset consensus network community (`2.3%–5.7%`), and demoted to **`#8–#9`** under PU learning.
+- **Penn Hill (`DOR-07`) & Canford Heath East (`DOR-06`):** `DOR-06` reaches Top-5 in `97/120` (`80.8%`), while `DOR-07` (`78/120`, `65.0%`) collapses to `#84` once coarse grinder matching is removed (it concerned bicycle security).
+- **Exact 32-Coalition Shapley Proof of What Drives the Shortlist:** On `NB-KDE`, **`Time` (`+24.9` to `+25.3` ranks)** and **`Space` (`+6.8` to `+26.8` ranks)** explain the entire Top-5. **`Property` is strictly negative for every single Top-5 comparator** (`DOR-14 −7.65`, `DOR-06 −8.63`, `DOR-07 −6.16`, `DOR-10/11 −1.16`), and positive *only* for **`DOR-H11`** (Winterborne Houghton *Breitling SAS 138 Seawolf*, `+6.16`, swamped by `Time −25.38` so it lands `0/120` Top-5).
+- **Bayesian Singleton Posterior (`Reich–Porter 4-Chain CRP Gibbs MCMC`, `max R̂ = 1.0007`, `ESS > 4,400`):** The posterior probability that `DOR-15` is an **unlinked singleton** relative to the 99 public records is **`95.0%`** ($\pi_0=0.002$), **`88.4%`** ($\pi_0=0.005$), and **`80.8%`** ($\pi_0=0.010$); even the highest-probability bundle (`West Moors`) reaches only **`1.7%–8.0%`** (`DOR-14`: `1.2%–3.3%`).
+
+### 1.2 Exact Road-Network Geometry & Trunk Corridors Radiating From Poole
 ![Five-County Geodesic Distribution, 10 km Grid Audit & Trunk-Road Proximity](figures/fig_spatial_corridors.png)
 
-### 1.1 Exact Road-Network Geometry & Trunk Corridors Radiating From Poole
-Auditing the initial baseline register's rounded 10 km grid against verified town-centre WGS84 coordinates across **99 localities** ([`data/deep_analysis/geocoded_towns.json`](data/deep_analysis/geocoded_towns.json)) revealed a **3.41 km MAE** (RMSE `4.19 km`, max `11.90 km`) and a **`−2.07 km` systematic downward compression around Poole** (collapsing Bournemouth `7.28 km → 0.0 km` and misclassifying 11.4%–15.8% of pairs near 20/30/50 km boundaries). Across Southern England, verified OSRM driving routes exceed straight-line geodesics by a median factor of **`1.29×`** (IQR `1.23–1.39×`).
+Auditing the baseline register's rounded 10 km grid against verified town-centre WGS84 coordinates across **99 localities** ([`data/deep_analysis/geocoded_towns.json`](data/deep_analysis/geocoded_towns.json)) revealed a **3.41 km MAE** (RMSE `4.19 km`, max `11.90 km`) and a **`−2.07 km` systematic downward compression around Poole**. Verified OSRM driving routes exceed straight-line geodesics by a median factor of **`1.29×`** (IQR `1.23–1.39×`).
 
 - **Immediate Trunk-Road Access:** Poole (`DOR-15`) sits **`1.26 km`** from the **A35**, **`8.20 km`** from the **A338**, and **`8.87 km`** from the **A31**. Across the five counties, **`87.3%`** of Primary burglary appeals occur within 10 km of the 10-highway Southern England trunk network (`A31, A35, A338, A350, A38, M27, M3, A303, M4, M5`).
 - **Four Primary Egress & Investigative Corridors:**
@@ -30,21 +43,21 @@ Auditing the initial baseline register's rounded 10 km grid against verified tow
   3. **Northeastbound `A338 / A354 → A303`:** Salisbury (`47 km`), Swindon (`115 km`), Broadwell, Oxfordshire (`177.95 km` road).
   4. **Westbound `A35 → A30 / M5 / A38`:** Bridport (`65 km`), Exeter (`126 km`), Plymouth (`192 km`), East Cornwall (`203 km`).
 
-### 1.2 Critical Physical Recovery & Manufacturer Service-Centre Geography
-1. **Swatch Group UK Service Hub — Southampton (`SO15 0JA`, ~30 miles / ~50 min east via A31/M27):** The official UK Omega servicing centre lies immediately along Poole's primary eastbound corridor. Even if the distinctive white SBS caseback of the stolen **Omega Seamaster Diver 300M Co-Axial GMT (`Ref. 2539.80.00`)** is swapped onto a commercial `Ref. 2535.80.00` back, the **8-digit factory serial persists permanently on the 7 o'clock lug underside and Calibre `2628` movement**.
+### 1.3 Critical Physical Recovery & Manufacturer Service-Centre Geography
+1. **Swatch Group UK Service Hub — Southampton (`SO15 0JA`, ~30 miles / ~50 min east via A31/M27):** The official UK Omega servicing centre lies directly along Poole's primary eastbound corridor. Even if the distinctive white SBS caseback of the stolen **Omega Seamaster Diver 300M Co-Axial GMT (`Ref. 2539.80.00`)** is swapped onto a commercial `Ref. 2535.80.00` back, the **8-digit factory serial persists permanently on the 7 o'clock lug underside and Calibre `2628` movement**.
 2. **Bremont Military & Special Projects Division — Henley-on-Thames (`RG9 4GE`):** Maintains direct owner-to-serial allocation records for bespoke unit commissions; the stealth dial, bronze SBS rotor, and 5-canoe perimeter rim make every major component independently traceable at servicing.
-3. **Local Physical Discard Awareness (`Poole / BCP / A35 / A31 / A338 / A350`):** Historical UK stolen-medal recoveries include high-publicity groups discarded near transport corridors, hedgerows, waterways, and railway embankments. Public appeals to local walkers, litter-pickers, and groundskeepers should highlight the **black `D.S.O.` box, red Coronation box, black GSM box, and court-mounted rack**, advising finders **not to handle items bare-handed** and to call Dorset Police `101`.
+3. **Local Physical Discard Awareness (`Poole / BCP / A35 / A31 / A338 / A350`):** Our Phase 4 recovery-survival distance analysis (`n = 27` UK domestic pairs) proves that **dumped/tip medal recoveries occur overwhelmingly locally (median `0.0 km`, IQR `0.0–3.6 km`, Mann-Whitney `p = 0.0231` vs. all other channels at `18.5 km`)**. Public appeals to local walkers, litter-pickers, and groundskeepers should highlight the **black `D.S.O.` box, red Coronation box, black GSM box, and court-mounted rack**, advising finders **not to handle items bare-handed** and to call Dorset Police `101`.
 
-### 1.3 Open Regional Parallels vs. Documented Pre-Dec 2026 Sentenced Series *(Unlinked Context Only)*
+### 1.4 Open Regional Parallels vs. Documented Pre-Dec 2026 Sentenced Series *(Unlinked Context Only)*
 
-No confirmed investigative link exists between `DOR-15` and any prior record below. Public sentencing reports are strictly separated from open parallels and **cannot establish individual whereabouts or custodial status on 22–23 Dec 2026** (appeals, remand credit, early release, licence conditions, or uncharged co-offenders remain strictly for Dorset Police PNC verification).
+No confirmed investigative link exists between `DOR-15` and any prior record below. Public sentencing reports are strictly separated from open parallels and **cannot establish individual whereabouts or custodial status on 22–23 Dec 2026** (official Police National Computer verification is required).
 
-| Case / Group | Locality & Distance From Poole | Dates & Reported Features | Status & Operational Context |
+| Case / Group | Locality & Distance From Poole | Dates & Reported Features | Status & Phase 4 Robustness Context |
 |---|---|---|---|
-| **`DOR-H11`** *(Frozen Primary)* | Winterborne Houghton, Dorset (`24.7 km` geo) | Aug 2023 — **Breitling SAS 138 Seawolf** military special-forces watch | **Open / Unsolved.** Ranks **`#1`** on fine-grained watch/medal specificity (`S4`) among frozen records (3.4-yr lag). |
-| **`DOR-08 / DOR-14`** *(Group `ST`)* | Stalbridge, Dorset (`47.85 km` road / `51.6 min`) | Aug & 3 Nov 2026 — safes + jewellery; `DOR-14` notes evening window damage + suspicious van (`18:00–20:30`) | **Open / Unsolved.** Closest recent Dorset safe/window parallel (`#1` Combined LLR `+1.45`; with `EXP-DOR-04`, 4 Stalbridge burglaries in 11 months). |
+| **`DOR-10..13`** *(Group `WM`)* | West Moors, Dorset (`18.11 km` road on A31) | 30 Sep – 11 Oct 2026 — 4 absent-occupant homes (safe, watches, jewellery, cash) | **Open / Unsolved.** Most robust spatiotemporal comparator (`111/120 = 92.5%` Top-5; `99.3%–100%` network co-cluster; `#2` under `nnPU`; RP posterior `1.7%–8.0%`). |
+| **`DOR-H11`** *(Frozen Primary)* | Winterborne Houghton, Dorset (`24.7 km` geo) | Aug 2023 — **Breitling SAS 138 Seawolf** military special-forces watch | **Open / Unsolved.** `#1` fine-grained military-watch match (`+6.16` property Shapley), buried at `0/120` Top-5 purely by 3.4-yr age (`Time −25.38`) — review manually by item MO. |
+| **`DOR-08 / DOR-14`** *(Group `ST`)* | Stalbridge, Dorset (`47.85 km` road / `51.6 min`) | Aug & 3 Nov 2026 — safes + jewellery; `DOR-14` notes evening window damage + suspicious van (`18:00–20:30`) | **Open / Unsolved.** Fragile to model/holdout choice (`62/120 = 51.7%` Top-5; `0/36` L2 Logistic; `2.3%–5.7%` network co-cluster; `#8–#9` under `nnPU`; RP posterior `1.2%–3.3%`). |
 | **`DOR-H18`** *(Frozen Primary)* | Stalbridge, Dorset (`47.85 km` road) | 11–14 Dec 2025 — **3 solid gold harp-shaped (non-military) medals** + 4 watches incl. Omega | **Open / Unsolved.** Demoted `#1 → #11` once non-military harp medals are distinguished from British military awards. |
-| **`DOR-10..13`** *(Group `WM`)* | West Moors, Dorset (`18.11 km` road on A31) | 30 Sep – 11 Oct 2026 — 4 absent-occupant homes (safe, watches, jewellery, cash, graded Pokémon cards) | **Open / Unsolved.** Closest active A31 corridor residential cluster under Dorset CID appeal. |
 | **`EXP-OXF-01`** *(Quarantined Tier-2)* | Broadwell, Oxfordshire (`177.95 km` road) | 11 Nov 2025 (Remembrance Day) — smashed rear window while veteran away + **modern operational medals** (NI, Afghanistan, Iraq, Kosovo, ACSM, Jubilees, LSGC) | **Open / Unsolved.** Closest bordering-county MO analogue (`fine IDF = 0.308`): calendar absence + rear window smash + modern veteran medals. |
 | **`EXP-DOR-01`** *(Quarantined Tier-1A)* | Ferndown, Dorset (`15.72 km` road on A31) | 23–30 Jun 2026 — WWI medals, Victorian coins & stamps from home loft | **Open Appeal.** Closest local medal theft (non-forced theft in dwelling; unlinked). |
 | **`EXP-HAM-02 / 03`** *(Quarantined Tier-1B)* | Aldershot / Basingstoke / Hook / Farnborough (`102.5 km` M3) | 18 & 30 Nov 2026 — 5 linked **early-evening post-dusk (`16:00–21:00`)** gold/jewellery/cash burglaries | **Open / Unsolved.** Demonstrates active travelling dusk burglary crews along M3 J4–J6 weeks before `DOR-15`. |
@@ -55,51 +68,51 @@ Full geocoding, corridor, and court-citation documentation: [`docs/REGIONAL_BURG
 
 ---
 
-## 2. Statistical Methodology, Zero-Leakage Validation & What Survives Peer Review
+## 2. Phase 4 Advanced Statistical Findings: Controls, Hierarchical MCMC, Survival & VoI
 
-A core contribution of this repository is separating **robust statistical findings** from **artifacts of spatial quantization, reporting-wave confounding, validation leakage, and small-sample overfitting**. Every model was independently audited and recalibrated in Phase 2 ([`docs/PEER_REVIEW_CHANGELOG.md`](docs/PEER_REVIEW_CHANGELOG.md)).
+### 2.1 Matched Case-Control Null, ONS Boundary-Adjusted Hierarchical MCMC, Aoristic & Networks
+![Matched Case-Control Null & Bayesian Hierarchical Ascertainment Shrinkage](figures/fig_matched_case_control_hier.png)
 
-### 2.1 Multi-Scale Space-Time Clustering, Ascertainment Skew & Null Self-Excitation
-![Multi-Scale Knox Matrices, Diggle D0 & Near-Repeat Rings](figures/fig_knox_spacetime_heatmap.png)
+Using `n = 80` newly collected **property-blind ordinary residential burglary controls** across all five counties ([`data/deep_analysis/matched_controls_southern_england.json`](data/deep_analysis/matched_controls_southern_england.json); `0` overlap with frozen `observations.json`; `watch 3.8% vs 68.4%`, `medal 0.0% vs 9.2%`, `safe 1.2% vs 22.4%`) and exact **ONS `Table C2` Community Safety Partnership denominators** (`YE June 2026`) ([`docs/ADVANCED_SPATIAL_TEMPORAL.md`](docs/ADVANCED_SPATIAL_TEMPORAL.md)):
 
-- **Exact Town-Proxy Haversine Audit (`analysis.py` 30 km / 90 d Strict Screen):** Replacing the 10 km grid with exact town-centre WGS84 distances shifts observed strict pairs from **`15 → 16` Primary** ($p = 0.628 \to 0.430$) and **`17 → 18` Broad** ($p = 0.581 \to 0.411$) — confirming the baseline null result is robust to grid quantization.
-- **Why Naive Pooled Clustering Collapses (County × Year Ascertainment Waves):** Relative to five-year official police-force burglary volumes ([`data/baseline/forces.json`](data/baseline/forces.json)), appeal capture varies **`14.1×`** across forces ($p = 1.73 \times 10^{-7}$) and **`26.3×` in 2026 alone** (Dorset `3.43` vs. Avon & Somerset `0.13` per 1,000 burglaries), with **81.3%** of Hampshire appeals in 2022–2024 vs. **57.1%** of Dorset appeals in 2025–2026. Across 42 Knox cutoffs (`5–75 km × 7–180 d`, 10,000 permutations), an unstratified pooled test flags **5–7 BH-FDR cells** and Diggle $p = 0.006$, whereas **stratifying within `(county, year)` yields `0 / 42` FDR/Holm cells** (omnibus $p = 0.106$–$0.638$, Diggle $p = 0.299$, Partial Mantel $r = -0.009, p = 0.791$). One-per-source deduplication (`n = 77`) halves `0–5 km × 0–14 d` near-repeat from `2.49×` to `1.25×`.
-- **Null Highway Contrasts & Null Regional Hawkes Process:** Once the missing **A38, A350, and M4** corridors are included, within-corpus highway proximity contrasts vanish completely (Medal vs. non-Medal $p = 0.853$, Kruskal-Wallis $p = 0.943$). Continuous-time Hawkes modeling finds **zero regional self-excitation** ($\hat{\eta} = 0.018$, parametric bootstrap LRT $p = 0.479$; Homogeneous Poisson wins AIC/BIC).
+- **Matched Case-Control & Property-Blind Dilution:** Under strict causal lookback, **`5/10` (`50.0%`, `p = 0.5455`)** recent-2026 Dorset ordinary controls match or beat `DOR-15`'s Top-5 mean LLR (`control median 1.068 > 0.959`). Adding the `80` ordinary controls into the candidate pool (`N = 179`) causes property-blind controls (`watch = 0, medal = 0`) to take **`4/5` Top-5 under NB-KDE** (`#1 CTL-01` Poole 3 Dec copper/tools theft, `+5.95`) and **`5/5` Top-5 under Reich–Porter & L2 Logistic**. Across `10,000` bulletin-clustered `county × source_type` permutations, every physical/MO/spatial covariate is null (`min_hwy_km p = 0.936`, `forced_entry p = 0.482`, `window_days p = 0.460`); only `schema_richness_score` (`+0.804, q = 0.031`, reporting-detail bias) and Dec-26 alignment survive BH-FDR.
+- **ONS Table C2 Boundary Fix & 8-Model Bayesian Hierarchical MCMC (`max split-R̂ = 1.0056`, `min ESS = 1,243`):**
+  - **Out-of-County PFA Distortion:** `Bristol + South Gloucestershire` account for **`53.7%`** (`4,117/7,672`) of Avon & Somerset PFA burglaries; `Cornwall + Scilly` **`26.5%`** (`939/3,547`) of Devon & Cornwall; `Isle of Wight` **`4.7%`** (`264/5,663`) of Hampshire. Removing these territories cuts the 5-year hierarchical Dorset/Somerset capture ratio from **`10.00×` `[3.98–30.44]`** to **`3.77×` `[1.33–11.51]`** total (`6.68×` residential-only), while **2026 residential capture disparity stays stark at `19.49×` `[2.44–782.3]` (`P(>3×) = 0.960`)**.
+  - **Small-Area Partial Pooling & December Retirement:** Across 13 Dorset policing areas (36m Police.uk, `E = 6,753`), rural small-`n` appeal spikes shrink **`87%–96%`** toward `~1.8/1k` (Blandford `12.7 → 2.24`, Sherborne `10.4 → 2.20`, Stalbridge `7.9 → 2.58`). Under area-specific hierarchical NB2 seasons, the Poole-vs-North-Dorset December IRR shrinks to **`0.883` (`95% CrI [0.561, 1.123]`)**, formally retiring any December-surge claim.
+  - **Open-Data Quality Flag:** Cross-checking 36-month Police.uk sums against ONS `Table P1` caught a confirmed missing-upload anomaly in **`Hampshire 2025-08`** (`87` total / `0` in Southampton, Portsmouth, Basingstoke vs. `~480/mo` normal) and a partial upload in **`Devon & Cornwall 2023-11`** (`158`).
+- **Ratcliffe Aoristic 24×7 Forensics & Multilayer Consensus Networks:** Propagating exact `[start, end]` intervals across `2,000` Monte Carlo draws ([`fig_aoristic_temporal_signature.png`](figures/fig_aoristic_temporal_signature.png)) drops Primary Homes (`n = 28`) circadian clustering to null (`Rayleigh med p = 0.247`), whereas matched ordinary controls (`n = 60`) peak sharply post-dusk (`17:00–19:59`, `p = 0.00395`); `DOR-15` overlaps both identically (`cos = 0.763` vs `0.740`). Across `300` Louvain runs vs `200` configuration-model nulls ([`fig_network_communities.png`](figures/fig_network_communities.png)), modularity is invariant to bulletin deduplication (`Q = 0.330 → 0.329`, `Z = 34.8`), and **`12/38` (`31.6%`)** of `DOR-15`'s extended community peers are ordinary matched controls (`CTL-01` at `100%`).
 
-### 2.2 Zero-Leakage Incident-Disjoint Case Linkage Triage (`0.0%` Overlap)
-![Zero-Leakage Incident-Disjoint Case Linkage Validation](figures/fig_cla_roc_validation.png)
+### 2.2 19-Series Independent External Validation, Prospective Ceiling & Positive-Unlabelled (PU) Learning
+![Independent 19-Series External Validation & Positive-Unlabelled Learning Robustness](figures/fig_prospective_validation_pu.png)
 
-Rebuilding Module 2 with **strict Zero-Leakage Incident-Disjoint Cross-Validation** (`K=3` Benchmark / `K=4` Extended × 50 repeated splits; holding out complete series **and** background incidents so `0.0%` of evaluation pairs touch any training/calibration incident; renaming `"same site"` → `"same premises type"`) exposes severe **operational-window compression**:
+- **Empirical Prospective Observability Ceiling (`19` Zero-Overlap Convicted UK Series, `72` Incidents, `118` Pairs):** Auditing [`data/deep_analysis/independent_linked_series.json`](data/deep_analysis/independent_linked_series.json) proves **`17/19` (`89.5%`)** convicted UK residential burglary series never produced a pre-linkage public appeal strictly prior to a subsequent crime (rapid `1h–15d` bursts or covert ANPR/DNA/footwear linkage); only **`2/19` (`10.5%`, `6/118 = 5.1%` pairs: `IND-S01` Bournemouth/Kinson and `IND-S02` Cheshire)** were strictly prospective.
+- **External Court-Linked Generalization (Scored Once Per Series Against `179` Real Appeals):** Trained strictly on the frozen 83-record baseline, **`Reich–Porter Bayes`** achieves **`Hits@1 = 81.8%`, `Hits@5 = 90.9%`, `MRR = 0.8737`** on the `11` Native Five-County Core series (beating `Nearest-by-Distance`, `p = 0.0039`) and **`Hits@1 = 89.5%`, `Hits@5 = 94.7%`, `MRR = 0.9269`** across all `19` moat-controlled UK series — statistically significantly outperforming **both `Nearest-by-Time` (`ΔMRR = +0.236, p = 0.0214`) and `Nearest-by-Distance` (`ΔMRR = +0.360, p = 0.0004`)**.
+- **Positive-Unlabelled (PU) Contamination Audit:** Out-of-fold Elkan–Noto propensity estimation gives $\hat{c} = 0.1764$ (`[0.134, 0.229]`, implied $\hat{\pi} = 1.17\%$, SCAR caveat). Balanced logistic **`nnPU` (Kiryo et al. 2017)** outperforms standard L2 Logistic across every prevalence $\pi \in [0.2\%, 5.0\%]$ (`≤ 90 d` zero-leakage AUC `0.754 → 0.825` vs `0.745`), elevates **West Moors to `#2`**, and demotes **Stalbridge Nov to `#8–#9`**, while PU-Bayes, Spy-PU, and 5 latent-positive What-Ifs confirm global rank stability (`Spearman ρ = 0.982–1.000`).
 
-| Cohort & Comparison Window | Pairs | Time Only AUC | Space Only AUC (`Hits@10`) | Combined Bayes LLR AUC (`50-Rep`) | `PR-AUC` | Combined `Hits@10` (`P@10`) | Press MO Only AUC |
-|---|---:|---:|---|---:|---:|---:|---:|
-| **Benchmark · All Pairs** (`7` links) | 3,403 | 0.9727 | 0.8915 (`0.80`) | **0.9866** | 0.1851 | `1.89 / 7` (`18.9%`) | 0.4791 |
-| **Benchmark · `≤ 180 d`** (`7` links) | 604 | 0.8447 | 0.8789 (`2.86`) | **0.9289** | 0.1870 | `1.89 / 7` (`18.9%`) | 0.4816 |
-| **Benchmark · `≤ 90 d`** (`7` links) | 315 | **0.6990** | **0.8697 (`4.00 / 7`)** | **0.8785** | 0.1972 | **`2.03 / 7` (`20.3%`)** | **0.4756** |
-| **Extended · All Pairs** (`8` links, +`TS`) | 5,356 | 0.9740 | 0.7942 (`0.53`) | **0.9890** | 0.1533 | `1.43 / 8` (`14.3%`) | 0.4776 |
-| **Extended · `≤ 180 d`** (`8` links) | 1,001 | 0.8601 | 0.7881 (`1.90`) | **0.9413** | 0.1537 | `1.43 / 8` (`14.3%`) | 0.4809 |
-| **Extended · `≤ 90 d`** (`8` links) | 526 | **0.7319** | **0.7860 (`3.33 / 8`)** | **0.8977** | 0.1583 | **`1.43 / 8` (`14.3%`)** | **0.4778** |
+### 2.3 Bifurcated Recovery-Survival & Competing-Risks Clock (`n = 62` Primary `2005–2026`)
+![Recovery Survival Kaplan-Meier & Aalen-Johansen Competing-Risks CIFs](figures/fig_recovery_survival_km_cif.png)
 
-**Key Methodological Findings:**
-- Inside a realistic `≤ 90 d` triage window, **Time Only drops to `AUC 0.699` (`0.00/7` Hits@10)**, **Space Only achieves the highest top-10 local hit rate (`4.00/7`, `P@10 = 40%`, `PR-AUC = 0.297`)**, and **press-reported MO carries zero positive linkage signal (`AUC = 0.476`, `0/8` overlap)** because brief public appeals systematically omit entry tools and MO details. With only 7–8 labelled links across 3–4 series, CLA scores support **exploratory triage ranking only**, never calibrated linkage probabilities.
-- **Hybrid Archetype & Baseline Coding Audits:** Across Primary (`N = 79`), `watch / taken` and `safe / taken` are strongly mutually exclusive (`OR = 0.04, q < 0.0001`), and `0/54` Primary Homes mention an `angle grinder`, making `DOR-15` a structural boundary hybrid under EM Latent Class Analysis (`K=3`, entropy `0.962`) and MCA (`96.4%` Benzécri Dim 1–2). Meanwhile, baseline audit confirmed that `prepare.py` lines 73–75 wrongly suppressed reported `forced entry` on `DOR-07` (whereas `HAM-H30`'s `"jewellery box"` alone does not establish confirmed jewellery theft), and Stalbridge tests (`0.0143` fixed Dorset; `0.2143` single-bundle `SJ`; `0.4551` 17 non-ubiquitous pairs; `0.9390` all 18 pairs) represent distinct statistical questions showing `DOR-08`/`DOR-14`'s shared traits are compatible with chance co-occurrence.
+Analysing `62` documented modern-era (`2005–2026`) UK & Commonwealth medal and military/luxury watch thefts (`32` recovered/resurfaced, `30` right-censored at `2026-12-24`; `+5` pre-2005 cold cases; `DOR-15` strictly excluded) ([`docs/RECOVERY_SURVIVAL_COMPETING_RISKS.md`](docs/RECOVERY_SURVIVAL_COMPETING_RISKS.md)):
 
-### 2.3 Descriptive Solstice Twilight & Official 36-Month Police.uk NB2 Volume Sensitivity
-![Circadian Polar Clock, Sunset Alignment & Primary Homes Contrast](figures/fig_circadian_twilight.png)
-![Monthly Appeals, Null Hawkes & Police.uk 36-Month NB2 Sensitivity](figures/fig_seasonality_hawkes.png)
+- **Front-Loaded Heavy-Tailed Hazard:** Constant-hazard Exponential recovery is decisively rejected (`ΔAICc = 41.90`, Weibull LRT $\chi^2 = 40.46, p = 2.00 \times 10^{-10}$, Weibull $k = 0.445$ `[0.352, 0.583]`). Heavy-tailed **Log-Normal** ranks `#1` by AICc across every structural subset and unobserved-theft bias multiplier (`ρ = 1× → 10×`).
+- **Stark Competing-Risks Divergence Between Medals & Watches (`OR = 36.7, Fisher p = 0.00098`; `2×5 χ² = 12.44, p = 0.0144`):**
+  - **Watches (`watches_only`):** **`100%` (`13/13`) of primary recoveries occurred inside `≤ 365 days`** — `76.9%` via **pawnshops/jewellers** (`median 61d`) and **police raids/seizures** (`median 81d`), and **`0%` ever dumped**.
+  - **Medals (`medals_only`):** **`68.8%` (`11/16`) recovered via local discard/tips (`37.5%`, UK median `0.0 km` vs `18.5 km` all other channels, Mann-Whitney `p = 0.0231`) and online marketplaces (`31.3%`, median `532.5 days`, `0.0%` CIF through Day 90)**, continuing through Years 1–6+ and multi-decade specialist auctions.
+- **Operational Clock & Bias Guardrail:** Zero live eBay/Vinted/Gumtree listings in Days 1–90 is **empirically normal** for stolen medals (`0.0%` CIF through Day 90). Unadjusted public-source survival curves (`39.3%` at 1 yr / `47.6%` at 3 yr) attenuate sharply under `10×` silent non-recovery underreporting (`7.4%` / `9.0%`) ([`fig_recovery_hazard_distance.png`](figures/fig_recovery_hazard_distance.png)) and must never be quoted as unconditional recovery probabilities for `DOR-15` — while the bifurcated channel clock (`0–12m` watch registry/pawn/seizure push; `10–90d` Poole/BCP/A31 local discard & Crimestoppers awareness; indefinite `4m–60m+` online/auction alerts for medals) remains invariant.
 
-- **Descriptive Solstice Twilight (`Poole, 22 Dec 2026`):** Exact NOAA ephemeris gives sunset **`16:05 GMT`** and civil dusk **`16:45 GMT`** (`DOR-15`'s 18 h 15 m overnight window `16:00–10:15` spans `88.0%` astronomical darkness). While all-premises clock windows show post-dusk enrichment (`Primary n = 40`: `RR = 1.66×`, $p = 0.055$; `Broad n = 52`: `RR = 1.74×`, $p = 0.014$), **Primary Homes Only (`n = 26`) is non-significant (`RR = 1.42×, p = 0.422`)**. An 18 h 15 m overnight window starting near sunset is **purely descriptive and cannot establish actual entry hour or offender intent**.
-- **Official 36-Month Police.uk NB2 GLMs (`2023-11` to `2026-10` — `6,753` Dorset, `4,411` BCP, `1,402` Poole; Stalbridge 1-mi exact `3 vs 6`):**
-  - Multi-year trends decline (`−12.7%/yr` Dorset, $p < 0.0001$; `−9.1%/yr` Poole, $p = 0.010$); `70.8%` of Poole burglaries and `79.8%` of North Dorset Rural burglaries closed with *"No suspect identified"*.
-  - **Like-for-Like June–October Poole Totals:** **`249` (2024) → `151` (2025) → `209` (2026)** (`+38.4%` YoY vs. the low 2025 trough, yet **`−16.1%` below 2024**).
-  - **Fragile December Interaction (Only 3 Decembers Observed):** Poole vs. North Dorset NB2 gives `p = 0.0403` under a shared annual harmonic, **but collapses to `p = 0.1165` (NS) with area-specific seasonal cycles** and **`p = 0.0654–0.1273` (NS)** across all three Leave-One-December-Out fits — **not an established regional December effect**.
+### 2.4 Prior-Robust Bayesian Value-of-Information (VoI / EVSI) Across 1,000 Simplex Draws
+![Prior-Robust Bayesian Value-of-Information & EVSI Across Prior Simplex and Likelihood Perturbations](figures/fig_prior_robust_voi_evsi.png)
 
-### 2.4 Non-Probabilistic Scene-Fact Matrix, Assumption Sensitivity & Qualitative Priorities
-![Non-Probabilistic ACH Matrix, Assumption-Sensitivity Audit & Qualitative Priorities](figures/fig_bayesian_ach_search_allocation.png)
+Eliminating arbitrary point priors altogether, Method 7 integrates Expected Information Gain $I(H; U_k)$ (bits) and Expected Value of Sample Information (EVSI) across **1,000 Dirichlet prior-simplex draws and `±25%` conditional likelihood perturbations**, exposing a sharp, prior-invariant decoupling:
 
-Speculative offender-motive percentages and hand-assigned search-budget shares were removed following peer review because omitting a single unestimable term (`0/54` grinder press mentions) or halving overlapping weights shifts hypothetical `H2` weights by **25.5–39.2 percentage points** (`93.7% → 72.4% / 75.4% / 54.5%`). Instead, [`docs/CASE_LINKAGE_AND_ACH_AUDIT.md`](docs/CASE_LINKAGE_AND_ACH_AUDIT.md) provides:
-1. **Five Police-Only Scene Discriminators (`U1–U5`):** (1) whether comparable non-medal valuables were bypassed, (2) exact angle-grinder target (heavy safe vs. entry security vs. none), (3) CCTV/ANPR direct single-house approach vs. multi-property prowling, (4) concealed storage breach vs. open display, and (5) same-night neighbouring Poole offences.
-2. **Qualitative Time-Phased Priority Tiers (`P0–P3`):** Continuous **`P0`** stolen-property & trade registry coverage (supported by Watch Register 2025 telemetry: `35%` located in 0–6m, `15%` 6–12m, `50%` >12m across 1,375 located watches), continuous **3-hour** marketplace monitoring (`eBay UK` priority + verified matcher/change-tracking upgrades in [`monitoring/public_search_spec.json`](monitoring/public_search_spec.json)), local corridor discard awareness, and longer-horizon auction/international watch coverage.
+- **Problem A (Offender Motive / Line-of-Inquiry):** **`U3` CCTV/ANPR pre-recon (`0.381 bits`, Top-3 `90%`)**, **`U6` forensic DNA/footwear cross-hit (`0.369 bits`, Top-3 `90%`)**, and **`U2` room/item selectivity (`0.368 bits`, Top-3 `84%`)** dominate `U1/U7/U5/U4` in `86%–100%` of joint draws (`U3 + U6 = 0.837 bits`; `U4` serial match gives `0.002 bits`).
+- **Problem B (Asset-Recovery Allocation):** Complete inversion — **`U5` disposal sighting (`0.700 bits`, `EVSI 0.198`, dominates `98%–100%`)** and **`U4` serial/hallmark provenance lock (`0.261 bits`, `74%–96%`)** dominate, with **`U6` DNA/footwear cross-hit (`0.148 bits`)** serving as the **sole cross-problem bridge**.
+
+### 2.5 Foundational Phase 2 Zero-Leakage Baselines Retained & Verified
+All Phase 2 peer-reviewed baselines remain intact and reproducible alongside Phase 4:
+- **Multi-Scale Space-Time Null & Ascertainment Confounding** ([`fig_knox_spacetime_heatmap.png`](figures/fig_knox_spacetime_heatmap.png), [`docs/SPATIOTEMPORAL_FORENSICS.md`](docs/SPATIOTEMPORAL_FORENSICS.md)): Exact town-proxy Haversine shifts strict `30 km / 90 d` pairs `15 → 16` Primary (`p = 0.430`) and `17 → 18` Broad (`p = 0.411`); `(county, year)`-stratified Knox yields `0/42` FDR cells (`Diggle p = 0.299`, Partial Mantel `r = -0.009`), null highway contrasts (`p = 0.853`), and null regional Hawkes self-excitation (`p = 0.479`).
+- **Zero-Leakage Incident-Disjoint Case Linkage CV (`0.0%` Overlap)** ([`fig_cla_roc_validation.png`](figures/fig_cla_roc_validation.png), [`docs/CASE_LINKAGE_AND_ACH_AUDIT.md`](docs/CASE_LINKAGE_AND_ACH_AUDIT.md)): Inside `≤ 90 d` (`315` benchmark pairs, `7` links), `Time Only` drops to `AUC 0.699` (`0.00/7` Hits@10), `Space Only` achieves `AUC 0.870` (`4.00/7` Hits@10), `Combined Bayes LLR` achieves `AUC 0.879` (`2.03/7` Hits@10), and press `MO Only` is null (`AUC 0.476`).
+- **Descriptive Solstice Twilight & 36-Month Police.uk NB2 Sensitivity** ([`fig_circadian_twilight.png`](figures/fig_circadian_twilight.png), [`fig_seasonality_hawkes.png`](figures/fig_seasonality_hawkes.png)): Poole 22 Dec sunset `16:05 GMT` / civil dusk `16:45 GMT`; Primary Homes post-dusk `p = 0.422` (NS); like-for-like Jun–Oct Poole totals `249 (2024) → 151 (2025) → 209 (2026)` (`+38.4%` YoY vs 2025 trough, `−16.1%` vs 2024); NB2 December interaction collapses `p = 0.0403 → 0.1165` under area-specific cycles (`LODO p = 0.065–0.127`).
 
 ---
 
@@ -131,38 +144,44 @@ Speculative offender-motive percentages and hand-assigned search-budget shares w
 .
 ├── README.md                                  # Flagship geographic, statistical & forensic overview
 ├── LICENSE                                    # MIT (code) / CC BY 4.0 (docs/figures) / OGL v3.0 notices
-├── requirements.txt                           # Python 3.10+ dependencies
+├── requirements.txt                           # Python 3.10+ scientific stack dependencies
 ├── data/
 │   ├── baseline/                              # Frozen 115-record five-county register, forces & towns
 │   ├── stalbridge/                            # Stalbridge & Poole baseline sensitivity data & results
-│   └── deep_analysis/                         # Verified WGS84 geocodes, Police.uk 36m API, sanitized OSINT JSONs
+│   └── deep_analysis/                         # WGS84 geocodes, Police.uk 36m API, 80 matched controls,
+│                                              # 19 convicted series, 67 survival cases & 76x76 OSRM cache
 ├── scripts/
 │   ├── README.md                              # Script execution & reproducibility guide
 │   ├── baseline/                              # Frozen five-county baseline pipeline & verifier
 │   ├── stalbridge/                            # Stalbridge & Poole exact conditional & benchmark scripts
 │   └── deep_analysis/
-│       ├── spatial_temporal.py                # Pillars 1–4 spatiotemporal, twilight, Hawkes & Police.uk NB2 GLMs
-│       ├── case_linkage.py                    # Modules 1–5 baseline audit, zero-leakage CLA & ACH sensitivity
-│       └── public_audit.py                    # Standalone OPSEC, link integrity & Tier-3 raw-data replication gate
-├── results/
-│   ├── spatial_temporal_results.json          # Deterministic spatiotemporal & NB2 GLM outputs
-│   ├── case_linkage_results.json              # Deterministic zero-leakage CLA & ACH outputs
-│   └── public_verification_log.json           # Pre-publish OPSEC, link & Tier-3 replication ledger
-├── figures/                                   # 8 standalone-regenerated 300-DPI PNG statistical figures
+│       ├── spatial_temporal.py                # Core spatiotemporal, twilight, Hawkes & Police.uk NB2 GLMs
+│       ├── case_linkage.py                    # Core baseline audit, zero-leakage CLA & ACH sensitivity
+│       ├── advanced_spatial_temporal.py       # Phase 4: Matched controls, 8 MCMC models, aoristic & networks
+│       ├── advanced_linkage_voi.py            # Phase 4: 120-spec curve, Reich-Porter, 19-series, PU & VoI
+│       ├── recovery_survival.py               # Phase 4: KM, Aalen-Johansen CIFs, hazard MLE & UK distances
+│       └── public_audit.py                    # Standalone OPSEC, link, 16-PNG & Tier-3 raw-data audit gate
+├── results/                                   # Deterministic JSON outputs & public_verification_log.json
+├── figures/                                   # 16 standalone-regenerated 300-DPI PNG statistical figures
 ├── monitoring/
 │   └── public_search_spec.json                # Public-safe 3-hour monitoring & matcher gap specification
 └── docs/
-    ├── EXECUTIVE_SUMMARY.md                   # Unified peer-reviewed synthesis
+    ├── PHASE4_ADVANCED_STATS_SUMMARY.md       # Consolidated Phase 4 statistical & operational synthesis
+    ├── PHASE4_CORPUS_PROVENANCE.md            # Matched controls, ONS C2 fix, Police.uk & 19-series provenance
+    ├── ADVANCED_SPATIAL_TEMPORAL.md           # Matched case-control, hierarchical MCMC, aoristic & networks
+    ├── ADVANCED_LINKAGE_SPEC_CURVE_PU_VOI.md  # 120-spec curve, Reich-Porter, prospective validation, PU & VoI
+    ├── RECOVERY_SURVIVAL_COMPETING_RISKS.md   # Right-censored survival, competing risks & reporting-bias audit
+    ├── EXECUTIVE_SUMMARY.md                   # Phase 2 peer-reviewed unified synthesis
     ├── ARTIFACT_IDENTIFICATION_GUIDE.md       # Complete 11-medal & 2-watch visual/Gazette guide
     ├── REGIONAL_BURGLARY_OSINT.md             # Regional parallels, corridors, Police.uk & anonymized court annex
-    ├── SPATIOTEMPORAL_FORENSICS.md            # Full spatiotemporal, twilight, Hawkes & NB2 report
-    ├── CASE_LINKAGE_AND_ACH_AUDIT.md          # Full baseline audit, zero-leakage CLA & ACH report
+    ├── SPATIOTEMPORAL_FORENSICS.md            # Core spatiotemporal, twilight, Hawkes & NB2 report
+    ├── CASE_LINKAGE_AND_ACH_AUDIT.md          # Core baseline audit, zero-leakage CLA & ACH report
     ├── RECOVERY_TYPOLOGY_AND_MONITORING_SPEC.md # 28-case typology, aggregate audit & matcher engineering
     ├── PEER_REVIEW_CHANGELOG.md               # Transparent Phase 1 -> Phase 2 peer-review remediation log
     └── PRIVACY_AND_ETHICS.md                  # Clean-room withholding disclosure & ethical guardrails
 ```
 
-### Reproduce Every Result & Figure Locally
+### Reproduce Every Result & Figure Locally (100% Offline)
 ```bash
 python3 -m pip install -r requirements.txt
 
@@ -170,10 +189,15 @@ python3 -m pip install -r requirements.txt
 python3 scripts/baseline/verify.py
 python3 scripts/stalbridge/verify.py
 
-# 2. Regenerate all deep-analysis JSON outputs & 8 300-DPI figures (deterministic seed 20261224)
+# 2. Regenerate core Phase 2 deep-analysis JSON outputs & 8 figures (seed 20261224)
 python3 scripts/deep_analysis/spatial_temporal.py
 python3 scripts/deep_analysis/case_linkage.py
 
-# 3. Run standalone OPSEC, relative-link & Tier-3 raw-data statistical replication gate
+# 3. Regenerate Phase 4 advanced statistics, survival & VoI JSON outputs & 8 figures (seed 20261224)
+python3 scripts/deep_analysis/advanced_spatial_temporal.py
+python3 scripts/deep_analysis/advanced_linkage_voi.py
+python3 scripts/deep_analysis/recovery_survival.py
+
+# 4. Run standalone OPSEC, relative-link, 16-PNG & Tier-3 raw-data statistical replication gate
 python3 scripts/deep_analysis/public_audit.py
 ```

@@ -1,0 +1,4285 @@
+{
+  "metadata": {
+    "schema_version": "1.0",
+    "generated_utc": "2026-12-24T21:00:00Z",
+    "purpose": "Independent UK court-convicted residential burglary linked series dataset (n=19 series, 72 incidents, 118 linked pairs) with strict prospective vs. retrospective audit per Astra §4.1, completely disjoint from frozen observations.json (PL, BH, FA, TS, PY, and all 115 frozen records).",
+    "counts": {
+      "total_series": 19,
+      "five_county_core_series": 11,
+      "wider_england_series": 8,
+      "total_incidents": 72,
+      "total_linked_pairs": 118,
+      "pairs_by_type": {
+        "retrospective_exact_date": 37,
+        "prospective": 6,
+        "retrospective_window": 75
+      },
+      "truly_prospective_series": 2,
+      "truly_prospective_pairs": 6,
+      "exact_day_only_series": 9
+    },
+    "empirical_prospective_observability_finding": "Exhaustive pre-linkage appeal auditing across all 19 independent convicted UK residential burglary series found that only 2/19 series (10.5%; 6/118 linked pairs = 5.1%) had a verifiable independent public police appeal published strictly before a subsequent burglary in the same series (IND-S01 Bournemouth/Kinson: 2024-11-29 appeal -> 2024-12-23 burglary, 24d lead; IND-S02 Cheshire/Northwich: 2024-09-20 & Nov 2024 appeals -> Nov 2024 & May 2025 burglaries, 43d-241d lead). The remaining 17/19 series (89.5%) were either rapid bursts (1 hour to 15 days, faster than press-appeal latency) or multi-month travelling OCGs linked covertly via ANPR, DNA, and footwear without public pre-arrest appeals on early offences. This empirically confirms Astra §4.1: public-appeal linkage models face a severe structural retrospective-vs-prospective observability gap.",
+    "strict_disjointness_verified": "Zero overlap with frozen 115-row observations.json (excluded frozen groups PL, BH, FA, TS, PY, and all 115 baseline records).",
+    "opsec_guardrail": "Anonymous series IDs (IND-S01..IND-S19) only. Zero defendant/offender names in analytical fields (official conviction URLs cited for verification only). Town-centre WGS84 coordinates only; zero residential street names or private victim names."
+  },
+  "series": [
+    {
+      "series_id": "IND-S01",
+      "region": "Dorset",
+      "in_five_county_core": true,
+      "force": "Dorset Police",
+      "linkage_basis": "court_conviction",
+      "court": "Bournemouth Crown Court",
+      "sentencing_date": "2026-02-13",
+      "sentence_summary": "Sole male offender sentenced to 6 years' imprisonment after pleading guilty to 3 dwelling burglaries and 2 counts of fraud by false representation.",
+      "post_linkage_source_url": "https://www.salisburyjournal.co.uk/news/25902973.ringwood-man-jailed-distraction-burglaries-dorset/",
+      "post_linkage_secondary_url": "https://news.dorset.police.uk/news-article/a2932fd7-a0b8-f011-9d85-6045bdd24049",
+      "post_linkage_date": "2026-03-03",
+      "incident_count": 3,
+      "linked_pairs_count": 3,
+      "has_truly_prospective_pair": true,
+      "prospective_pairs_count": 1,
+      "prospective_audit_notes": "TRULY PROSPECTIVE VERIFIED: Following Incident 2 (2024-11-25, ~09:20 UTC), Dorset Police released a CCTV appeal published by Bournemouth Echo on 2024-11-29 (24 days strictly BEFORE Incident 3 on 2024-12-23). On 2024-11-29 only Incident 2 was publicly reported (zero public mention of Incident 1, Incident 3, or offender identity). All three dates (2024-11-21, 2024-11-25, 2024-12-23) were later officially linked via Dorset Police charge notice and Feb 2026 Crown Court conviction.",
+      "incidents": [
+        {
+          "incident_id": "IND-S01-01",
+          "series_id": "IND-S01",
+          "county": "Dorset",
+          "town": "Bournemouth",
+          "lat": 50.72,
+          "lon": -1.88,
+          "incident_start": "2024-11-21",
+          "incident_end": "2024-11-21",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "distraction_burglary",
+              "daytime",
+              "elderly_victim",
+              "bank_card_fraud"
+            ],
+            "property_tags": [
+              "handbag",
+              "wallet_cards"
+            ],
+            "summary": "Distraction burglary at a bungalow in Kinson, Bournemouth (guttering-repair ruse); handbag and bank cards stolen and used fraudulently."
+          }
+        },
+        {
+          "incident_id": "IND-S01-02",
+          "series_id": "IND-S01",
+          "county": "Dorset",
+          "town": "Bournemouth",
+          "lat": 50.72,
+          "lon": -1.88,
+          "incident_start": "2024-11-25",
+          "incident_end": "2024-11-25",
+          "date_precision": "exact_day",
+          "start_hour_utc": 9.33,
+          "end_hour_utc": 9.33,
+          "premises": "Home",
+          "pre_linkage_appeal_url": "https://www.bournemouthecho.co.uk/news/24760724.cctv-appeal-elderly-woman-burgled-kinson/",
+          "pre_linkage_publication_date": "2024-11-29",
+          "pre_linkage_ref": null,
+          "is_truly_prospective": true,
+          "decision_date_public_facts": {
+            "mo_tags": [
+              "distraction_burglary",
+              "daytime",
+              "elderly_victim",
+              "bank_card_fraud"
+            ],
+            "property_tags": [
+              "wallet_cards",
+              "cash"
+            ],
+            "summary": "On 2024-11-29 Dorset Police issued a CCTV appeal for a distraction burglary at ~09:20 on 2024-11-25 in Kinson, Bournemouth (garden-fence maintenance ruse); purse and bank cards stolen, £500 withdrawn at 09:55."
+          },
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "distraction_burglary",
+              "daytime",
+              "elderly_victim",
+              "bank_card_fraud"
+            ],
+            "property_tags": [
+              "wallet_cards",
+              "cash"
+            ],
+            "summary": "Second Kinson, Bournemouth distraction burglary (~09:20, garden-fence ruse); purse/bank cards stolen and £500 withdrawn at local supermarket ATM."
+          }
+        },
+        {
+          "incident_id": "IND-S01-03",
+          "series_id": "IND-S01",
+          "county": "Dorset",
+          "town": "Bournemouth",
+          "lat": 50.72,
+          "lon": -1.88,
+          "incident_start": "2024-12-23",
+          "incident_end": "2024-12-23",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "distraction_burglary",
+              "daytime",
+              "elderly_victim",
+              "bank_card_fraud"
+            ],
+            "property_tags": [
+              "wallet_cards"
+            ],
+            "summary": "Third Kinson, Bournemouth distraction burglary (lost-football ruse) 24 days after the Nov 29 CCTV appeal; purse and bank cards stolen."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S02",
+      "region": "Cheshire",
+      "in_five_county_core": false,
+      "force": "Cheshire Constabulary",
+      "linkage_basis": "court_conviction",
+      "court": "Chester Crown Court",
+      "sentencing_date": "2025-11-11",
+      "sentence_summary": "Sole male offender sentenced to 8 years' imprisonment after pleading guilty to 11 counts of burglary, 1 attempted burglary, and 2 thefts across 14 properties (Aug 2024 – May 2025).",
+      "post_linkage_source_url": "https://www.silk1069.com/news/local-news/prolific-burglar-jailed-for-northwich-crime-spree/",
+      "post_linkage_secondary_url": "https://www.cheshire.police.uk/news/cheshire/news/articles/2025/11/prolific-burglar-jailed-for-northwich-crime-spree/",
+      "post_linkage_date": "2025-11-12",
+      "incident_count": 4,
+      "linked_pairs_count": 6,
+      "has_truly_prospective_pair": true,
+      "prospective_pairs_count": 5,
+      "prospective_audit_notes": "TRULY PROSPECTIVE VERIFIED (TWO PRE-LINKAGE APPEALS): (1) Following early-hours Hartford burglaries starting 2024-08-17, Cheshire Police released a public CCTV appeal published on 2024-09-20 (ref 24000714416) — 43 days strictly BEFORE the 2024-11-02 Cuddington burglaries and 241 days BEFORE 2025-05-19. (2) Following two Cuddington burglaries at ~01:00 on 2024-11-02, Cheshire Police issued a renewed public CCTV appeal in Nov 2024 (ref IML 1954298) — ~6 months strictly BEFORE the final 2025-05-19 offending and 2025-05-20 ANPR/footwear-linked arrest.",
+      "incidents": [
+        {
+          "incident_id": "IND-S02-01",
+          "series_id": "IND-S02",
+          "county": "Cheshire",
+          "town": "Hartford",
+          "lat": 53.24384,
+          "lon": -2.54767,
+          "incident_start": "2024-08-17",
+          "incident_end": "2024-09-19",
+          "date_precision": "narrow_window",
+          "start_hour_utc": 0.0,
+          "end_hour_utc": 4.0,
+          "premises": "Home",
+          "pre_linkage_appeal_url": "https://www.silk1069.com/news/local-news/cctv-appeal-following-northwich-burglary-series/",
+          "pre_linkage_publication_date": "2024-09-20",
+          "pre_linkage_ref": "24000714416",
+          "is_truly_prospective": true,
+          "decision_date_public_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "forced_entry"
+            ],
+            "property_tags": [
+              "personal_items"
+            ],
+            "summary": "On 2024-09-20 Cheshire Police issued a CCTV appeal for 4 early-hours burglaries in Hartford (Northwich) by a lone male wearing distinctive gloves and a backpack."
+          },
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "forced_entry"
+            ],
+            "property_tags": [
+              "tools_equipment",
+              "bicycle_ebike",
+              "electronics",
+              "personal_items"
+            ],
+            "summary": "Initial Aug–Sep 2024 Hartford early-hours burglary cluster; footwear imprint later matched to offender's Slazenger trainers."
+          }
+        },
+        {
+          "incident_id": "IND-S02-02",
+          "series_id": "IND-S02",
+          "county": "Cheshire",
+          "town": "Cuddington",
+          "lat": 53.23913,
+          "lon": -2.60013,
+          "incident_start": "2024-11-02",
+          "incident_end": "2024-11-02",
+          "date_precision": "exact_day",
+          "start_hour_utc": 1.0,
+          "end_hour_utc": 1.0,
+          "premises": "Home",
+          "pre_linkage_appeal_url": "https://www.cheshire.police.uk/news/cheshire/news/appeals/2024/10/appeal-renewed-following-northwich-burglary-series/",
+          "pre_linkage_publication_date": "2024-11-05",
+          "pre_linkage_ref": "IML 1954298",
+          "is_truly_prospective": true,
+          "decision_date_public_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "masked_balaclava",
+              "forced_entry"
+            ],
+            "property_tags": [
+              "tools_equipment"
+            ],
+            "summary": "Renewed Cheshire Police CCTV appeal (Nov 2024) for first Cuddington early-hours burglary (~01:00 on 2024-11-02); tools stolen by male in snood, gloves, and backpack."
+          },
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "masked_balaclava",
+              "forced_entry"
+            ],
+            "property_tags": [
+              "tools_equipment"
+            ],
+            "summary": "First Cuddington residential/outbuilding burglary (~01:00 on 2024-11-02); tools stolen."
+          }
+        },
+        {
+          "incident_id": "IND-S02-03",
+          "series_id": "IND-S02",
+          "county": "Cheshire",
+          "town": "Cuddington",
+          "lat": 53.23913,
+          "lon": -2.60013,
+          "incident_start": "2024-11-02",
+          "incident_end": "2024-11-02",
+          "date_precision": "exact_day",
+          "start_hour_utc": 1.0,
+          "end_hour_utc": 1.0,
+          "premises": "Home",
+          "pre_linkage_appeal_url": "https://www.cheshire.police.uk/news/cheshire/news/appeals/2024/10/appeal-renewed-following-northwich-burglary-series/",
+          "pre_linkage_publication_date": "2024-11-05",
+          "pre_linkage_ref": "IML 1954298",
+          "is_truly_prospective": true,
+          "decision_date_public_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "masked_balaclava",
+              "forced_entry"
+            ],
+            "property_tags": [
+              "tools_equipment"
+            ],
+            "summary": "Renewed Cheshire Police CCTV appeal (Nov 2024) for second Cuddington early-hours burglary (~01:00 on 2024-11-02); tools stolen."
+          },
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "masked_balaclava",
+              "forced_entry"
+            ],
+            "property_tags": [
+              "tools_equipment"
+            ],
+            "summary": "Second Cuddington residential burglary (~01:00 on 2024-11-02); tools stolen."
+          }
+        },
+        {
+          "incident_id": "IND-S02-04",
+          "series_id": "IND-S02",
+          "county": "Cheshire",
+          "town": "Davenham",
+          "lat": 53.22965,
+          "lon": -2.4909,
+          "incident_start": "2025-05-19",
+          "incident_end": "2025-05-19",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "forced_entry"
+            ],
+            "property_tags": [
+              "bicycle_ebike",
+              "tools_equipment",
+              "personal_items"
+            ],
+            "summary": "Final phase of 9-month Northwich/Davenham spree (ending 2025-05-19; child's bicycle abandoned at nearby burgled address); arrested 2025-05-20 via ANPR on Ford Connect van."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S03",
+      "region": "Dorset",
+      "in_five_county_core": true,
+      "force": "Dorset Police",
+      "linkage_basis": "court_conviction",
+      "court": "Bournemouth Crown Court",
+      "sentencing_date": "2025-07-30",
+      "sentence_summary": "Sole male offender sentenced to 4 years and 6 months' imprisonment after admitting 3 dwelling burglaries, 4 fraud counts, knife possession, and 6 further TIC burglaries (Mar 16-22, 2025).",
+      "post_linkage_source_url": "https://www.bournemouthecho.co.uk/news/25358844.prolific-burglar-jailed-four-years/",
+      "post_linkage_secondary_url": null,
+      "post_linkage_date": "2025-08-02",
+      "incident_count": 3,
+      "linked_pairs_count": 3,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only: core 3 residential offences occurred within 16 hours (Mar 12 18:50 to Mar 13 10:20 UTC) and offender was arrested 11 days later (Mar 24) via shop CCTV & Boscombe pawnshop enquiries; no pre-linkage public appeal published prior to arrest.",
+      "incidents": [
+        {
+          "incident_id": "IND-S03-01",
+          "series_id": "IND-S03",
+          "county": "Dorset",
+          "town": "Bournemouth",
+          "lat": 50.72,
+          "lon": -1.88,
+          "incident_start": "2025-03-12",
+          "incident_end": "2025-03-12",
+          "date_precision": "exact_day",
+          "start_hour_utc": 18.83,
+          "end_hour_utc": 18.83,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "dusk_early_evening",
+              "disturbed"
+            ],
+            "property_tags": [
+              "nothing_stolen"
+            ],
+            "summary": "First Bournemouth home entered around 18:50 UTC; lone resident upstairs heard voice and saw intruder, who fled."
+          }
+        },
+        {
+          "incident_id": "IND-S03-02",
+          "series_id": "IND-S03",
+          "county": "Dorset",
+          "town": "Bournemouth",
+          "lat": 50.72,
+          "lon": -1.88,
+          "incident_start": "2025-03-12",
+          "incident_end": "2025-03-12",
+          "date_precision": "exact_day",
+          "start_hour_utc": 19.08,
+          "end_hour_utc": 19.08,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "dusk_early_evening",
+              "bank_card_fraud"
+            ],
+            "property_tags": [
+              "electronics",
+              "wallet_cards",
+              "personal_items"
+            ],
+            "summary": "Second Bournemouth home entered ~15 minutes later (19:05 UTC); PlayStation, laptops, clothing, perfumes, and bank cards stolen (cards attempted at 20:50)."
+          }
+        },
+        {
+          "incident_id": "IND-S03-03",
+          "series_id": "IND-S03",
+          "county": "Dorset",
+          "town": "Bournemouth",
+          "lat": 50.72,
+          "lon": -1.88,
+          "incident_start": "2025-03-13",
+          "incident_end": "2025-03-13",
+          "date_precision": "exact_day",
+          "start_hour_utc": 8.5,
+          "end_hour_utc": 10.33,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "daytime",
+              "pawnshop_disposal"
+            ],
+            "property_tags": [
+              "electronics",
+              "handbag"
+            ],
+            "summary": "Third Bournemouth (Boscombe) home entered next morning (08:30-10:20 UTC); camera, speaker, and bag stolen and sold at a local Boscombe pawnshop."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S04",
+      "region": "Dorset & Wiltshire",
+      "in_five_county_core": true,
+      "force": "Dorset Police / Wiltshire Police",
+      "linkage_basis": "court_conviction",
+      "court": "Winchester Crown Court",
+      "sentencing_date": "2025-11-20",
+      "sentence_summary": "Sole male offender sentenced to 4 years and 8 months' imprisonment for 4 dwelling burglaries and 1 attempted burglary targeting elderly women in Bournemouth, Wimborne, and Salisbury.",
+      "post_linkage_source_url": "https://www.bournemouthecho.co.uk/news/25640815.bournemouth-burglar-posed-tradesman-steal-thousands/",
+      "post_linkage_secondary_url": "https://www.salisburyjournal.co.uk/news/25642280.burglar-targeted-elderly-salisbury-women-jailed/",
+      "post_linkage_date": "2025-11-21",
+      "incident_count": 4,
+      "linked_pairs_count": 6,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only: cross-border Bournemouth/Wimborne/Salisbury distraction offences occurred over ~15 days before CCTV-led arrest on 2025-09-10; no independent public appeal located prior to 2025-09-04.",
+      "incidents": [
+        {
+          "incident_id": "IND-S04-01",
+          "series_id": "IND-S04",
+          "county": "Dorset",
+          "town": "Bournemouth",
+          "lat": 50.72,
+          "lon": -1.88,
+          "incident_start": "2025-08-26",
+          "incident_end": "2025-08-26",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "distraction_burglary",
+              "daytime",
+              "elderly_victim"
+            ],
+            "property_tags": [
+              "cash"
+            ],
+            "summary": "Distraction burglary in Bournemouth (posing as tradesman to measure bathroom for 91-year-old resident); £400 cash stolen."
+          }
+        },
+        {
+          "incident_id": "IND-S04-02",
+          "series_id": "IND-S04",
+          "county": "Dorset",
+          "town": "Wimborne",
+          "lat": 50.804,
+          "lon": -1.978,
+          "incident_start": "2025-09-04",
+          "incident_end": "2025-09-04",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "distraction_burglary",
+              "daytime",
+              "elderly_victim"
+            ],
+            "property_tags": [
+              "cash"
+            ],
+            "summary": "Distraction burglary in Wimborne (posing as housing agency worker to 68-year-old resident); £3,500 and €500 cash stolen."
+          }
+        },
+        {
+          "incident_id": "IND-S04-03",
+          "series_id": "IND-S04",
+          "county": "Wiltshire",
+          "town": "Salisbury",
+          "lat": 51.06972,
+          "lon": -1.795,
+          "incident_start": "2025-08-26",
+          "incident_end": "2025-09-09",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "distraction_burglary",
+              "daytime",
+              "elderly_victim"
+            ],
+            "property_tags": [
+              "cash"
+            ],
+            "summary": "First Salisbury distraction burglary targeting elderly female resident living alone (plumbing-appointment ruse, cash search)."
+          }
+        },
+        {
+          "incident_id": "IND-S04-04",
+          "series_id": "IND-S04",
+          "county": "Wiltshire",
+          "town": "Salisbury",
+          "lat": 51.06972,
+          "lon": -1.795,
+          "incident_start": "2025-08-26",
+          "incident_end": "2025-09-09",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "distraction_burglary",
+              "daytime",
+              "elderly_victim"
+            ],
+            "property_tags": [
+              "cash"
+            ],
+            "summary": "Second Salisbury distraction burglary targeting elderly female resident living alone (plumbing-appointment ruse, cash search)."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S05",
+      "region": "Dorset",
+      "in_five_county_core": true,
+      "force": "Dorset Police",
+      "linkage_basis": "court_conviction",
+      "court": "Bournemouth Crown Court",
+      "sentencing_date": "2025-10-09",
+      "sentence_summary": "Sole male offender sentenced to 4 years' imprisonment after pleading guilty to 4 counts of attempted dwelling burglary and 1 count of dwelling burglary in Poole.",
+      "post_linkage_source_url": "https://www.bournemouthecho.co.uk/news/25533520.poole-burglar-handed-four-year-jail-sentence/",
+      "post_linkage_secondary_url": null,
+      "post_linkage_date": "2025-10-10",
+      "incident_count": 3,
+      "linked_pairs_count": 3,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only: offences occurred across two early-hours nights one week apart in Aug 2025 (press note: 'A week later' after Tuesday 19 Aug -> Tuesday 26 Aug 2025, correcting a typographical '16' in report); no pre-linkage public appeal published.",
+      "incidents": [
+        {
+          "incident_id": "IND-S05-01",
+          "series_id": "IND-S05",
+          "county": "Dorset",
+          "town": "Poole",
+          "lat": 50.71667,
+          "lon": -1.98333,
+          "incident_start": "2025-08-19",
+          "incident_end": "2025-08-19",
+          "date_precision": "exact_day",
+          "start_hour_utc": 0.5,
+          "end_hour_utc": 1.75,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "attempted_burglary",
+              "disturbed"
+            ],
+            "property_tags": [
+              "nothing_stolen"
+            ],
+            "summary": "Night 1 in Poole (01:30-02:45 BST = 00:30-01:45 UTC): three attempted residential entries abandoned upon spotting home CCTV."
+          }
+        },
+        {
+          "incident_id": "IND-S05-02",
+          "series_id": "IND-S05",
+          "county": "Dorset",
+          "town": "Poole",
+          "lat": 50.71667,
+          "lon": -1.98333,
+          "incident_start": "2025-08-26",
+          "incident_end": "2025-08-26",
+          "date_precision": "exact_day",
+          "start_hour_utc": 2.58,
+          "end_hour_utc": 2.58,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "attempted_burglary",
+              "forensic_countermeasure"
+            ],
+            "property_tags": [
+              "nothing_stolen"
+            ],
+            "summary": "Night 2 in Poole (~03:35 BST = 02:35 UTC): attempted door-handle entry with sleeve pulled over hand."
+          }
+        },
+        {
+          "incident_id": "IND-S05-03",
+          "series_id": "IND-S05",
+          "county": "Dorset",
+          "town": "Poole",
+          "lat": 50.71667,
+          "lon": -1.98333,
+          "incident_start": "2025-08-26",
+          "incident_end": "2025-08-26",
+          "date_precision": "exact_day",
+          "start_hour_utc": 2.0,
+          "end_hour_utc": 4.0,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "elderly_victim"
+            ],
+            "property_tags": [
+              "wallet_cards",
+              "personal_items"
+            ],
+            "summary": "Night 2 in Poole (same early hours): dwelling burglary at vulnerable resident's home; bank cards and coat stolen."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S06",
+      "region": "Hampshire",
+      "in_five_county_core": true,
+      "force": "Hampshire and Isle of Wight Constabulary",
+      "linkage_basis": "court_conviction",
+      "court": "Winchester Crown Court",
+      "sentencing_date": "2025-07-04",
+      "sentence_summary": "Sole male offender sentenced to 4 years' imprisonment after pleading guilty to dwelling burglaries in Overton and Basingstoke, going equipped, and vehicle theft.",
+      "post_linkage_source_url": "https://overtonradio.com/burglar-jailed-for-four-years-after-targeting-homes-in-basingstoke-and-overton/",
+      "post_linkage_secondary_url": "https://www.hampshire.police.uk/news/hampshire/news/news/2025/july/burglar-jailed-for-four-years-after-incidents-in-basingstoke-and-overton/",
+      "post_linkage_date": "2025-07-08",
+      "incident_count": 2,
+      "linked_pairs_count": 1,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only: 83-day separation between Overton (2025-03-11) and Basingstoke (2025-06-02 red-handed arrest); targeted search found no pre-linkage public appeal published for the March Overton burglary.",
+      "incidents": [
+        {
+          "incident_id": "IND-S06-01",
+          "series_id": "IND-S06",
+          "county": "Hampshire",
+          "town": "Overton",
+          "lat": 51.24442,
+          "lon": -1.26449,
+          "incident_start": "2025-03-11",
+          "incident_end": "2025-03-11",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "forced_entry",
+              "stolen_vehicle_used"
+            ],
+            "property_tags": [
+              "jewellery",
+              "cash"
+            ],
+            "summary": "Forced-entry dwelling burglary in Overton; jewellery and cash stolen, offender tracked on CCTV driving an Audi stolen in Basingstoke Mar 8-9."
+          }
+        },
+        {
+          "incident_id": "IND-S06-02",
+          "series_id": "IND-S06",
+          "county": "Hampshire",
+          "town": "Basingstoke",
+          "lat": 51.26283,
+          "lon": -1.0862,
+          "incident_start": "2025-06-02",
+          "incident_end": "2025-06-02",
+          "date_precision": "exact_day",
+          "start_hour_utc": 3.75,
+          "end_hour_utc": 3.75,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "masked_balaclava",
+              "burglary_tools"
+            ],
+            "property_tags": [
+              "personal_items"
+            ],
+            "summary": "Early-hours dwelling burglary in Basingstoke (~04:45 BST = 03:45 UTC); arrested at scene stealing fishing gear with screwdrivers, gloves, snood, and torch."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S07",
+      "region": "Hampshire",
+      "in_five_county_core": true,
+      "force": "Hampshire and Isle of Wight Constabulary",
+      "linkage_basis": "court_conviction",
+      "court": "Southampton Crown Court",
+      "sentencing_date": "2026-03-05",
+      "sentence_summary": "Sole male offender jailed at Southampton Crown Court after admitting 2 Southampton dwelling burglaries committed 165 days apart (Jul & Dec 2025).",
+      "post_linkage_source_url": "https://www.dailyecho.co.uk/news/25906508.one-eyed-man-burgled-two-southampton-homes-terrifying-elderly-woman/",
+      "post_linkage_secondary_url": null,
+      "post_linkage_date": "2026-03-06",
+      "incident_count": 2,
+      "linked_pairs_count": 1,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only: 165-day separation between July 17 and Dec 29, 2025; targeted search confirmed no public pre-linkage doorbell appeal was published between July and Dec 2025 (linked via fingerprint & scene forensics).",
+      "incidents": [
+        {
+          "incident_id": "IND-S07-01",
+          "series_id": "IND-S07",
+          "county": "Hampshire",
+          "town": "Southampton",
+          "lat": 50.90253,
+          "lon": -1.40419,
+          "incident_start": "2025-07-17",
+          "incident_end": "2025-07-17",
+          "date_precision": "exact_day",
+          "start_hour_utc": 0.5,
+          "end_hour_utc": 0.5,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "occupant_asleep",
+              "elderly_victim",
+              "disturbed"
+            ],
+            "property_tags": [
+              "nothing_stolen"
+            ],
+            "summary": "Early-hours entry to 78-year-old resident's home in Southampton (~01:30 BST = 00:30 UTC); fled empty-handed when confronted, leaving fingerprint on doorbell."
+          }
+        },
+        {
+          "incident_id": "IND-S07-02",
+          "series_id": "IND-S07",
+          "county": "Hampshire",
+          "town": "Southampton",
+          "lat": 50.90253,
+          "lon": -1.40419,
+          "incident_start": "2025-12-29",
+          "incident_end": "2025-12-29",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "forced_entry",
+              "window_damage",
+              "occupant_away"
+            ],
+            "property_tags": [
+              "tools_equipment"
+            ],
+            "summary": "Window jimmied open at unoccupied renovating house in Southampton; £50 of tools stolen and forensic evidence left."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S08",
+      "region": "Hampshire",
+      "in_five_county_core": true,
+      "force": "Hampshire and Isle of Wight Constabulary",
+      "linkage_basis": "court_conviction",
+      "court": "Southampton Crown Court",
+      "sentencing_date": "2026-02-23",
+      "sentence_summary": "Two offenders (one from Poole, one from New Forest) jailed for combined 8 years and 9 months (6 yrs + 2 yrs 9 mos) for early-morning Lymington burglary, 2 attempted burglaries, and thefts.",
+      "post_linkage_source_url": "https://www.bournemouthecho.co.uk/news/25894889.poole-man-among-pair-jailed-burglaries-new-forest/",
+      "post_linkage_secondary_url": null,
+      "post_linkage_date": "2026-02-27",
+      "incident_count": 2,
+      "linked_pairs_count": 1,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only: both residential offences occurred within a single 1-hour window in early hours of 2025-08-05 before immediate arrest in Pennington.",
+      "incidents": [
+        {
+          "incident_id": "IND-S08-01",
+          "series_id": "IND-S08",
+          "county": "Hampshire",
+          "town": "Lymington",
+          "lat": 50.75838,
+          "lon": -1.54269,
+          "incident_start": "2025-08-05",
+          "incident_end": "2025-08-05",
+          "date_precision": "exact_day",
+          "start_hour_utc": 1.0,
+          "end_hour_utc": 3.0,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "attempted_burglary",
+              "multiple_offenders"
+            ],
+            "property_tags": [
+              "nothing_stolen"
+            ],
+            "summary": "Attempted break-in to a residential flat in Lymington during early-hours 1-hour spree."
+          }
+        },
+        {
+          "incident_id": "IND-S08-02",
+          "series_id": "IND-S08",
+          "county": "Hampshire",
+          "town": "Lymington",
+          "lat": 50.75838,
+          "lon": -1.54269,
+          "incident_start": "2025-08-05",
+          "incident_end": "2025-08-05",
+          "date_precision": "exact_day",
+          "start_hour_utc": 1.0,
+          "end_hour_utc": 3.0,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "multiple_offenders"
+            ],
+            "property_tags": [
+              "cash",
+              "personal_items"
+            ],
+            "summary": "Residential burglary in Lymington within same 1-hour spree; cash and alcohol stolen, offenders caught nearby fleeing on stolen BMXs."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S09",
+      "region": "Avon & Somerset",
+      "in_five_county_core": true,
+      "force": "Avon and Somerset Police",
+      "linkage_basis": "court_conviction",
+      "court": "Bristol Crown Court",
+      "sentencing_date": "2026-10-07",
+      "sentence_summary": "Three offenders sentenced to combined 10 years and 5 months (4y5m, 3y, 3y) at Bristol Crown Court for coordinated car-key dwelling burglaries across Somerset and South Gloucestershire.",
+      "post_linkage_source_url": "https://www.avonandsomerset.police.uk/news/2026/10/three-jailed-for-burglary-and-car-theft/",
+      "post_linkage_secondary_url": "https://www.avonandsomerset.police.uk/news/2026/04/three-men-in-court-on-burglary-charges/",
+      "post_linkage_date": "2026-10-12",
+      "incident_count": 5,
+      "linked_pairs_count": 10,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only: targeted search of avonandsomerset.police.uk appeals found no individual pre-arrest appeals published prior to the 2026-04-08 Bristol arrests (note: Clevedon Apr 7 orange BMW M4 appeal was published 2026-04-16, after the Apr 8 arrest and not confirmed linked).",
+      "incidents": [
+        {
+          "incident_id": "IND-S09-01",
+          "series_id": "IND-S09",
+          "county": "Somerset",
+          "town": "Bathford",
+          "lat": 51.40008,
+          "lon": -2.30562,
+          "incident_start": "2026-03-01",
+          "incident_end": "2026-04-07",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "car_key_burglary",
+              "multiple_offenders",
+              "night_overnight"
+            ],
+            "property_tags": [
+              "car_keys",
+              "vehicle",
+              "cash",
+              "wallet_cards"
+            ],
+            "summary": "Car-key dwelling burglary in Bathford (B&NES/Somerset); luxury vehicle keys, vehicle, cash, and bank cards stolen."
+          }
+        },
+        {
+          "incident_id": "IND-S09-02",
+          "series_id": "IND-S09",
+          "county": "Somerset",
+          "town": "Chelwood",
+          "lat": 51.35402,
+          "lon": -2.52772,
+          "incident_start": "2026-03-01",
+          "incident_end": "2026-04-07",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "car_key_burglary",
+              "multiple_offenders",
+              "night_overnight"
+            ],
+            "property_tags": [
+              "car_keys",
+              "vehicle",
+              "cash",
+              "wallet_cards"
+            ],
+            "summary": "Car-key dwelling burglary in Chelwood (B&NES/Somerset); luxury vehicle keys and vehicle stolen."
+          }
+        },
+        {
+          "incident_id": "IND-S09-03",
+          "series_id": "IND-S09",
+          "county": "Somerset",
+          "town": "Clevedon",
+          "lat": 51.43606,
+          "lon": -2.85265,
+          "incident_start": "2026-03-01",
+          "incident_end": "2026-04-07",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "car_key_burglary",
+              "multiple_offenders",
+              "night_overnight"
+            ],
+            "property_tags": [
+              "car_keys",
+              "vehicle",
+              "cash",
+              "wallet_cards"
+            ],
+            "summary": "Car-key dwelling burglary in Clevedon (North Somerset); luxury vehicle keys and vehicle stolen."
+          }
+        },
+        {
+          "incident_id": "IND-S09-04",
+          "series_id": "IND-S09",
+          "county": "South Gloucestershire",
+          "town": "Easter Compton",
+          "lat": 51.5392,
+          "lon": -2.61798,
+          "incident_start": "2026-03-01",
+          "incident_end": "2026-04-07",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "car_key_burglary",
+              "multiple_offenders",
+              "night_overnight"
+            ],
+            "property_tags": [
+              "car_keys",
+              "vehicle",
+              "cash",
+              "wallet_cards"
+            ],
+            "summary": "Car-key dwelling burglary in Easter Compton (South Gloucestershire); luxury vehicle keys and vehicle stolen."
+          }
+        },
+        {
+          "incident_id": "IND-S09-05",
+          "series_id": "IND-S09",
+          "county": "South Gloucestershire",
+          "town": "Iron Acton",
+          "lat": 51.55017,
+          "lon": -2.46239,
+          "incident_start": "2026-03-01",
+          "incident_end": "2026-04-07",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "car_key_burglary",
+              "multiple_offenders",
+              "night_overnight"
+            ],
+            "property_tags": [
+              "car_keys",
+              "vehicle"
+            ],
+            "summary": "Car-key dwelling burglary in Iron Acton (South Gloucestershire); four Volvo and VW cars stolen with keys."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S10",
+      "region": "Avon & Somerset / Gloucestershire",
+      "in_five_county_core": true,
+      "force": "Avon and Somerset Police",
+      "linkage_basis": "court_conviction",
+      "court": "Bristol Crown Court",
+      "sentencing_date": "2026-11-12",
+      "sentence_summary": "Sole male offender sentenced to 4 years and 2 months' detention in a YOI after admitting 4 car-key dwelling burglaries across Bristol, South Gloucestershire, and Gloucestershire (Jun 15 – Aug 9, 2026).",
+      "post_linkage_source_url": "https://www.avonandsomerset.police.uk/news/2026/11/man-sentenced-over-car-key-burglaries/",
+      "post_linkage_secondary_url": null,
+      "post_linkage_date": "2026-11-13",
+      "incident_count": 4,
+      "linked_pairs_count": 6,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only: official conviction release specifies the 4 exact towns and overall Jun 15 – Aug 9, 2026 window; search of Avon & Somerset appeals found no prior public appeals for these 4 incidents.",
+      "incidents": [
+        {
+          "incident_id": "IND-S10-01",
+          "series_id": "IND-S10",
+          "county": "Gloucestershire",
+          "town": "Cam",
+          "lat": 51.70128,
+          "lon": -2.36426,
+          "incident_start": "2026-06-15",
+          "incident_end": "2026-08-09",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "car_key_burglary"
+            ],
+            "property_tags": [
+              "car_keys",
+              "vehicle"
+            ],
+            "summary": "First Cam (Gloucestershire) car-key dwelling burglary (BMW/Mercedes keys targeted)."
+          }
+        },
+        {
+          "incident_id": "IND-S10-02",
+          "series_id": "IND-S10",
+          "county": "Gloucestershire",
+          "town": "Cam",
+          "lat": 51.70128,
+          "lon": -2.36426,
+          "incident_start": "2026-06-15",
+          "incident_end": "2026-08-09",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "car_key_burglary"
+            ],
+            "property_tags": [
+              "car_keys",
+              "vehicle"
+            ],
+            "summary": "Second Cam (Gloucestershire) car-key dwelling burglary (BMW/Mercedes keys targeted)."
+          }
+        },
+        {
+          "incident_id": "IND-S10-03",
+          "series_id": "IND-S10",
+          "county": "Bristol",
+          "town": "Westbury-on-Trym",
+          "lat": 51.49363,
+          "lon": -2.61795,
+          "incident_start": "2026-06-15",
+          "incident_end": "2026-08-09",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "car_key_burglary"
+            ],
+            "property_tags": [
+              "car_keys",
+              "vehicle"
+            ],
+            "summary": "Westbury-on-Trym (Bristol) car-key dwelling burglary (BMW/Mercedes keys targeted)."
+          }
+        },
+        {
+          "incident_id": "IND-S10-04",
+          "series_id": "IND-S10",
+          "county": "South Gloucestershire",
+          "town": "Yate",
+          "lat": 51.54031,
+          "lon": -2.41343,
+          "incident_start": "2026-06-15",
+          "incident_end": "2026-08-09",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "car_key_burglary"
+            ],
+            "property_tags": [
+              "car_keys",
+              "vehicle"
+            ],
+            "summary": "Yate (South Gloucestershire) car-key dwelling burglary (BMW/Mercedes keys targeted)."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S11",
+      "region": "Somerset",
+      "in_five_county_core": true,
+      "force": "Avon and Somerset Police",
+      "linkage_basis": "court_conviction",
+      "court": "Taunton Crown Court",
+      "sentencing_date": "2025-05-23",
+      "sentence_summary": "Sole male offender sentenced to 2 years and 7 months' imprisonment after admitting 4 counts of residential burglary in Taunton (Oct 2024 – Feb 2025).",
+      "post_linkage_source_url": "https://www.somersetcountygazette.co.uk/news/25192163.taunton-man-jailed-following-series-burglaries/",
+      "post_linkage_secondary_url": null,
+      "post_linkage_date": "2025-05-27",
+      "incident_count": 4,
+      "linked_pairs_count": 6,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only: targeted search for Oct 2024 Taunton mobility-scooter appeal found only post-conviction reporting.",
+      "incidents": [
+        {
+          "incident_id": "IND-S11-01",
+          "series_id": "IND-S11",
+          "county": "Somerset",
+          "town": "Taunton",
+          "lat": 51.01472,
+          "lon": -3.10306,
+          "incident_start": "2024-10-19",
+          "incident_end": "2024-10-19",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "elderly_victim"
+            ],
+            "property_tags": [
+              "vehicle"
+            ],
+            "summary": "Mobility scooter stolen from residential underground car park in Taunton on 2024-10-19."
+          }
+        },
+        {
+          "incident_id": "IND-S11-02",
+          "series_id": "IND-S11",
+          "county": "Somerset",
+          "town": "Taunton",
+          "lat": 51.01472,
+          "lon": -3.10306,
+          "incident_start": "2024-10-20",
+          "incident_end": "2025-02-28",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [],
+            "property_tags": [
+              "wallet_cards"
+            ],
+            "summary": "Second Taunton residential burglary; purse containing bank cards stolen."
+          }
+        },
+        {
+          "incident_id": "IND-S11-03",
+          "series_id": "IND-S11",
+          "county": "Somerset",
+          "town": "Taunton",
+          "lat": 51.01472,
+          "lon": -3.10306,
+          "incident_start": "2024-10-20",
+          "incident_end": "2025-02-28",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "attempted_burglary",
+              "disturbed"
+            ],
+            "property_tags": [
+              "nothing_stolen"
+            ],
+            "summary": "Third Taunton residential incident; attempted entry disturbed by homeowner via video doorbell."
+          }
+        },
+        {
+          "incident_id": "IND-S11-04",
+          "series_id": "IND-S11",
+          "county": "Somerset",
+          "town": "Taunton",
+          "lat": 51.01472,
+          "lon": -3.10306,
+          "incident_start": "2024-10-20",
+          "incident_end": "2025-02-28",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "disturbed"
+            ],
+            "property_tags": [
+              "handbag"
+            ],
+            "summary": "Fourth Taunton residential burglary; disturbed inside by victim, stole a bag later found discarded."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S12",
+      "region": "Oxfordshire",
+      "in_five_county_core": false,
+      "force": "Thames Valley Police",
+      "linkage_basis": "court_conviction",
+      "court": "Oxford Crown Court",
+      "sentencing_date": "2024-06-17",
+      "sentence_summary": "Sole male offender sentenced to 3 years and 5 months' imprisonment after admitting 3 dwelling burglaries and 3 counts of handling stolen goods in East Challow and Wantage (Dec 2023 – Mar 2024).",
+      "post_linkage_source_url": "https://www.oxfordmail.co.uk/news/24393224.wantage-man-jailed-breaking-three-homes/",
+      "post_linkage_secondary_url": null,
+      "post_linkage_date": "2024-06-18",
+      "incident_count": 3,
+      "linked_pairs_count": 3,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only in public press: although offender was arrested and released on bail after Incident 1 (Dec 2023) and Incident 2 (Feb 5, 2024) before committing Incident 3 (Feb 22–Mar 21, 2024), targeted search found no public pre-linkage police appeal dated prior to Mar 2024.",
+      "incidents": [
+        {
+          "incident_id": "IND-S12-01",
+          "series_id": "IND-S12",
+          "county": "Oxfordshire",
+          "town": "East Challow",
+          "lat": 51.59188,
+          "lon": -1.45241,
+          "incident_start": "2023-12-16",
+          "incident_end": "2023-12-16",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "forced_entry",
+              "window_damage"
+            ],
+            "property_tags": [
+              "jewellery",
+              "antiques_coins"
+            ],
+            "summary": "Smashed kitchen window in East Challow (near Wantage); £5,000 of silver/gold jewellery, wedding bands, and stamps stolen."
+          }
+        },
+        {
+          "incident_id": "IND-S12-02",
+          "series_id": "IND-S12",
+          "county": "Oxfordshire",
+          "town": "Wantage",
+          "lat": 51.5886,
+          "lon": -1.42654,
+          "incident_start": "2024-01-22",
+          "incident_end": "2024-01-22",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "forced_entry",
+              "window_damage"
+            ],
+            "property_tags": [
+              "electronics",
+              "personal_items"
+            ],
+            "summary": "Smashed two glass panels in front door of Wantage home; £2,200 amplifier, headphones, and 20 vinyl records stolen."
+          }
+        },
+        {
+          "incident_id": "IND-S12-03",
+          "series_id": "IND-S12",
+          "county": "Oxfordshire",
+          "town": "East Challow",
+          "lat": 51.59188,
+          "lon": -1.45241,
+          "incident_start": "2024-02-22",
+          "incident_end": "2024-03-21",
+          "date_precision": "narrow_window",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "occupant_away"
+            ],
+            "property_tags": [
+              "medal",
+              "personal_items"
+            ],
+            "summary": "Third burglary in East Challow while homeowner was away; military paraphernalia, personal photographs, and certificates stolen."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S13",
+      "region": "Sussex",
+      "in_five_county_core": false,
+      "force": "Sussex Police",
+      "linkage_basis": "court_conviction",
+      "court": "Lewes Crown Court",
+      "sentencing_date": "2023-09-08",
+      "sentence_summary": "Sole male offender sentenced to 5 years and 9 months' imprisonment after conviction for 4 residential burglaries across Brighton & Hove over 13 days in Dec 2022.",
+      "post_linkage_source_url": "https://www.theargus.co.uk/news/23783321.brighton-hove-burglar-william-djama-jailed-burglary/",
+      "post_linkage_secondary_url": null,
+      "post_linkage_date": "2023-09-12",
+      "incident_count": 4,
+      "linked_pairs_count": 6,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only: 4 exact-dated ground-floor window residential burglaries over 13 days (Dec 10, 14, 19, 23, 2022) linked via CCTV and pawnshop receipts; targeted search found no standalone public appeal dated between Dec 10 and Dec 23, 2022.",
+      "incidents": [
+        {
+          "incident_id": "IND-S13-01",
+          "series_id": "IND-S13",
+          "county": "East Sussex",
+          "town": "Brighton",
+          "lat": 50.82146,
+          "lon": -0.14006,
+          "incident_start": "2022-12-10",
+          "incident_end": "2022-12-10",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "night_overnight",
+              "window_damage",
+              "forced_entry",
+              "pawnshop_disposal"
+            ],
+            "property_tags": [
+              "electronics",
+              "personal_items"
+            ],
+            "summary": "Overnight residential burglary in Brighton; downstairs window broken and electrical/personal items stolen."
+          }
+        },
+        {
+          "incident_id": "IND-S13-02",
+          "series_id": "IND-S13",
+          "county": "East Sussex",
+          "town": "Hove",
+          "lat": 50.82869,
+          "lon": -0.17457,
+          "incident_start": "2022-12-14",
+          "incident_end": "2022-12-14",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "window_damage",
+              "disturbed",
+              "pawnshop_disposal"
+            ],
+            "property_tags": [
+              "electronics"
+            ],
+            "summary": "Second burglary 4 days later in Hove; resident disturbed offender stealing electricals and chased him out downstairs window."
+          }
+        },
+        {
+          "incident_id": "IND-S13-03",
+          "series_id": "IND-S13",
+          "county": "East Sussex",
+          "town": "Brighton",
+          "lat": 50.82146,
+          "lon": -0.14006,
+          "incident_start": "2022-12-19",
+          "incident_end": "2022-12-19",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "window_damage",
+              "forced_entry",
+              "pawnshop_disposal"
+            ],
+            "property_tags": [
+              "electronics"
+            ],
+            "summary": "Third residential burglary in Brighton on Dec 19; downstairs windows damaged, suspect seen leaving."
+          }
+        },
+        {
+          "incident_id": "IND-S13-04",
+          "series_id": "IND-S13",
+          "county": "East Sussex",
+          "town": "Brighton",
+          "lat": 50.82146,
+          "lon": -0.14006,
+          "incident_start": "2022-12-23",
+          "incident_end": "2022-12-23",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "forced_entry",
+              "pawnshop_disposal"
+            ],
+            "property_tags": [
+              "electronics"
+            ],
+            "summary": "Fourth residential burglary in Brighton on Dec 23 (reported Dec 30); ground-floor entry, electrical items stolen and later pawned."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S14",
+      "region": "Sussex & Surrey",
+      "in_five_county_core": false,
+      "force": "Sussex Police / Surrey Police",
+      "linkage_basis": "court_conviction",
+      "court": "Lewes Crown Court",
+      "sentencing_date": "2022-08-30",
+      "sentence_summary": "Sole male offender sentenced to 6 years' imprisonment after admitting 5 cross-border dwelling burglaries committed in a single 24-hour spree using a black BMW on 4 cloned plates.",
+      "post_linkage_source_url": "https://www.theargus.co.uk/news/20978797.prolific-burglar-targeted-sussex-homes-jailed/",
+      "post_linkage_secondary_url": null,
+      "post_linkage_date": "2022-09-06",
+      "incident_count": 5,
+      "linked_pairs_count": 10,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only: all 5 Surrey/Sussex homes were hit in a single 24-hour window (2022-03-29) before moving to West Mercia on 2022-03-30, precluding any inter-incident public appeal.",
+      "incidents": [
+        {
+          "incident_id": "IND-S14-01",
+          "series_id": "IND-S14",
+          "county": "East Sussex",
+          "town": "Hailsham",
+          "lat": 50.86282,
+          "lon": 0.27306,
+          "incident_start": "2022-03-29",
+          "incident_end": "2022-03-29",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "daytime",
+              "occupant_away",
+              "elderly_victim",
+              "window_damage",
+              "forced_entry",
+              "cloned_plates"
+            ],
+            "property_tags": [
+              "jewellery",
+              "cash"
+            ],
+            "summary": "First Hailsham home burgled on 2022-03-29; offender waited in cloned-plate black BMW for elderly resident to leave then smashed window/glass door."
+          }
+        },
+        {
+          "incident_id": "IND-S14-02",
+          "series_id": "IND-S14",
+          "county": "East Sussex",
+          "town": "Hailsham",
+          "lat": 50.86282,
+          "lon": 0.27306,
+          "incident_start": "2022-03-29",
+          "incident_end": "2022-03-29",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "daytime",
+              "occupant_away",
+              "elderly_victim",
+              "window_damage",
+              "forced_entry",
+              "cloned_plates"
+            ],
+            "property_tags": [
+              "jewellery",
+              "cash"
+            ],
+            "summary": "Second Hailsham home burgled on 2022-03-29 via smashed window/glass door."
+          }
+        },
+        {
+          "incident_id": "IND-S14-03",
+          "series_id": "IND-S14",
+          "county": "East Sussex",
+          "town": "Pevensey Bay",
+          "lat": 50.81244,
+          "lon": 0.35101,
+          "incident_start": "2022-03-29",
+          "incident_end": "2022-03-29",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "daytime",
+              "occupant_away",
+              "elderly_victim",
+              "window_damage",
+              "forced_entry",
+              "cloned_plates"
+            ],
+            "property_tags": [
+              "jewellery",
+              "cash"
+            ],
+            "summary": "Pevensey Bay home burgled on 2022-03-29 via smashed window/glass door."
+          }
+        },
+        {
+          "incident_id": "IND-S14-04",
+          "series_id": "IND-S14",
+          "county": "West Sussex",
+          "town": "East Grinstead",
+          "lat": 51.12856,
+          "lon": -0.0143,
+          "incident_start": "2022-03-29",
+          "incident_end": "2022-03-29",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "daytime",
+              "occupant_away",
+              "elderly_victim",
+              "window_damage",
+              "forced_entry",
+              "cloned_plates"
+            ],
+            "property_tags": [
+              "jewellery",
+              "cash"
+            ],
+            "summary": "East Grinstead home burgled on 2022-03-29 via smashed window/glass door."
+          }
+        },
+        {
+          "incident_id": "IND-S14-05",
+          "series_id": "IND-S14",
+          "county": "Surrey",
+          "town": "Reigate",
+          "lat": 51.23766,
+          "lon": -0.20571,
+          "incident_start": "2022-03-29",
+          "incident_end": "2022-03-29",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "daytime",
+              "occupant_away",
+              "elderly_victim",
+              "window_damage",
+              "forced_entry",
+              "cloned_plates"
+            ],
+            "property_tags": [
+              "jewellery",
+              "cash"
+            ],
+            "summary": "Reigate (Surrey) home burgled on 2022-03-29 via smashed window/glass door during cross-county BMW spree."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S15",
+      "region": "Sussex",
+      "in_five_county_core": false,
+      "force": "Sussex Police",
+      "linkage_basis": "court_conviction",
+      "court": "Lewes / Brighton Court",
+      "sentencing_date": "2025-10-14",
+      "sentence_summary": "Sole male offender jailed following convictions for residential burglaries on Jul 10 and Aug 10, 2025 (plus outbuilding and commercial thefts while on court bail).",
+      "post_linkage_source_url": "https://www.theargus.co.uk/news/25542595.brighton-burglar-jailed-stealing-businesses-homes/",
+      "post_linkage_secondary_url": null,
+      "post_linkage_date": "2025-10-14",
+      "incident_count": 2,
+      "linked_pairs_count": 1,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only in public appeals: offender was apprehended and conditionally bailed on Jul 23 between the Jul 10 and Aug 10 residential burglaries, with no pre-linkage public appeal published.",
+      "incidents": [
+        {
+          "incident_id": "IND-S15-01",
+          "series_id": "IND-S15",
+          "county": "East Sussex",
+          "town": "Brighton",
+          "lat": 50.82146,
+          "lon": -0.14006,
+          "incident_start": "2025-07-10",
+          "incident_end": "2025-07-10",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "car_key_burglary"
+            ],
+            "property_tags": [
+              "vehicle",
+              "personal_items"
+            ],
+            "summary": "Residential burglary in Brighton on 2025-07-10; personal items and car stolen (car traced to Lewes)."
+          }
+        },
+        {
+          "incident_id": "IND-S15-02",
+          "series_id": "IND-S15",
+          "county": "East Sussex",
+          "town": "Brighton",
+          "lat": 50.82146,
+          "lon": -0.14006,
+          "incident_start": "2025-08-10",
+          "incident_end": "2025-08-10",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "disturbed"
+            ],
+            "property_tags": [
+              "nothing_stolen"
+            ],
+            "summary": "Second residential burglary in Brighton 31 days later (2025-08-10 while on bail); chased from premises by resident."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S16",
+      "region": "Oxfordshire",
+      "in_five_county_core": false,
+      "force": "Thames Valley Police",
+      "linkage_basis": "court_conviction",
+      "court": "Oxford Crown Court",
+      "sentencing_date": "2026-09-04",
+      "sentence_summary": "Sole male offender sentenced to 29 months' imprisonment after admitting 8 village house burglaries and 5 bank-card fraud offences over a few days in June 2026.",
+      "post_linkage_source_url": "https://www.thisisoxfordshire.co.uk/news/26532058.oxfordshire---image-released-burglar-jailed-crime-spree/",
+      "post_linkage_secondary_url": null,
+      "post_linkage_date": "2026-09-08",
+      "incident_count": 7,
+      "linked_pairs_count": 21,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only: 7 named rural Oxfordshire villages burgled within a few days in June 2026; targeted search found no prior public appeal.",
+      "incidents": [
+        {
+          "incident_id": "IND-S16-01",
+          "series_id": "IND-S16",
+          "county": "Oxfordshire",
+          "town": "North Newington",
+          "lat": 52.05845,
+          "lon": -1.40169,
+          "incident_start": "2026-06-01",
+          "incident_end": "2026-06-30",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "bank_card_fraud",
+              "elderly_victim"
+            ],
+            "property_tags": [
+              "cash",
+              "jewellery",
+              "wallet_cards"
+            ],
+            "summary": "Rural residential burglary in North Newington, Oxfordshire (June 2026 multi-village spree; money, jewellery, and bank cards stolen)."
+          }
+        },
+        {
+          "incident_id": "IND-S16-02",
+          "series_id": "IND-S16",
+          "county": "Oxfordshire",
+          "town": "Longworth",
+          "lat": 51.69209,
+          "lon": -1.43792,
+          "incident_start": "2026-06-01",
+          "incident_end": "2026-06-30",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "bank_card_fraud",
+              "elderly_victim"
+            ],
+            "property_tags": [
+              "cash",
+              "jewellery",
+              "wallet_cards"
+            ],
+            "summary": "Rural residential burglary in Longworth, Oxfordshire (June 2026 multi-village spree; money, jewellery, and bank cards stolen)."
+          }
+        },
+        {
+          "incident_id": "IND-S16-03",
+          "series_id": "IND-S16",
+          "county": "Oxfordshire",
+          "town": "Chadlington",
+          "lat": 51.89583,
+          "lon": -1.52334,
+          "incident_start": "2026-06-01",
+          "incident_end": "2026-06-30",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "bank_card_fraud",
+              "elderly_victim"
+            ],
+            "property_tags": [
+              "cash",
+              "jewellery",
+              "wallet_cards"
+            ],
+            "summary": "Rural residential burglary in Chadlington, Oxfordshire (June 2026 multi-village spree; money, jewellery, and bank cards stolen)."
+          }
+        },
+        {
+          "incident_id": "IND-S16-04",
+          "series_id": "IND-S16",
+          "county": "Oxfordshire",
+          "town": "Sibford Ferris",
+          "lat": 52.03366,
+          "lon": -1.48054,
+          "incident_start": "2026-06-01",
+          "incident_end": "2026-06-30",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "bank_card_fraud",
+              "elderly_victim"
+            ],
+            "property_tags": [
+              "cash",
+              "jewellery",
+              "wallet_cards"
+            ],
+            "summary": "Rural residential burglary in Sibford Ferris, Oxfordshire (June 2026 multi-village spree; money, jewellery, and bank cards stolen)."
+          }
+        },
+        {
+          "incident_id": "IND-S16-05",
+          "series_id": "IND-S16",
+          "county": "Oxfordshire",
+          "town": "Kirtlington",
+          "lat": 51.87346,
+          "lon": -1.27487,
+          "incident_start": "2026-06-01",
+          "incident_end": "2026-06-30",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "bank_card_fraud",
+              "elderly_victim"
+            ],
+            "property_tags": [
+              "cash",
+              "jewellery",
+              "wallet_cards"
+            ],
+            "summary": "Rural residential burglary in Kirtlington, Oxfordshire (June 2026 multi-village spree; money, jewellery, and bank cards stolen)."
+          }
+        },
+        {
+          "incident_id": "IND-S16-06",
+          "series_id": "IND-S16",
+          "county": "Oxfordshire",
+          "town": "Kingham",
+          "lat": 51.91557,
+          "lon": -1.62203,
+          "incident_start": "2026-06-01",
+          "incident_end": "2026-06-30",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "bank_card_fraud",
+              "elderly_victim"
+            ],
+            "property_tags": [
+              "cash",
+              "jewellery",
+              "wallet_cards"
+            ],
+            "summary": "Rural residential burglary in Kingham, Oxfordshire (June 2026 multi-village spree; money, jewellery, and bank cards stolen)."
+          }
+        },
+        {
+          "incident_id": "IND-S16-07",
+          "series_id": "IND-S16",
+          "county": "Oxfordshire",
+          "town": "Deddington",
+          "lat": 51.98145,
+          "lon": -1.32121,
+          "incident_start": "2026-06-01",
+          "incident_end": "2026-06-30",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "bank_card_fraud",
+              "elderly_victim"
+            ],
+            "property_tags": [
+              "cash",
+              "jewellery",
+              "wallet_cards"
+            ],
+            "summary": "Rural residential burglary in Deddington, Oxfordshire (June 2026 multi-village spree; money, jewellery, and bank cards stolen)."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S17",
+      "region": "West Midlands / Worcestershire / Staffordshire",
+      "in_five_county_core": false,
+      "force": "Cheshire Constabulary / West Mercia Police / Staffordshire Police",
+      "linkage_basis": "court_conviction",
+      "court": "Chester Crown Court",
+      "sentencing_date": "2026-04-15",
+      "sentence_summary": "Six-member organised crime network sentenced to nearly 50 years combined (final member 10 years in Apr 2026) for 44+ high-value residential burglaries (>£1M watches, jewellery, safes, handbags) linked via ANPR and footwear forensics.",
+      "post_linkage_source_url": "https://www.worcesternews.co.uk/news/25748152.albanian-gang-struck-barnt-green-redditch-1m-burglary-spree/",
+      "post_linkage_secondary_url": "https://www.warringtonguardian.co.uk/news/25797431.police-look-reunite-people-items-stolen-burglary-gang/",
+      "post_linkage_date": "2026-01-07",
+      "incident_count": 6,
+      "linked_pairs_count": 15,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only for court-confirmed dates: note that an Alderley Edge ladder-to-upper-window burglary on 2024-11-15 (Cheshire ref IML-1963706, published 2024-11-22) shared identical regional MO, but Cheshire Police's official conviction press release named Macclesfield, Prestbury, Weston, and Willaston without confirming Alderley Edge IML-1963706, so it is strictly excluded rather than assumed linked. Only the 6 court-confirmed exact/month-dated Staffordshire & Worcestershire incidents are encoded here.",
+      "incidents": [
+        {
+          "incident_id": "IND-S17-01",
+          "series_id": "IND-S17",
+          "county": "Staffordshire",
+          "town": "Stafford",
+          "lat": 52.80632,
+          "lon": -2.11638,
+          "incident_start": "2023-12-01",
+          "incident_end": "2023-12-31",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "upstairs_window",
+              "multiple_offenders",
+              "untidy_search"
+            ],
+            "property_tags": [
+              "watch",
+              "jewellery",
+              "safe",
+              "cash",
+              "handbag"
+            ],
+            "summary": "Early Staffordshire residential burglary admitted by two Operation Ambler OCG members (Dec 2023)."
+          }
+        },
+        {
+          "incident_id": "IND-S17-02",
+          "series_id": "IND-S17",
+          "county": "Staffordshire",
+          "town": "Stafford",
+          "lat": 52.80632,
+          "lon": -2.11638,
+          "incident_start": "2024-03-01",
+          "incident_end": "2024-03-31",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "upstairs_window",
+              "multiple_offenders",
+              "untidy_search"
+            ],
+            "property_tags": [
+              "watch",
+              "jewellery",
+              "safe",
+              "cash",
+              "handbag"
+            ],
+            "summary": "Second Staffordshire residential burglary admitted by two Operation Ambler OCG members (Mar 2024)."
+          }
+        },
+        {
+          "incident_id": "IND-S17-03",
+          "series_id": "IND-S17",
+          "county": "Worcestershire",
+          "town": "Feckenham",
+          "lat": 52.25095,
+          "lon": -1.989,
+          "incident_start": "2025-01-15",
+          "incident_end": "2025-01-15",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "upstairs_window",
+              "multiple_offenders",
+              "untidy_search"
+            ],
+            "property_tags": [
+              "watch",
+              "jewellery",
+              "safe",
+              "cash",
+              "handbag"
+            ],
+            "summary": "Operation Ambler OCG residential burglary in Feckenham, Redditch on 2025-01-15 (gang struck Feckenham twice same day; ladders to first-floor windows)."
+          }
+        },
+        {
+          "incident_id": "IND-S17-04",
+          "series_id": "IND-S17",
+          "county": "Worcestershire",
+          "town": "Barnt Green",
+          "lat": 52.3624,
+          "lon": -1.98761,
+          "incident_start": "2025-02-01",
+          "incident_end": "2025-02-01",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "upstairs_window",
+              "multiple_offenders",
+              "untidy_search"
+            ],
+            "property_tags": [
+              "watch",
+              "jewellery",
+              "safe",
+              "cash",
+              "handbag"
+            ],
+            "summary": "First Barnt Green (Worcestershire) Operation Ambler residential burglary on 2025-02-01."
+          }
+        },
+        {
+          "incident_id": "IND-S17-05",
+          "series_id": "IND-S17",
+          "county": "Worcestershire",
+          "town": "Barnt Green",
+          "lat": 52.3624,
+          "lon": -1.98761,
+          "incident_start": "2025-02-07",
+          "incident_end": "2025-02-07",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "upstairs_window",
+              "multiple_offenders",
+              "untidy_search"
+            ],
+            "property_tags": [
+              "watch",
+              "jewellery",
+              "safe",
+              "cash",
+              "handbag"
+            ],
+            "summary": "Second Barnt Green (Worcestershire) Operation Ambler residential burglary on 2025-02-07."
+          }
+        },
+        {
+          "incident_id": "IND-S17-06",
+          "series_id": "IND-S17",
+          "county": "Worcestershire",
+          "town": "Astwood Bank",
+          "lat": 52.26134,
+          "lon": -1.93915,
+          "incident_start": "2025-02-14",
+          "incident_end": "2025-02-14",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "upstairs_window",
+              "multiple_offenders",
+              "untidy_search"
+            ],
+            "property_tags": [
+              "watch",
+              "jewellery",
+              "safe",
+              "cash",
+              "handbag"
+            ],
+            "summary": "Astwood Bank (Worcestershire) Operation Ambler residential burglary on 2025-02-14 (two homes targeted same day)."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S18",
+      "region": "Surrey & Hampshire",
+      "in_five_county_core": true,
+      "force": "Surrey Police / Hampshire and Isle of Wight Constabulary",
+      "linkage_basis": "court_conviction",
+      "court": "Guildford Crown Court",
+      "sentencing_date": "2026-06-26",
+      "sentence_summary": "Two related male offenders sentenced to combined 16 years (9 yrs + 7 yrs) for conspiracy to burgle 11 elderly/assisted-living homes across Surrey, Hampshire, and SW London (arrested Jan 2025).",
+      "post_linkage_source_url": "https://www.farnhamherald.com/news/courts/serial-burglars-who-targeted-elderly-across-surrey-and-hampshire-jailed-921519",
+      "post_linkage_secondary_url": null,
+      "post_linkage_date": "2026-06-28",
+      "incident_count": 4,
+      "linked_pairs_count": 6,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only: targeted search for Dec 12, 2024 Chertsey WWI medals burglary appeal found only June 2026 post-sentencing coverage; police linked the 11 homes covertly via specialist CCTV identification prior to Jan 2025 arrests.",
+      "incidents": [
+        {
+          "incident_id": "IND-S18-01",
+          "series_id": "IND-S18",
+          "county": "Surrey",
+          "town": "Chertsey",
+          "lat": 51.3923,
+          "lon": -0.50383,
+          "incident_start": "2024-12-12",
+          "incident_end": "2024-12-12",
+          "date_precision": "exact_day",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "forced_entry",
+              "occupant_asleep",
+              "elderly_victim",
+              "multiple_offenders",
+              "masked_balaclava"
+            ],
+            "property_tags": [
+              "medal",
+              "cash",
+              "jewellery"
+            ],
+            "summary": "Independent-living home burglary in Chertsey while elderly resident slept; £130 cash, jewellery, and World War One medals stolen."
+          }
+        },
+        {
+          "incident_id": "IND-S18-02",
+          "series_id": "IND-S18",
+          "county": "Hampshire",
+          "town": "Farnborough",
+          "lat": 51.29187,
+          "lon": -0.75398,
+          "incident_start": "2024-12-12",
+          "incident_end": "2025-01-31",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "forced_entry",
+              "elderly_victim",
+              "multiple_offenders"
+            ],
+            "property_tags": [
+              "cash"
+            ],
+            "summary": "First Farnborough elderly-accommodation burglary; >£1,000 resident fundraising cash stolen."
+          }
+        },
+        {
+          "incident_id": "IND-S18-03",
+          "series_id": "IND-S18",
+          "county": "Hampshire",
+          "town": "Farnborough",
+          "lat": 51.29187,
+          "lon": -0.75398,
+          "incident_start": "2024-12-12",
+          "incident_end": "2025-01-31",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "forced_entry",
+              "elderly_victim",
+              "multiple_offenders"
+            ],
+            "property_tags": [
+              "watch",
+              "jewellery",
+              "electronics"
+            ],
+            "summary": "Second Farnborough elderly-accommodation burglary; two pillowcases filled with watches, jewellery, perfume, and camera."
+          }
+        },
+        {
+          "incident_id": "IND-S18-04",
+          "series_id": "IND-S18",
+          "county": "Greater London",
+          "town": "Harrow",
+          "lat": 51.59683,
+          "lon": -0.3373,
+          "incident_start": "2024-12-12",
+          "incident_end": "2025-01-31",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "distraction_burglary",
+              "elderly_victim",
+              "multiple_offenders"
+            ],
+            "property_tags": [
+              "jewellery",
+              "wallet_cards",
+              "cash"
+            ],
+            "summary": "Harrow occupied-home burglary; one offender falsely claimed to be a police officer while accomplice searched for valuables."
+          }
+        }
+      ]
+    },
+    {
+      "series_id": "IND-S19",
+      "region": "Gloucestershire / West Mercia",
+      "in_five_county_core": false,
+      "force": "West Mercia Police / Gloucestershire Constabulary",
+      "linkage_basis": "court_conviction",
+      "court": "Worcester Crown Court",
+      "sentencing_date": "2026-03-20",
+      "sentence_summary": "Sole male offender sentenced to 3 years' imprisonment at Worcester Crown Court for a 5-town cross-county burglary spree across Worcestershire, Herefordshire, and Gloucestershire (Oct 2025 – Jan 2026).",
+      "post_linkage_source_url": "https://www.cotswoldjournal.co.uk/news/25971325.prolific-burglar-christopher-brown-sentenced-crime-spree/",
+      "post_linkage_secondary_url": null,
+      "post_linkage_date": "2026-03-26",
+      "incident_count": 5,
+      "linked_pairs_count": 10,
+      "has_truly_prospective_pair": false,
+      "prospective_pairs_count": 0,
+      "prospective_audit_notes": "Retrospective only: targeted search across Gloucestershire & West Mercia alerts for Oct–Dec 2025 found no individual pre-linkage public appeal tied to these 5 offences.",
+      "incidents": [
+        {
+          "incident_id": "IND-S19-01",
+          "series_id": "IND-S19",
+          "county": "Worcestershire",
+          "town": "Droitwich",
+          "lat": 52.26851,
+          "lon": -2.14861,
+          "incident_start": "2025-10-01",
+          "incident_end": "2026-01-31",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "cross_border"
+            ],
+            "property_tags": [
+              "personal_items"
+            ],
+            "summary": "Residential burglary in Droitwich (Worcestershire) admitted as part of Oct 2025 – Jan 2026 3-county spree."
+          }
+        },
+        {
+          "incident_id": "IND-S19-02",
+          "series_id": "IND-S19",
+          "county": "Worcestershire",
+          "town": "Crowle",
+          "lat": 52.20254,
+          "lon": -2.11481,
+          "incident_start": "2025-10-01",
+          "incident_end": "2026-01-31",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "cross_border"
+            ],
+            "property_tags": [
+              "personal_items"
+            ],
+            "summary": "Residential burglary in Crowle (Worcestershire) admitted as part of Oct 2025 – Jan 2026 3-county spree."
+          }
+        },
+        {
+          "incident_id": "IND-S19-03",
+          "series_id": "IND-S19",
+          "county": "Herefordshire",
+          "town": "Ross-on-Wye",
+          "lat": 51.91408,
+          "lon": -2.58384,
+          "incident_start": "2025-10-01",
+          "incident_end": "2026-01-31",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "cross_border"
+            ],
+            "property_tags": [
+              "personal_items"
+            ],
+            "summary": "Residential burglary in Ross-on-Wye (Herefordshire) admitted as part of Oct 2025 – Jan 2026 3-county spree."
+          }
+        },
+        {
+          "incident_id": "IND-S19-04",
+          "series_id": "IND-S19",
+          "county": "Gloucestershire",
+          "town": "Tewkesbury",
+          "lat": 51.99379,
+          "lon": -2.15496,
+          "incident_start": "2025-10-01",
+          "incident_end": "2026-01-31",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "cross_border"
+            ],
+            "property_tags": [
+              "personal_items"
+            ],
+            "summary": "Residential burglary in Tewkesbury (Gloucestershire) admitted as part of Oct 2025 – Jan 2026 3-county spree."
+          }
+        },
+        {
+          "incident_id": "IND-S19-05",
+          "series_id": "IND-S19",
+          "county": "Gloucestershire",
+          "town": "Moreton-in-Marsh",
+          "lat": 51.99064,
+          "lon": -1.7023,
+          "incident_start": "2025-10-01",
+          "incident_end": "2026-01-31",
+          "date_precision": "series_window_month",
+          "start_hour_utc": null,
+          "end_hour_utc": null,
+          "premises": "Home",
+          "pre_linkage_appeal_url": null,
+          "pre_linkage_publication_date": null,
+          "pre_linkage_ref": null,
+          "is_truly_prospective": false,
+          "decision_date_public_facts": null,
+          "post_linkage_full_facts": {
+            "mo_tags": [
+              "cross_border"
+            ],
+            "property_tags": [
+              "personal_items"
+            ],
+            "summary": "Residential burglary in Moreton-in-Marsh (Gloucestershire) admitted as part of Oct 2025 – Jan 2026 3-county spree."
+          }
+        }
+      ]
+    }
+  ],
+  "prospective_pairs": [
+    {
+      "series_id": "IND-S01",
+      "earlier_incident_id": "IND-S01-02",
+      "later_incident_id": "IND-S01-03",
+      "earlier_incident_start": "2024-11-25",
+      "decision_date": "2024-11-29",
+      "later_incident_start": "2024-12-23",
+      "lead_time_days": 24,
+      "inter_crime_days": 28,
+      "distance_km": 0.0,
+      "same_town": true,
+      "pre_linkage_appeal_url": "https://www.bournemouthecho.co.uk/news/24760724.cctv-appeal-elderly-woman-burgled-kinson/",
+      "post_linkage_source_url": "https://www.salisburyjournal.co.uk/news/25902973.ringwood-man-jailed-distraction-burglaries-dorset/"
+    },
+    {
+      "series_id": "IND-S02",
+      "earlier_incident_id": "IND-S02-01",
+      "later_incident_id": "IND-S02-02",
+      "earlier_incident_start": "2024-08-17",
+      "decision_date": "2024-09-20",
+      "later_incident_start": "2024-11-02",
+      "lead_time_days": 43,
+      "inter_crime_days": 77,
+      "distance_km": 3.53,
+      "same_town": false,
+      "pre_linkage_appeal_url": "https://www.silk1069.com/news/local-news/cctv-appeal-following-northwich-burglary-series/",
+      "post_linkage_source_url": "https://www.silk1069.com/news/local-news/prolific-burglar-jailed-for-northwich-crime-spree/"
+    },
+    {
+      "series_id": "IND-S02",
+      "earlier_incident_id": "IND-S02-01",
+      "later_incident_id": "IND-S02-03",
+      "earlier_incident_start": "2024-08-17",
+      "decision_date": "2024-09-20",
+      "later_incident_start": "2024-11-02",
+      "lead_time_days": 43,
+      "inter_crime_days": 77,
+      "distance_km": 3.53,
+      "same_town": false,
+      "pre_linkage_appeal_url": "https://www.silk1069.com/news/local-news/cctv-appeal-following-northwich-burglary-series/",
+      "post_linkage_source_url": "https://www.silk1069.com/news/local-news/prolific-burglar-jailed-for-northwich-crime-spree/"
+    },
+    {
+      "series_id": "IND-S02",
+      "earlier_incident_id": "IND-S02-01",
+      "later_incident_id": "IND-S02-04",
+      "earlier_incident_start": "2024-08-17",
+      "decision_date": "2024-09-20",
+      "later_incident_start": "2025-05-19",
+      "lead_time_days": 241,
+      "inter_crime_days": 275,
+      "distance_km": 4.09,
+      "same_town": false,
+      "pre_linkage_appeal_url": "https://www.silk1069.com/news/local-news/cctv-appeal-following-northwich-burglary-series/",
+      "post_linkage_source_url": "https://www.silk1069.com/news/local-news/prolific-burglar-jailed-for-northwich-crime-spree/"
+    },
+    {
+      "series_id": "IND-S02",
+      "earlier_incident_id": "IND-S02-02",
+      "later_incident_id": "IND-S02-04",
+      "earlier_incident_start": "2024-11-02",
+      "decision_date": "2024-11-05",
+      "later_incident_start": "2025-05-19",
+      "lead_time_days": 195,
+      "inter_crime_days": 198,
+      "distance_km": 7.35,
+      "same_town": false,
+      "pre_linkage_appeal_url": "https://www.cheshire.police.uk/news/cheshire/news/appeals/2024/10/appeal-renewed-following-northwich-burglary-series/",
+      "post_linkage_source_url": "https://www.silk1069.com/news/local-news/prolific-burglar-jailed-for-northwich-crime-spree/"
+    },
+    {
+      "series_id": "IND-S02",
+      "earlier_incident_id": "IND-S02-03",
+      "later_incident_id": "IND-S02-04",
+      "earlier_incident_start": "2024-11-02",
+      "decision_date": "2024-11-05",
+      "later_incident_start": "2025-05-19",
+      "lead_time_days": 195,
+      "inter_crime_days": 198,
+      "distance_km": 7.35,
+      "same_town": false,
+      "pre_linkage_appeal_url": "https://www.cheshire.police.uk/news/cheshire/news/appeals/2024/10/appeal-renewed-following-northwich-burglary-series/",
+      "post_linkage_source_url": "https://www.silk1069.com/news/local-news/prolific-burglar-jailed-for-northwich-crime-spree/"
+    }
+  ],
+  "all_linked_pairs": [
+    {
+      "series_id": "IND-S01",
+      "incident_a": "IND-S01-01",
+      "incident_b": "IND-S01-02",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 4,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S01",
+      "incident_a": "IND-S01-01",
+      "incident_b": "IND-S01-03",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 32,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S01",
+      "incident_a": "IND-S01-02",
+      "incident_b": "IND-S01-03",
+      "in_five_county_core": true,
+      "pair_type": "prospective",
+      "is_truly_prospective": true,
+      "decision_date": "2024-11-29",
+      "lead_time_days": 24,
+      "inter_crime_days": 28,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S02",
+      "incident_a": "IND-S02-01",
+      "incident_b": "IND-S02-02",
+      "in_five_county_core": false,
+      "pair_type": "prospective",
+      "is_truly_prospective": true,
+      "decision_date": "2024-09-20",
+      "lead_time_days": 43,
+      "inter_crime_days": 77,
+      "distance_km": 3.53,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S02",
+      "incident_a": "IND-S02-01",
+      "incident_b": "IND-S02-03",
+      "in_five_county_core": false,
+      "pair_type": "prospective",
+      "is_truly_prospective": true,
+      "decision_date": "2024-09-20",
+      "lead_time_days": 43,
+      "inter_crime_days": 77,
+      "distance_km": 3.53,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S02",
+      "incident_a": "IND-S02-01",
+      "incident_b": "IND-S02-04",
+      "in_five_county_core": false,
+      "pair_type": "prospective",
+      "is_truly_prospective": true,
+      "decision_date": "2024-09-20",
+      "lead_time_days": 241,
+      "inter_crime_days": 275,
+      "distance_km": 4.09,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S02",
+      "incident_a": "IND-S02-02",
+      "incident_b": "IND-S02-03",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S02",
+      "incident_a": "IND-S02-02",
+      "incident_b": "IND-S02-04",
+      "in_five_county_core": false,
+      "pair_type": "prospective",
+      "is_truly_prospective": true,
+      "decision_date": "2024-11-05",
+      "lead_time_days": 195,
+      "inter_crime_days": 198,
+      "distance_km": 7.35,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S02",
+      "incident_a": "IND-S02-03",
+      "incident_b": "IND-S02-04",
+      "in_five_county_core": false,
+      "pair_type": "prospective",
+      "is_truly_prospective": true,
+      "decision_date": "2024-11-05",
+      "lead_time_days": 195,
+      "inter_crime_days": 198,
+      "distance_km": 7.35,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S03",
+      "incident_a": "IND-S03-01",
+      "incident_b": "IND-S03-02",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S03",
+      "incident_a": "IND-S03-01",
+      "incident_b": "IND-S03-03",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 1,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S03",
+      "incident_a": "IND-S03-02",
+      "incident_b": "IND-S03-03",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 1,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S04",
+      "incident_a": "IND-S04-01",
+      "incident_b": "IND-S04-02",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 9,
+      "distance_km": 11.61,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S04",
+      "incident_a": "IND-S04-01",
+      "incident_b": "IND-S04-03",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 39.34,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S04",
+      "incident_a": "IND-S04-01",
+      "incident_b": "IND-S04-04",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 39.34,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S04",
+      "incident_a": "IND-S04-03",
+      "incident_b": "IND-S04-02",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 9,
+      "distance_km": 32.21,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S04",
+      "incident_a": "IND-S04-04",
+      "incident_b": "IND-S04-02",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 9,
+      "distance_km": 32.21,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S04",
+      "incident_a": "IND-S04-03",
+      "incident_b": "IND-S04-04",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S05",
+      "incident_a": "IND-S05-01",
+      "incident_b": "IND-S05-02",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 7,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S05",
+      "incident_a": "IND-S05-01",
+      "incident_b": "IND-S05-03",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 7,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S05",
+      "incident_a": "IND-S05-02",
+      "incident_b": "IND-S05-03",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S06",
+      "incident_a": "IND-S06-01",
+      "incident_b": "IND-S06-02",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 83,
+      "distance_km": 12.58,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S07",
+      "incident_a": "IND-S07-01",
+      "incident_b": "IND-S07-02",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 165,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S08",
+      "incident_a": "IND-S08-01",
+      "incident_b": "IND-S08-02",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S09",
+      "incident_a": "IND-S09-01",
+      "incident_b": "IND-S09-02",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 16.24,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S09",
+      "incident_a": "IND-S09-01",
+      "incident_b": "IND-S09-03",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 38.14,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S09",
+      "incident_a": "IND-S09-01",
+      "incident_b": "IND-S09-04",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 26.6,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S09",
+      "incident_a": "IND-S09-01",
+      "incident_b": "IND-S09-05",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 19.91,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S09",
+      "incident_a": "IND-S09-02",
+      "incident_b": "IND-S09-03",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 24.32,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S09",
+      "incident_a": "IND-S09-02",
+      "incident_b": "IND-S09-04",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 21.52,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S09",
+      "incident_a": "IND-S09-02",
+      "incident_b": "IND-S09-05",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 22.28,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S09",
+      "incident_a": "IND-S09-03",
+      "incident_b": "IND-S09-04",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 19.89,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S09",
+      "incident_a": "IND-S09-03",
+      "incident_b": "IND-S09-05",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 29.85,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S09",
+      "incident_a": "IND-S09-04",
+      "incident_b": "IND-S09-05",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 10.83,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S10",
+      "incident_a": "IND-S10-01",
+      "incident_b": "IND-S10-02",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S10",
+      "incident_a": "IND-S10-01",
+      "incident_b": "IND-S10-03",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 28.99,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S10",
+      "incident_a": "IND-S10-01",
+      "incident_b": "IND-S10-04",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 18.22,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S10",
+      "incident_a": "IND-S10-02",
+      "incident_b": "IND-S10-03",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 28.99,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S10",
+      "incident_a": "IND-S10-02",
+      "incident_b": "IND-S10-04",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 18.22,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S10",
+      "incident_a": "IND-S10-03",
+      "incident_b": "IND-S10-04",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 15.07,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S11",
+      "incident_a": "IND-S11-01",
+      "incident_b": "IND-S11-02",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 1,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S11",
+      "incident_a": "IND-S11-01",
+      "incident_b": "IND-S11-03",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 1,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S11",
+      "incident_a": "IND-S11-01",
+      "incident_b": "IND-S11-04",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 1,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S11",
+      "incident_a": "IND-S11-02",
+      "incident_b": "IND-S11-03",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S11",
+      "incident_a": "IND-S11-02",
+      "incident_b": "IND-S11-04",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S11",
+      "incident_a": "IND-S11-03",
+      "incident_b": "IND-S11-04",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S12",
+      "incident_a": "IND-S12-01",
+      "incident_b": "IND-S12-02",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 37,
+      "distance_km": 1.82,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S12",
+      "incident_a": "IND-S12-01",
+      "incident_b": "IND-S12-03",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 68,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S12",
+      "incident_a": "IND-S12-02",
+      "incident_b": "IND-S12-03",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 31,
+      "distance_km": 1.82,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S13",
+      "incident_a": "IND-S13-01",
+      "incident_b": "IND-S13-02",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 4,
+      "distance_km": 2.55,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S13",
+      "incident_a": "IND-S13-01",
+      "incident_b": "IND-S13-03",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 9,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S13",
+      "incident_a": "IND-S13-01",
+      "incident_b": "IND-S13-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 13,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S13",
+      "incident_a": "IND-S13-02",
+      "incident_b": "IND-S13-03",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 5,
+      "distance_km": 2.55,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S13",
+      "incident_a": "IND-S13-02",
+      "incident_b": "IND-S13-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 9,
+      "distance_km": 2.55,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S13",
+      "incident_a": "IND-S13-03",
+      "incident_b": "IND-S13-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 4,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S14",
+      "incident_a": "IND-S14-01",
+      "incident_b": "IND-S14-02",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S14",
+      "incident_a": "IND-S14-01",
+      "incident_b": "IND-S14-03",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 7.83,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S14",
+      "incident_a": "IND-S14-01",
+      "incident_b": "IND-S14-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 35.74,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S14",
+      "incident_a": "IND-S14-01",
+      "incident_b": "IND-S14-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 53.45,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S14",
+      "incident_a": "IND-S14-02",
+      "incident_b": "IND-S14-03",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 7.83,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S14",
+      "incident_a": "IND-S14-02",
+      "incident_b": "IND-S14-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 35.74,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S14",
+      "incident_a": "IND-S14-02",
+      "incident_b": "IND-S14-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 53.45,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S14",
+      "incident_a": "IND-S14-03",
+      "incident_b": "IND-S14-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 43.47,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S14",
+      "incident_a": "IND-S14-03",
+      "incident_b": "IND-S14-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 61.25,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S14",
+      "incident_a": "IND-S14-04",
+      "incident_b": "IND-S14-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 18.03,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S15",
+      "incident_a": "IND-S15-01",
+      "incident_b": "IND-S15-02",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 31,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-01",
+      "incident_b": "IND-S16-02",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 40.81,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-01",
+      "incident_b": "IND-S16-03",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 19.91,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-01",
+      "incident_b": "IND-S16-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 6.06,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-01",
+      "incident_b": "IND-S16-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 22.33,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-01",
+      "incident_b": "IND-S16-06",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 21.91,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-01",
+      "incident_b": "IND-S16-07",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 10.18,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-02",
+      "incident_b": "IND-S16-03",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 23.4,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-02",
+      "incident_b": "IND-S16-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 38.09,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-02",
+      "incident_b": "IND-S16-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 23.08,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-02",
+      "incident_b": "IND-S16-06",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 27.89,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-02",
+      "incident_b": "IND-S16-07",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 33.16,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-03",
+      "incident_b": "IND-S16-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 15.6,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-03",
+      "incident_b": "IND-S16-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 17.23,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-03",
+      "incident_b": "IND-S16-06",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 7.12,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-03",
+      "incident_b": "IND-S16-07",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 16.81,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-04",
+      "incident_b": "IND-S16-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 22.72,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-04",
+      "incident_b": "IND-S16-06",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 16.32,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-04",
+      "incident_b": "IND-S16-07",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 12.35,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-05",
+      "incident_b": "IND-S16-06",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 24.28,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-05",
+      "incident_b": "IND-S16-07",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 12.42,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S16",
+      "incident_a": "IND-S16-06",
+      "incident_b": "IND-S16-07",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 21.88,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-01",
+      "incident_b": "IND-S17-02",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 91,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-01",
+      "incident_b": "IND-S17-03",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 411,
+      "distance_km": 62.35,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-01",
+      "incident_b": "IND-S17-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 428,
+      "distance_km": 50.12,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-01",
+      "incident_b": "IND-S17-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 434,
+      "distance_km": 50.12,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-01",
+      "incident_b": "IND-S17-06",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 441,
+      "distance_km": 61.77,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-02",
+      "incident_b": "IND-S17-03",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 320,
+      "distance_km": 62.35,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-02",
+      "incident_b": "IND-S17-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 337,
+      "distance_km": 50.12,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-02",
+      "incident_b": "IND-S17-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 343,
+      "distance_km": 50.12,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-02",
+      "incident_b": "IND-S17-06",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 350,
+      "distance_km": 61.77,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-03",
+      "incident_b": "IND-S17-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 17,
+      "distance_km": 12.39,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-03",
+      "incident_b": "IND-S17-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 23,
+      "distance_km": 12.39,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-03",
+      "incident_b": "IND-S17-06",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 30,
+      "distance_km": 3.58,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-04",
+      "incident_b": "IND-S17-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 6,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-04",
+      "incident_b": "IND-S17-06",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 13,
+      "distance_km": 11.71,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S17",
+      "incident_a": "IND-S17-05",
+      "incident_b": "IND-S17-06",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_exact_date",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 7,
+      "distance_km": 11.71,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S18",
+      "incident_a": "IND-S18-01",
+      "incident_b": "IND-S18-02",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 20.65,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S18",
+      "incident_a": "IND-S18-01",
+      "incident_b": "IND-S18-03",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 20.65,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S18",
+      "incident_a": "IND-S18-01",
+      "incident_b": "IND-S18-04",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 25.5,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S18",
+      "incident_a": "IND-S18-02",
+      "incident_b": "IND-S18-03",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 0.0,
+      "same_town": true
+    },
+    {
+      "series_id": "IND-S18",
+      "incident_a": "IND-S18-02",
+      "incident_b": "IND-S18-04",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 44.54,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S18",
+      "incident_a": "IND-S18-03",
+      "incident_b": "IND-S18-04",
+      "in_five_county_core": true,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 44.54,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S19",
+      "incident_a": "IND-S19-01",
+      "incident_b": "IND-S19-02",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 7.69,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S19",
+      "incident_a": "IND-S19-01",
+      "incident_b": "IND-S19-03",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 49.37,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S19",
+      "incident_a": "IND-S19-01",
+      "incident_b": "IND-S19-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 30.55,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S19",
+      "incident_a": "IND-S19-01",
+      "incident_b": "IND-S19-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 43.39,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S19",
+      "incident_a": "IND-S19-02",
+      "incident_b": "IND-S19-03",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 45.36,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S19",
+      "incident_a": "IND-S19-02",
+      "incident_b": "IND-S19-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 23.37,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S19",
+      "incident_a": "IND-S19-02",
+      "incident_b": "IND-S19-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 36.73,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S19",
+      "incident_a": "IND-S19-03",
+      "incident_b": "IND-S19-04",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 30.7,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S19",
+      "incident_a": "IND-S19-03",
+      "incident_b": "IND-S19-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 61.01,
+      "same_town": false
+    },
+    {
+      "series_id": "IND-S19",
+      "incident_a": "IND-S19-04",
+      "incident_b": "IND-S19-05",
+      "in_five_county_core": false,
+      "pair_type": "retrospective_window",
+      "is_truly_prospective": false,
+      "decision_date": null,
+      "lead_time_days": null,
+      "inter_crime_days": 0,
+      "distance_km": 31.0,
+      "same_town": false
+    }
+  ]
+}
